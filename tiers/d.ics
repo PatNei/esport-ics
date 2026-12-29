@@ -303,13 +303,6 @@ SUMMARY:P- vs TS
 UID:dota-2-1896207@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: Spanish Circuit - Winter 2026\nMatch Type: Best Of\nResult: KORVAX: 2 | GRINGOS: 1\nStream: https://www.twitch.tv/x9nium
-DTEND:20261219T205156Z
-DTSTART:20261219T181205Z
-SUMMARY:Grand Final: KVX vs GRG
-UID:cs-go-1883265@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Koma Club: 0 | Cooman Club: 2\nStream: https://www.twitch.tv/justcooman
 DTEND:20261224T154316Z
 DTSTART:20261224T130428Z
@@ -324,18 +317,18 @@ SUMMARY:Round of 16 Match 8: RCSF x crazytime vs Nightmare Esports
 UID:cs-go-1896950@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Cooman Club: 2 | Daxak Club: 0\nStream: https://www.twitch.tv/winlinestarseries
-DTEND:20261221T160634Z
-DTSTART:20261221T131221Z
-SUMMARY:Cooman Club vs Daxak Club
-UID:dota-2-1885173@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: Eclipse: 0 | Team Synapse: 2\nStream: https://kick.com/epc_en
 DTEND:20261226T142745Z
 DTSTART:20261226T122537Z
 SUMMARY:ECP vs TS
 UID:dota-2-1896204@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Cooman Club: 2 | Daxak Club: 0\nStream: https://www.twitch.tv/winlinestarseries
+DTEND:20261221T160634Z
+DTSTART:20261221T131221Z
+SUMMARY:Cooman Club vs Daxak Club
+UID:dota-2-1885173@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team Shadowkek: 2 | Team chopper: 1\nStream: https://www.twitch.tv/betboom_sb_cs
@@ -961,18 +954,18 @@ SUMMARY:Upper Bracket Final: FUT vs BBL
 UID:valorant-1874461@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: IESF World Championship - 2026\nMatch Type: Best Of\nResult: Indonesia: 2 | Belarus: 0\nStream: https://www.twitch.tv/iesf_dota2
-DTEND:20261220T052319Z
-DTSTART:20261220T030942Z
-SUMMARY:Grand final: INA vs BLR
-UID:dota-2-1876440@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: The Chosen Few: 2 | THE GRIT: 1\nStream: https://kick.com/united21_en
 DTEND:20261220T150549Z
 DTSTART:20261220T123648Z
 SUMMARY:Decider match: TCF vs THE GRIT
 UID:cs-go-1868410@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: IESF World Championship - 2026\nMatch Type: Best Of\nResult: Indonesia: 2 | Belarus: 0\nStream: https://www.twitch.tv/iesf_dota2
+DTEND:20261220T052319Z
+DTSTART:20261220T030942Z
+SUMMARY:Grand final: INA vs BLR
+UID:dota-2-1876440@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: LG UltraGear Cup - 2026\nMatch Type: Best Of\nResult: DNK: 1 | Elimai Esports: 2\nStream: https://kick.com/flubytv
@@ -1437,13 +1430,6 @@ SUMMARY:Upper Bracket Quarterfinal 2: OverDrive vs Shadowkek
 UID:cs-go-1882377@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: 1win Streamers League - #4 2026\nMatch Type: Best Of\nResult: Stariy bog Team: 2 | Gorgc Team: 0\nStream: https://www.twitch.tv/1win_dota_ru
-DTEND:20261219T204622Z
-DTSTART:20261219T184734Z
-SUMMARY:Decider Match: SBT vs Gorgc
-UID:dota-2-1882256@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Stariy Bog Club: 2 | Stray Club: 0\nStream: https://www.twitch.tv/winlinestarseries
 DTEND:20261222T222038Z
 DTSTART:20261222T201434Z
@@ -1547,13 +1533,6 @@ DURATION:PT2H
 DTSTART:20270106T150000Z
 SUMMARY:TS.A vs ECP
 UID:dota-2-1903546@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team VladRagovsky: 1 | Team Shadowkek: 2\nStream: https://www.twitch.tv/betboom_sb_cs
-DTEND:20261223T180313Z
-DTSTART:20261223T151840Z
-SUMMARY:Upper Bracket Semifinal 2: Team VladRagovsky vs Shadowkek
-UID:cs-go-1882379@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: 1win Streamers League - #4 2026\nMatch Type: Best Of\nResult: gpk Team: 0 | Stray Team: 3\nStream: https://www.twitch.tv/1win_dota_ru
@@ -1843,13 +1822,6 @@ SUMMARY:Winners match: KOMANDA vs TBD
 UID:cs-go-1903148@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: Punto Gamers Cup - Season 2 2026\nMatch Type: Best Of\nResult: ShindeN: 2 | PAPAGAIO: 0\nStream: https://www.twitch.tv/puntogamers_
-DTEND:20261219T211649Z
-DTSTART:20261219T190302Z
-SUMMARY:Upper Bracket Semifinal 2: SHIN vs PPG
-UID:cs-go-1871770@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Valorant\nTournament: Spike Series - Convergence EMEA - Türkiye 2026\nMatch Type: Best Of\nResult: Misa Esports: 2 | Fire Flux Esports: 0\nStream: https://www.twitch.tv/SpikeseriesTR
 DTEND:20261220T203610Z
 DTSTART:20261220T185420Z
@@ -1862,13 +1834,6 @@ DTEND:20261220T182653Z
 DTSTART:20261220T150413Z
 SUMMARY:Upper Bracket Final: TT vs PCFIC
 UID:valorant-1877215@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team chopper: 1 | Team buster: 2\nStream: https://www.twitch.tv/betboom_sb_cs
-DTEND:20261219T210449Z
-DTSTART:20261219T182243Z
-SUMMARY:CHO vs buster
-UID:cs-go-1882362@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
@@ -2046,13 +2011,6 @@ SUMMARY:Nicoract vs ART
 UID:starcraft-2-1897417@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: ESEA - European Finals season 59 2026\nMatch Type: Best Of\nResult: TrafficPills Esports: 0 | TTG Esports: 2\nStream: https://www.twitch.tv/trafficpillsesports
-DTEND:20261219T201903Z
-DTSTART:20261219T184017Z
-SUMMARY:Semifinal 2: TPE vs TTG Esports
-UID:cs-go-1875140@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Mobile Legends: Bang Bang\nTournament: EPL World Series - Southeast Asia season 1 2026\nMatch Type: Best Of\nResult: NAVI Junior: 1 | Aurora Hunters: 2\nStream: https://www.youtube.com/watch?v=e1ESr5ezmmU
 DTEND:20261226T080227Z
 DTSTART:20261226T063829Z
@@ -2123,11 +2081,11 @@ SUMMARY:Grand Final: FF vs NAVI.J
 UID:cs-go-1856471@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: Epicbet Open - Season 2 2026\nMatch Type: Best Of\nResult: HAVU: 2 | INFURITY Gaming: 1\nStream: https://www.twitch.tv/Epicbet1x2
-DTEND:20261219T221028Z
-DTSTART:20261219T190532Z
-SUMMARY:Grand final: HAVU vs INF
-UID:cs-go-1868396@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team VladRagovsky: 1 | Team Shadowkek: 2\nStream: https://www.twitch.tv/betboom_sb_cs
+DTEND:20261223T180313Z
+DTSTART:20261223T151840Z
+SUMMARY:Upper Bracket Semifinal 2: Team VladRagovsky vs Shadowkek
+UID:cs-go-1882379@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Recrent Club: 2 | Rostikfacekid Club: 1\nStream: https://www.twitch.tv/recrent

@@ -2,13 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team buster: 0 | Team Shadowkek: 2\nStream: https://www.twitch.tv/betboom_sb_cs
-DTEND:20261221T205220Z
-DTSTART:20261221T181052Z
-SUMMARY:buster vs Shadowkek
-UID:cs-go-1882364@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team buster: 0 | Team VladRagovsky: 2\nStream: https://www.twitch.tv/betboom_sb_cs
 DTEND:20261220T163209Z
 DTSTART:20261220T151559Z
@@ -16,10 +9,10 @@ SUMMARY:buster vs Team VladRagovsky
 UID:cs-go-1882363@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team chopper: 1 | Team buster: 2\nStream: https://www.twitch.tv/betboom_sb_cs
-DTEND:20261219T210449Z
-DTSTART:20261219T182243Z
-SUMMARY:CHO vs buster
-UID:cs-go-1882362@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team buster: 0 | Team Shadowkek: 2\nStream: https://www.twitch.tv/betboom_sb_cs
+DTEND:20261221T205220Z
+DTSTART:20261221T181052Z
+SUMMARY:buster vs Shadowkek
+UID:cs-go-1882364@tournamentics
 END:VEVENT
 END:VCALENDAR

@@ -1038,11 +1038,11 @@ SUMMARY:WLT vs JA
 UID:kog-1898927@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Team Lynx: 2 | CyberHero: 0\nStream: https://kick.com/epldota_en2
-DTEND:20261219T212722Z
-DTSTART:20261219T190450Z
-SUMMARY:LYNX vs CH
-UID:dota-2-1876580@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nResult: 5star: 2 | Lynn Vision: 0\nStream: https://www.twitch.tv/Trottah
+DTEND:20261229T045310Z
+DTSTART:20261229T030639Z
+SUMMARY:Upper Bracket Final: 5S vs LVG
+UID:cs-go-1865900@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: 7Hope eSports: 0 | ggsel: 2\nStream: https://www.twitch.tv/cisdota2
@@ -1057,13 +1057,6 @@ DTEND:20261226T120859Z
 DTSTART:20261226T100353Z
 SUMMARY:TNT Tropang Alab vs KAG
 UID:kog-1864204@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nResult: 5star: 2 | Lynn Vision: 0\nStream: https://www.twitch.tv/Trottah
-DTEND:20261229T045310Z
-DTSTART:20261229T030639Z
-SUMMARY:Upper Bracket Final: 5S vs LVG
-UID:cs-go-1865900@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Stage 2 Minor 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
@@ -2270,13 +2263,6 @@ SUMMARY:Daxak Club vs Rostik999 Club
 UID:dota-2-1885172@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: Stellar Fest 2 - Lunar Cup 2026\nMatch Type: Best Of\nResult: Unknown Team: 3 | Unknown Team: 0\nStream: https://www.twitch.tv/UrsaTV_eSports
-DTEND:20261219T191553Z
-DTSTART:20261219T184013Z
-SUMMARY:Upper Bracket Semifinal 1: Serral vs Solar
-UID:starcraft-2-1883180@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
 DURATION:PT2H
 DTSTART:20270108T113000Z
@@ -2550,13 +2536,6 @@ SUMMARY:Upper Bracket Semifinal 2: TBD vs TBD
 UID:valorant-1885102@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: 1win Streamers League - #4 2026\nMatch Type: Best Of\nResult: Stariy bog Team: 2 | Gorgc Team: 0\nStream: https://www.twitch.tv/1win_dota_ru
-DTEND:20261219T204622Z
-DTSTART:20261219T184734Z
-SUMMARY:Decider Match: SBT vs Gorgc
-UID:dota-2-1882256@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: Asian Champions League - Challenger season 1 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/acl
 DURATION:PT2H
 DTSTART:20270102T110000Z
@@ -2788,13 +2767,6 @@ SUMMARY:Lower Bracket Final: TBD vs TBD
 UID:mlbb-1875438@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: Punto Gamers Cup - Season 2 2026\nMatch Type: Best Of\nResult: ShindeN: 2 | PAPAGAIO: 0\nStream: https://www.twitch.tv/puntogamers_
-DTEND:20261219T211649Z
-DTSTART:20261219T190302Z
-SUMMARY:Upper Bracket Semifinal 2: SHIN vs PPG
-UID:cs-go-1871770@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Valorant\nTournament: SEN City Classic - 2026\nMatch Type: Best Of\nResult: LOUD: 0 | 100 Thieves: 2\nStream: https://www.youtube.com/watch?v=Oq7iFj0j_pU
 DTEND:20261220T054131Z
 DTSTART:20261220T040053Z
@@ -2802,18 +2774,18 @@ SUMMARY:LOUD vs 100T
 UID:valorant-1881140@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Valorant\nTournament: Spike Series - Convergence EMEA - Türkiye 2026\nMatch Type: Best Of\nResult: Misa Esports: 2 | Fire Flux Esports: 0\nStream: https://www.twitch.tv/SpikeseriesTR
-DTEND:20261220T203610Z
-DTSTART:20261220T185420Z
-SUMMARY:Lower Bracket Semifinal : MISA vs FF
-UID:valorant-1877218@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
 DURATION:PT2H
 DTSTART:20270124T090000Z
 SUMMARY:GDG vs TKL
 UID:kog-1898935@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Valorant\nTournament: Spike Series - Convergence EMEA - Türkiye 2026\nMatch Type: Best Of\nResult: Misa Esports: 2 | Fire Flux Esports: 0\nStream: https://www.twitch.tv/SpikeseriesTR
+DTEND:20261220T203610Z
+DTSTART:20261220T185420Z
+SUMMARY:Lower Bracket Semifinal : MISA vs FF
+UID:valorant-1877218@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:❌ CANCELED\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
@@ -2828,13 +2800,6 @@ DURATION:PT2H
 DTSTART:20270109T190000Z
 SUMMARY:Quarterfinal 1: FAZE.V vs TBD
 UID:cod-mw-1903016@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team chopper: 1 | Team buster: 2\nStream: https://www.twitch.tv/betboom_sb_cs
-DTEND:20261219T210449Z
-DTSTART:20261219T182243Z
-SUMMARY:CHO vs buster
-UID:cs-go-1882362@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: IESF World Championship - 2026\nMatch Type: Best Of\nResult: Kazakhstan: 0 | Lithuania: 2\nStream: https://www.twitch.tv/iesf_cs
@@ -3012,11 +2977,11 @@ SUMMARY:Grand Final: FF vs NAVI.J
 UID:cs-go-1856471@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: Epicbet Open - Season 2 2026\nMatch Type: Best Of\nResult: HAVU: 2 | INFURITY Gaming: 1\nStream: https://www.twitch.tv/Epicbet1x2
-DTEND:20261219T221028Z
-DTSTART:20261219T190532Z
-SUMMARY:Grand final: HAVU vs INF
-UID:cs-go-1868396@tournamentics
+DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - Americas Kickoff 2027\nMatch Type: Best Of\nStream: https://www.kick.com/valorant_americas
+DURATION:PT2H
+DTSTART:20270123T200000Z
+SUMMARY:Upper Bracket Semifinal 1: TBD vs TBD
+UID:valorant-1885101@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: ESL Challenger China - Season 4 2026\nMatch Type: Best Of\nResult: Cloud Rising: 2 | Yakult Brothers.QuestionMark: 0\nStream: https://www.twitch.tv/kdacast2
@@ -3031,13 +2996,6 @@ DTEND:20261225T095440Z
 DTSTART:20261225T082146Z
 SUMMARY:TS.A vs GGS
 UID:dota-2-1872362@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - Americas Kickoff 2027\nMatch Type: Best Of\nStream: https://www.kick.com/valorant_americas
-DURATION:PT2H
-DTSTART:20270123T200000Z
-SUMMARY:Upper Bracket Semifinal 1: TBD vs TBD
-UID:valorant-1885101@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - Pacific Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_pacific
@@ -4328,6 +4286,13 @@ SUMMARY:RED vs FUR
 UID:league-of-legends-1900966@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nResult: Wept Xyloid Melancholy: 2 | Beast Gaming: 0\nStream: https://www.twitch.tv/Trottah
+DTEND:20261227T074439Z
+DTSTART:20261227T055309Z
+SUMMARY:Decider match: WXM vs BG
+UID:cs-go-1865917@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Spirit Academy: 1 | Inner Circle x Insanity: 2\nStream: https://kick.com/epldota_en2
 DTEND:20261221T224645Z
 DTSTART:20261221T192514Z
@@ -4340,13 +4305,6 @@ DTEND:20261224T120844Z
 DTSTART:20261224T103508Z
 SUMMARY:Lower Bracket Quarterfinal 2: Solo vs OverDrive
 UID:cs-go-1882382@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nResult: Wept Xyloid Melancholy: 2 | Beast Gaming: 0\nStream: https://www.twitch.tv/Trottah
-DTEND:20261227T074439Z
-DTSTART:20261227T055309Z
-SUMMARY:Decider match: WXM vs BG
-UID:cs-go-1865917@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
@@ -4501,13 +4459,6 @@ DURATION:PT2H
 DTSTART:20270122T190000Z
 SUMMARY:RIYF vs C9.NY
 UID:cod-mw-1845249@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: ESEA - European Finals season 59 2026\nMatch Type: Best Of\nResult: TrafficPills Esports: 0 | TTG Esports: 2\nStream: https://www.twitch.tv/trafficpillsesports
-DTEND:20261219T201903Z
-DTSTART:20261219T184017Z
-SUMMARY:Semifinal 2: TPE vs TTG Esports
-UID:cs-go-1875140@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
@@ -4839,13 +4790,6 @@ SUMMARY:FNC vs SHFT
 UID:league-of-legends-1853493@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: Spanish Circuit - Winter 2026\nMatch Type: Best Of\nResult: KORVAX: 2 | GRINGOS: 1\nStream: https://www.twitch.tv/x9nium
-DTEND:20261219T205156Z
-DTSTART:20261219T181205Z
-SUMMARY:Grand Final: KVX vs GRG
-UID:cs-go-1883265@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: GLuck Community RAVE - 2026\nMatch Type: Best Of\nResult: RCSF x crazytime: 1 | Nightmare Esports: 0\nStream: No official stream linked
 DTEND:20261226T104401Z
 DTSTART:20261226T094423Z
@@ -5019,13 +4963,6 @@ DTEND:20261227T061104Z
 DTSTART:20261227T051529Z
 SUMMARY:PRO vs AH
 UID:mlbb-1892200@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: DraculaN - Season 8 2026\nMatch Type: Best Of\nResult: B8: 2 | WBT: 0\nStream: https://kick.com/draculancs
-DTEND:20261219T205832Z
-DTSTART:20261219T190225Z
-SUMMARY:Lower Bracket Semifinals: B8 vs WBT
-UID:cs-go-1865431@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - EMEA Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_emea

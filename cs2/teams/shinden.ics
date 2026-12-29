@@ -9,6 +9,13 @@ SUMMARY:Grand Final: SHIN vs 9z
 UID:cs-go-1871774@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:❌ CANCELED\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DURATION:PT2H
+DTSTART:20270102T180000Z
+SUMMARY:Quarterfinal 2: SHIN vs TdP
+UID:cs-go-1900151@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270102T180000Z
@@ -21,19 +28,5 @@ DTEND:20261219T234523Z
 DTSTART:20261219T220927Z
 SUMMARY:Upper Bracket Final: 9z vs SHIN
 UID:cs-go-1871771@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: Punto Gamers Cup - Season 2 2026\nMatch Type: Best Of\nResult: ShindeN: 2 | PAPAGAIO: 0\nStream: https://www.twitch.tv/puntogamers_
-DTEND:20261219T211649Z
-DTSTART:20261219T190302Z
-SUMMARY:Upper Bracket Semifinal 2: SHIN vs PPG
-UID:cs-go-1871770@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:❌ CANCELED\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
-DURATION:PT2H
-DTSTART:20270102T180000Z
-SUMMARY:Quarterfinal 2: SHIN vs TdP
-UID:cs-go-1900151@tournamentics
 END:VEVENT
 END:VCALENDAR

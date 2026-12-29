@@ -2,18 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: ESEA - European Finals season 59 2026\nMatch Type: Best Of\nResult: TrafficPills Esports: 0 | TTG Esports: 2\nStream: https://www.twitch.tv/trafficpillsesports
-DTEND:20261219T201903Z
-DTSTART:20261219T184017Z
-SUMMARY:Semifinal 2: TPE vs TTG Esports
-UID:cs-go-1875140@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: ESEA - North American Finals season 59 2026\nMatch Type: Best Of\nResult: FarmVille: 2 | kairo: 1\nStream: https://kick.com/sv_theunknown
-DTEND:20261220T043538Z
-DTSTART:20261220T014159Z
-SUMMARY:Semifinal 2: FV vs kairo
-UID:cs-go-1877806@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: ESEA - European Finals season 59 2026\nMatch Type: Best Of\nResult: Falcons Force: 2 | TTG Esports: 1\nStream: https://kick.com/analyticvictor
+DTEND:20261220T214811Z
+DTSTART:20261220T184846Z
+SUMMARY:Grand Final: FAL.F vs TTG Esports
+UID:cs-go-1875141@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: ESEA - North American Finals season 59 2026\nMatch Type: Best Of\nResult: Marsborne: 2 | feet67: 0\nStream: https://www.twitch.tv/marsbornegaming
@@ -23,11 +16,11 @@ SUMMARY:Semifinal 1: MARS vs feet67
 UID:cs-go-1877805@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: ESEA - European Finals season 59 2026\nMatch Type: Best Of\nResult: Falcons Force: 2 | TTG Esports: 1\nStream: https://kick.com/analyticvictor
-DTEND:20261220T214811Z
-DTSTART:20261220T184846Z
-SUMMARY:Grand Final: FAL.F vs TTG Esports
-UID:cs-go-1875141@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: ESEA - North American Finals season 59 2026\nMatch Type: Best Of\nResult: FarmVille: 2 | kairo: 1\nStream: https://kick.com/sv_theunknown
+DTEND:20261220T043538Z
+DTSTART:20261220T014159Z
+SUMMARY:Semifinal 2: FV vs kairo
+UID:cs-go-1877806@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: ESEA - North American Finals season 59 2026\nMatch Type: Best Of\nResult: Marsborne: 2 | FarmVille: 0\nStream: https://www.twitch.tv/bonamant
