@@ -569,6 +569,13 @@ SUMMARY:Winners match: 5S vs WXM
 UID:cs-go-1865915@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: Asian Champions League - Challenger season 1 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/acl
+DURATION:PT2H
+DTSTART:20270103T070000Z
+SUMMARY:Semifinal 1: TBD vs TBD
+UID:cs-go-1900165@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
 DURATION:PT2H
 DTSTART:20270105T090000Z
@@ -1017,13 +1024,6 @@ SUMMARY:Upper Bracket Semifinal 2: PSN.A vs EAC
 UID:cs-go-1885232@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: WIMOK: 1 | BALU TEAM: 2\nStream: https://kick.com/united21_en
-DTEND:20261219T170938Z
-DTSTART:20261219T143305Z
-SUMMARY:Elimination match: WIMOK vs BALU TEAM
-UID:cs-go-1868406@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: ESEA - European Finals season 59 2026\nMatch Type: Best Of\nResult: TrafficPills Esports: 0 | TTG Esports: 2\nStream: https://www.twitch.tv/trafficpillsesports
 DTEND:20261219T201903Z
 DTSTART:20261219T184017Z
@@ -1066,11 +1066,11 @@ SUMMARY:Upper Bracket Semifinal 2: Team VladRagovsky vs Shadowkek
 UID:cs-go-1882379@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: Asian Champions League - Challenger season 1 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/acl
-DURATION:PT2H
-DTSTART:20270103T070000Z
-SUMMARY:Semifinal 1: TBD vs TBD
-UID:cs-go-1900165@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nResult: South Park: 2 | Passion Academy: 1\nStream: No official stream linked
+DTEND:20261227T114500Z
+DTSTART:20261227T090000Z
+SUMMARY:South Park vs PSN.A
+UID:cs-go-1903156@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team chopper: 0 | Team Aunkere: 2\nStream: https://www.twitch.tv/betboom_sb_cs

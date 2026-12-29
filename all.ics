@@ -4503,13 +4503,6 @@ SUMMARY:RIYF vs C9.NY
 UID:cod-mw-1845249@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: WIMOK: 1 | BALU TEAM: 2\nStream: https://kick.com/united21_en
-DTEND:20261219T170938Z
-DTSTART:20261219T143305Z
-SUMMARY:Elimination match: WIMOK vs BALU TEAM
-UID:cs-go-1868406@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: ESEA - European Finals season 59 2026\nMatch Type: Best Of\nResult: TrafficPills Esports: 0 | TTG Esports: 2\nStream: https://www.twitch.tv/trafficpillsesports
 DTEND:20261219T201903Z
 DTSTART:20261219T184017Z
@@ -4585,6 +4578,13 @@ DURATION:PT2H
 DTSTART:20270117T160000Z
 SUMMARY:GX vs SK
 UID:league-of-legends-1853482@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nResult: South Park: 2 | Passion Academy: 1\nStream: No official stream linked
+DTEND:20261227T114500Z
+DTSTART:20261227T090000Z
+SUMMARY:South Park vs PSN.A
+UID:cs-go-1903156@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Rainbow 6 Siege\nTournament: Six Invitational - Asia Closed Qualifier 2027\nMatch Type: Best Of\nResult: Elevate: 2 | The 5 : 0\nStream: https://www.twitch.tv/tiakycasts
