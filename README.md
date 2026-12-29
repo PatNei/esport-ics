@@ -67,7 +67,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (124)</summary>
+<summary>Teams (121)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [100RA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/100ra.ics)
@@ -102,7 +102,6 @@ Subscribe to every match across all games:
 - [FlyQuest](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/flyquest-cs-go.ics)
 - [fnatic](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fnatic-cs-go.ics)
 - [Fortress](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fortress.ics)
-- [FORZE Reload](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/forze-reload.ics)
 - [G300](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/g300.ics)
 - [Glitch Agency](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/glitch-cs-go.ics)
 - [GRINGOS](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/gringos.ics)
@@ -110,7 +109,6 @@ Subscribe to every match across all games:
 - [Haze](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/haze.ics)
 - [HDC LAB](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/hdc-lab.ics)
 - [Heroic](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/heroic.ics)
-- [HOTU](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/hotu.ics)
 - [Imperial](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/imperial-cs-go.ics)
 - [INFURITY Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/infurity-gaming.ics)
 - [Inner Circle Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/inner-circle-esports.ics)
@@ -160,7 +158,6 @@ Subscribe to every match across all games:
 - [ShindeN](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/shinden.ics)
 - [South Park](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/south-park.ics)
 - [Spectre Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/spectre-esports.ics)
-- [STATE](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/state.ics)
 - [STRASHLIKI](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/strashliki.ics)
 - [tao toma](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/tao-toma.ics)
 - [Team Aunkere](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/team-aunkere.ics)

@@ -156,25 +156,11 @@ SUMMARY:CRR vs M80
 UID:cod-mw-1845257@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: DraculaN - Season 8 2026\nMatch Type: Best Of\nResult: STATE: 0 | WBT: 2\nStream: https://kick.com/draculancsb
-DTEND:20261219T134324Z
-DTSTART:20261219T120135Z
-SUMMARY:Lower Bracket Quarterfinal 2: STA vs WBT
-UID:cs-go-1865429@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: LEC - Winter 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/lec
 DURATION:PT2H
 DTSTART:20270131T130000Z
 SUMMARY:GX vs SHFT
 UID:league-of-legends-1853503@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: eXTREMESLAND - Stage 2 2026\nMatch Type: Best Of\nResult: 100RA: 2 | Lynn Vision: 1\nStream: https://www.twitch.tv/extremeslandasia
-DTEND:20261219T141234Z
-DTSTART:20261219T115331Z
-SUMMARY:Decider match: 100RA vs LVG
-UID:cs-go-1876562@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Natus Vincere: 2 | CyberHero: 0\nStream: https://kick.com/epldota_en2
@@ -266,13 +252,6 @@ DURATION:PT2H
 DTSTART:20270119T100000Z
 SUMMARY:Mid Bracket Round 2 match 1: TBD vs TBD
 UID:valorant-1885014@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Season 11 2026\nMatch Type: Best Of\nResult: FORZE Reload: 0 | Fire Flux Esports: 2\nStream: https://kick.com/eplcs_en
-DTEND:20261219T135101Z
-DTSTART:20261219T115535Z
-SUMMARY:Quarterfinal 2: FORZE.R vs FF
-UID:cs-go-1856465@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: CBLOL - Cup 2027\nMatch Type: Best Of\nStream: https://twitch.tv/cblol
@@ -4097,9 +4076,9 @@ SUMMARY:Lower Bracket Final: TBD vs TBD
 UID:valorant-1885122@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/cisdota2
+DESCRIPTION:🔴 LIVE NOW\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/cisdota2
 DURATION:PT2H
-DTSTART:20261229T120000Z
+DTSTART:20261229T120159Z
 SUMMARY:Lower bracket final: Z10 vs Legends Gaming
 UID:dota-2-1872383@tournamentics
 END:VEVENT
@@ -5593,13 +5572,6 @@ DURATION:PT2H
 DTSTART:20270113T060000Z
 SUMMARY:LGD vs EDG
 UID:kog-1878579@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: DraculaN - Season 8 2026\nMatch Type: Best Of\nResult: B8: 2 | HOTU: 1\nStream: https://kick.com/draculancs
-DTEND:20261219T151718Z
-DTSTART:20261219T120100Z
-SUMMARY:Lower Bracket Quarterfinal 1: B8 vs HOTU
-UID:cs-go-1865430@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - EMEA Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_emea

@@ -142,25 +142,11 @@ SUMMARY:Decider Match: DEPO vs WW
 UID:cs-go-1885402@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: DraculaN - Season 8 2026\nMatch Type: Best Of\nResult: STATE: 0 | WBT: 2\nStream: https://kick.com/draculancsb
-DTEND:20261219T134324Z
-DTSTART:20261219T120135Z
-SUMMARY:Lower Bracket Quarterfinal 2: STA vs WBT
-UID:cs-go-1865429@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: eXTREMESLAND - Stage 2 2026\nMatch Type: Best Of\nResult: TYLOO: 0 | BC.Game Esports: 2\nStream: https://www.twitch.tv/extremeslandasia
 DTEND:20261220T113019Z
 DTSTART:20261220T095809Z
 SUMMARY:Grand final: TYLOO vs BCG
 UID:cs-go-1876568@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: eXTREMESLAND - Stage 2 2026\nMatch Type: Best Of\nResult: 100RA: 2 | Lynn Vision: 1\nStream: https://www.twitch.tv/extremeslandasia
-DTEND:20261219T141234Z
-DTSTART:20261219T115331Z
-SUMMARY:Decider match: 100RA vs LVG
-UID:cs-go-1876562@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: LG UltraGear Cup - 2026\nMatch Type: Best Of\nResult: DEPO: 1 | Chaos Enforcers: 0\nStream: https://kick.com/dutchboycasts
@@ -212,6 +198,13 @@ SUMMARY:Round of 16 Match 8: RCSF x crazytime vs Nightmare Esports
 UID:cs-go-1896950@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: Epicbet Open - Season 2 2026\nMatch Type: Best Of\nResult: HAVU: 2 | INFURITY Gaming: 1\nStream: https://www.twitch.tv/Epicbet1x2
+DTEND:20261219T221028Z
+DTSTART:20261219T190532Z
+SUMMARY:Grand final: HAVU vs INF
+UID:cs-go-1868396@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: BLAST Bounty - North American Qualifier season 1 2027\nMatch Type: Best Of\nStream: No official stream linked
 DURATION:PT2H
 DTSTART:20270102T170000Z
@@ -231,13 +224,6 @@ DTEND:20261221T152141Z
 DTSTART:20261221T114936Z
 SUMMARY:Semifinal 2: GLT vs NAVI.J
 UID:cs-go-1856468@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Season 11 2026\nMatch Type: Best Of\nResult: FORZE Reload: 0 | Fire Flux Esports: 2\nStream: https://kick.com/eplcs_en
-DTEND:20261219T135101Z
-DTSTART:20261219T115535Z
-SUMMARY:Quarterfinal 2: FORZE.R vs FF
-UID:cs-go-1856465@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team VladRagovsky: 1 | Team chopper: 2\nStream: https://www.twitch.tv/betboom_sb_cs
@@ -821,13 +807,6 @@ SUMMARY:Upper Bracket Round 1 match 4: Invicta vs EAC
 UID:cs-go-1885230@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: DraculaN - Season 8 2026\nMatch Type: Best Of\nResult: B8: 2 | HOTU: 1\nStream: https://kick.com/draculancs
-DTEND:20261219T151718Z
-DTSTART:20261219T120100Z
-SUMMARY:Lower Bracket Quarterfinal 1: B8 vs HOTU
-UID:cs-go-1865430@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: KOMANDA: 2 | BALU TEAM: 0\nStream: https://kick.com/united21_en
 DTEND:20261220T105607Z
 DTSTART:20261220T091430Z
@@ -980,13 +959,6 @@ DURATION:PT2H
 DTSTART:20270104T113000Z
 SUMMARY:Semifinal 2: TBD vs TBD
 UID:cs-go-1903131@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team VladRagovsky: 1 | Team Shadowkek: 2\nStream: https://www.twitch.tv/betboom_sb_cs
-DTEND:20261223T180313Z
-DTSTART:20261223T151840Z
-SUMMARY:Upper Bracket Semifinal 2: Team VladRagovsky vs Shadowkek
-UID:cs-go-1882379@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: CCT Europe - Contenders #12 2026\nMatch Type: Best Of\nResult: Fortress: 1 | ENCELADE: 2\nStream: https://kick.com/cct_cs3
@@ -1325,11 +1297,11 @@ SUMMARY:Grand Final: FF vs NAVI.J
 UID:cs-go-1856471@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: Epicbet Open - Season 2 2026\nMatch Type: Best Of\nResult: HAVU: 2 | INFURITY Gaming: 1\nStream: https://www.twitch.tv/Epicbet1x2
-DTEND:20261219T221028Z
-DTSTART:20261219T190532Z
-SUMMARY:Grand final: HAVU vs INF
-UID:cs-go-1868396@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team VladRagovsky: 1 | Team Shadowkek: 2\nStream: https://www.twitch.tv/betboom_sb_cs
+DTEND:20261223T180313Z
+DTSTART:20261223T151840Z
+SUMMARY:Upper Bracket Semifinal 2: Team VladRagovsky vs Shadowkek
+UID:cs-go-1882379@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nResult: South Park: 2 | Passion Academy: 1\nStream: No official stream linked

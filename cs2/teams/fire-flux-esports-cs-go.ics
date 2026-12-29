@@ -2,24 +2,17 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Season 11 2026\nMatch Type: Best Of\nResult: Fire Flux Esports: 3 | NAVI Junior: 0\nStream: https://kick.com/eplcs_en
-DTEND:20261223T123405Z
-DTSTART:20261223T090745Z
-SUMMARY:Grand Final: FF vs NAVI.J
-UID:cs-go-1856471@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Season 11 2026\nMatch Type: Best Of\nResult: FORZE Reload: 0 | Fire Flux Esports: 2\nStream: https://kick.com/eplcs_en
-DTEND:20261219T135101Z
-DTSTART:20261219T115535Z
-SUMMARY:Quarterfinal 2: FORZE.R vs FF
-UID:cs-go-1856465@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Season 11 2026\nMatch Type: Best Of\nResult: Nice Try: 1 | Fire Flux Esports: 2\nStream: https://kick.com/eplcs_en
 DTEND:20261221T111310Z
 DTSTART:20261221T091252Z
 SUMMARY:Semifinal 1: Nice Try vs FF
 UID:cs-go-1856467@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Season 11 2026\nMatch Type: Best Of\nResult: Fire Flux Esports: 3 | NAVI Junior: 0\nStream: https://kick.com/eplcs_en
+DTEND:20261223T123405Z
+DTSTART:20261223T090745Z
+SUMMARY:Grand Final: FF vs NAVI.J
+UID:cs-go-1856471@tournamentics
 END:VEVENT
 END:VCALENDAR

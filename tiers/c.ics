@@ -121,13 +121,6 @@ SUMMARY:WZ vs SYG
 UID:kog-1898900@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: DraculaN - Season 8 2026\nMatch Type: Best Of\nResult: STATE: 0 | WBT: 2\nStream: https://kick.com/draculancsb
-DTEND:20261219T134324Z
-DTSTART:20261219T120135Z
-SUMMARY:Lower Bracket Quarterfinal 2: STA vs WBT
-UID:cs-go-1865429@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: V: 0 | Yellow Submarine: 2\nStream: https://kick.com/epldota_en2
 DTEND:20261225T145403Z
 DTSTART:20261225T130312Z
@@ -800,13 +793,6 @@ SUMMARY:Grand Final: HERO vs B8
 UID:cs-go-1865433@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: DraculaN - Season 8 2026\nMatch Type: Best Of\nResult: B8: 2 | HOTU: 1\nStream: https://kick.com/draculancs
-DTEND:20261219T151718Z
-DTSTART:20261219T120100Z
-SUMMARY:Lower Bracket Quarterfinal 1: B8 vs HOTU
-UID:cs-go-1865430@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Natus Vincere: 3 | LEGION: 0\nStream: https://kick.com/epldota_en2
 DTEND:20261228T192842Z
 DTSTART:20261228T160129Z
@@ -835,9 +821,9 @@ SUMMARY:LTG vs BYG
 UID:kog-1898889@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/cisdota2
+DESCRIPTION:🔴 LIVE NOW\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/cisdota2
 DURATION:PT2H
-DTSTART:20261229T120000Z
+DTSTART:20261229T120159Z
 SUMMARY:Lower bracket final: Z10 vs Legends Gaming
 UID:dota-2-1872383@tournamentics
 END:VEVENT
