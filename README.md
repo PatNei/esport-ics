@@ -66,7 +66,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (120)</summary>
+<summary>Teams (117)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [100RA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/100ra.ics)
@@ -92,7 +92,6 @@ Subscribe to every match across all games:
 - [Elimai Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/elimai-esports.ics)
 - [ENCELADE](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/encelade.ics)
 - [Esport Academy Copenhagen](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/esport-academy-copenhagen.ics)
-- [EYEBALLERS](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/eyeballers.ics)
 - [FAKEDOI](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fakedoi.ics)
 - [Falcons Force](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/falcons-force.ics)
 - [FarmVille](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/farmville.ics)
@@ -116,7 +115,6 @@ Subscribe to every match across all games:
 - [JUMBO TEAM](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/jumbo-team.ics)
 - [kairo](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/kairo.ics)
 - [Kaleido Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/kaleido.ics)
-- [Kappa Bar](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/kappa-bar.ics)
 - [Kazakhstan](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/kazakhstan-cs-go.ics)
 - [KOMANDA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/komanda-cs-go.ics)
 - [KORVAX](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/korvax.ics)
@@ -126,7 +124,6 @@ Subscribe to every match across all games:
 - [LUNTIKI](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/luntiki.ics)
 - [Lynn Vision](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/lynn-vision.ics)
 - [Marsborne](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/marsborne.ics)
-- [MASONIC](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/masonic.ics)
 - [Mix5](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/mix5.ics)
 - [Mongolia](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/mongolia.ics)
 - [Morningstar](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/morningstar.ics)

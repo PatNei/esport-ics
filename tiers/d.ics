@@ -1430,13 +1430,6 @@ SUMMARY:Upper Bracket Quarterfinal 2: OverDrive vs Shadowkek
 UID:cs-go-1882377@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: Epicbet Open - Season 2 2026\nMatch Type: Best Of\nResult: HAVU: 2 | MASONIC: 1\nStream: https://www.twitch.tv/Epicbet1x2
-DTEND:20261219T154039Z
-DTSTART:20261219T130644Z
-SUMMARY:Semifinal 1: HAVU vs MSC
-UID:cs-go-1868394@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: 1win Streamers League - #4 2026\nMatch Type: Best Of\nResult: Stariy bog Team: 2 | Gorgc Team: 0\nStream: https://www.twitch.tv/1win_dota_ru
 DTEND:20261219T204622Z
 DTSTART:20261219T184734Z
@@ -1458,6 +1451,13 @@ SUMMARY:Decider match: MSTAR vs KG
 UID:cs-go-1865909@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: Asian Champions League - Challenger season 1 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/acl
+DURATION:PT2H
+DTSTART:20270102T110000Z
+SUMMARY:Quarterfinal 4: NEXVOID vs TBD
+UID:cs-go-1900163@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Rostikfacekid Club: 2 | Stariy Bog Club: 1\nStream: https://www.twitch.tv/winlinestarseries
 DTEND:20261220T134230Z
 DTSTART:20261220T101740Z
@@ -1477,13 +1477,6 @@ DTEND:20261220T200824Z
 DTSTART:20261220T181658Z
 SUMMARY:OverDrive vs StRoGo
 UID:cs-go-1882371@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: Asian Champions League - Challenger season 1 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/acl
-DURATION:PT2H
-DTSTART:20270102T110000Z
-SUMMARY:Quarterfinal 4: NEXVOID vs TBD
-UID:cs-go-1900163@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
@@ -2009,13 +2002,6 @@ DTEND:20261228T114258Z
 DTSTART:20261228T092049Z
 SUMMARY:Grand Final: KOMANDA vs EAC
 UID:cs-go-1885235@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: Svenska Cupen - 2026\nMatch Type: Best Of\nResult: Kappa Bar: 0 | EYEBALLERS: 2\nStream: https://www.twitch.tv/fragbite
-DTEND:20261219T141027Z
-DTSTART:20261219T130234Z
-SUMMARY:Third Place Match: KAPPA vs EYE
-UID:cs-go-1865091@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: 3D!+Pomi Series - Winter 2026\nMatch Type: Best Of\nResult: Unknown Team: 0 | Unknown Team: 2\nStream: https://www.twitch.tv/3dclanru
