@@ -649,7 +649,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (26)</summary>
+<summary>Teams (25)</summary>
 
 - [ Vigor Apex](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/vigor-apex.ics)
 - [Aurevia Team](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/aurevia-team.ics)
@@ -675,7 +675,6 @@ Subscribe to every match across all games:
 - [Team Spirit](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/team-spirit-mlbb.ics)
 - [Team Yandex](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/team-yandex-mlbb.ics)
 - [The MongolZ](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/the-mongolz-mlbb.ics)
-- [Titan Esports Club AR](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/titan-esports-club-mlbb.ics)
 - [Valee Thai Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/valee-thai-esports-mlbb.ics)
 
 </details>

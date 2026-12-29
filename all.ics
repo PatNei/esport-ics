@@ -282,13 +282,6 @@ SUMMARY:5S vs BG
 UID:cs-go-1865913@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: 1win Streamers League - #4 2026\nMatch Type: Best Of\nResult: Stray Team: 2 | Lizok_ssk Team: 0\nStream: https://www.twitch.tv/1win_dota_ru
-DTEND:20261219T142445Z
-DTSTART:20261219T122536Z
-SUMMARY:Winners Match: Stray vs Lizok_ssk Team
-UID:dota-2-1882249@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270104T180000Z
@@ -576,6 +569,13 @@ SUMMARY:P- vs V
 UID:dota-2-1885049@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20261231T132000Z
+SUMMARY:Nicoract vs Shameless
+UID:starcraft-2-1883230@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - Americas Kickoff 2027\nMatch Type: Best Of\nStream: https://www.kick.com/valorant_americas
 DURATION:PT2H
 DTSTART:20270114T200000Z
@@ -583,18 +583,18 @@ SUMMARY:Upper Bracket Round 1 match 1: LEV vs MIBR
 UID:valorant-1885093@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Major 1 Qualifiers 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
-DURATION:PT2H
-DTSTART:20270207T220000Z
-SUMMARY:VAN vs C9.NY
-UID:cod-mw-1845279@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
 DURATION:PT2H
 DTSTART:20270106T143000Z
 SUMMARY:Round 3: TBD vs TBD
 UID:mlbb-1875408@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Major 1 Qualifiers 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
+DURATION:PT2H
+DTSTART:20270207T220000Z
+SUMMARY:VAN vs C9.NY
+UID:cod-mw-1845279@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: CCT Europe - Contenders #12 2026\nMatch Type: Best Of\nResult: DNK: 2 | ENCELADE: 1\nStream: https://kick.com/cct_cs3
@@ -2424,6 +2424,13 @@ SUMMARY:Quarterfinal 1: PCIFIC vs BBV
 UID:cs-go-1903126@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20261231T152000Z
+SUMMARY:Shameless vs Percival
+UID:starcraft-2-1883227@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
 DURATION:PT2H
 DTSTART:20270112T120000Z
@@ -2634,11 +2641,11 @@ SUMMARY:WIMOK vs Prestige Academy
 UID:cs-go-1903137@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
+DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
 DURATION:PT2H
-DTSTART:20270118T120000Z
-SUMMARY:GDG vs WZ
-UID:kog-1898924@tournamentics
+DTSTART:20261231T140000Z
+SUMMARY:ByuN vs Zoun
+UID:starcraft-2-1883238@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Yellow Submarine: 2 | Monaspa: 0\nStream: https://www.twitch.tv/cisdota2
@@ -2646,6 +2653,13 @@ DTEND:20261219T165154Z
 DTSTART:20261219T151812Z
 SUMMARY:YeS vs Mnsp
 UID:dota-2-1872340@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
+DURATION:PT2H
+DTSTART:20270118T120000Z
+SUMMARY:GDG vs WZ
+UID:kog-1898924@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - Europe season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
@@ -3432,6 +3446,13 @@ SUMMARY:Grand Final: TBD vs TBD
 UID:valorant-1885088@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20261231T120000Z
+SUMMARY:Zoun vs Shameless
+UID:starcraft-2-1883225@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
 DURATION:PT2H
 DTSTART:20270112T060000Z
@@ -3654,6 +3675,13 @@ DTEND:20261220T044310Z
 DTSTART:20261220T030001Z
 SUMMARY:3rd place decider: Mongolia vs ROU
 UID:cs-go-1881109@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
+DURATION:PT2H
+DTSTART:20261231T164000Z
+SUMMARY:ByuN vs Rogue
+UID:starcraft-2-1883236@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
@@ -4153,11 +4181,11 @@ SUMMARY:LOS vs FUR
 UID:league-of-legends-1900955@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nResult: FUT Esports: 3 | Titan Esports Club AR: 2\nStream: https://www.youtube.com/watch?v=JJ8lfUTvGvs
-DTEND:20261219T152412Z
-DTSTART:20261219T122504Z
-SUMMARY:Semifinal 2: FUT vs TEC.AR
-UID:mlbb-1875343@tournamentics
+DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
+DURATION:PT2H
+DTSTART:20261231T144000Z
+SUMMARY:ByuN vs Percival
+UID:starcraft-2-1883235@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - Americas Kickoff 2027\nMatch Type: Best Of\nStream: https://www.kick.com/valorant_americas
@@ -4909,18 +4937,18 @@ SUMMARY:YeS vs MODUS
 UID:dota-2-1876596@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: MODUS: 2 | ggsel: 0\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261224T154735Z
-DTSTART:20261224T140604Z
-SUMMARY:MODUS vs GGS
-UID:dota-2-1872359@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team VladRagovsky: 1 | Team chopper: 2\nStream: https://www.twitch.tv/betboom_sb_cs
 DTEND:20261223T213707Z
 DTSTART:20261223T184541Z
 SUMMARY:Lower Bracket Quarterfinal 1: Team VladRagovsky vs CHO
 UID:cs-go-1882381@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: MODUS: 2 | ggsel: 0\nStream: https://www.twitch.tv/cisdota2
+DTEND:20261224T154735Z
+DTSTART:20261224T140604Z
+SUMMARY:MODUS vs GGS
+UID:dota-2-1872359@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
@@ -5712,6 +5740,13 @@ DURATION:PT2H
 DTSTART:20270115T200000Z
 SUMMARY:Upper Bracket Round 1 match 3: KRÜ vs YFP
 UID:valorant-1885095@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
+DURATION:PT2H
+DTSTART:20261231T160000Z
+SUMMARY:Rogue vs Shameless
+UID:starcraft-2-1883232@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: 3D!+Pomi Series - Winter 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/3dclanru
