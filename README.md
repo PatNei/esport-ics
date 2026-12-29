@@ -29,11 +29,10 @@ Subscribe to every match across all games:
 - [**All C Tier Counter-Strike 2 matches (.ics)**](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/tiers/c.ics)
 
 <details>
-<summary>Leagues (5)</summary>
+<summary>Leagues (4)</summary>
 
 - [BLAST Bounty](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-blast-bounty.ics)
 - [DraculaN](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-draculan.ics)
-- [ESL Challenger League](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-esl-challenger-league.ics)
 - [RES Showdown](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-res-showdown-fall.ics)
 - [Roman Imperium Cup](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-roman-imperium-cup.ics)
 

@@ -2,6 +2,20 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
+DURATION:PT2H
+DTSTART:20261230T120000Z
+SUMMARY:SHIN vs Classic
+UID:starcraft-2-1903237@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
+DURATION:PT2H
+DTSTART:20261230T144000Z
+SUMMARY:MaxPax vs Solar
+UID:starcraft-2-1903241@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nResult: Unknown Team: 2 | Unknown Team: 0\nStream: https://www.twitch.tv/wardiii
 DTEND:20261220T163852Z
 DTSTART:20261220T160639Z
@@ -63,6 +77,20 @@ DTEND:20261222T125324Z
 DTSTART:20261222T122906Z
 SUMMARY:ShoWTimE vs MilkiCow
 UID:starcraft-2-1883211@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
+DURATION:PT2H
+DTSTART:20261230T132000Z
+SUMMARY:herO vs Solar
+UID:starcraft-2-1903239@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
+DURATION:PT2H
+DTSTART:20261230T140000Z
+SUMMARY:Clem vs Classic
+UID:starcraft-2-1903240@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
@@ -133,6 +161,13 @@ DTEND:20261222T122456Z
 DTSTART:20261222T120601Z
 SUMMARY:youngYakov vs MilkiCow
 UID:starcraft-2-1883210@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
+DURATION:PT2H
+DTSTART:20261230T124000Z
+SUMMARY:MaxPax vs SHIN
+UID:starcraft-2-1903238@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii

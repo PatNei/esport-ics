@@ -2,11 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nResult: TheChampionGG: 0 | Bad Beavers: 2\nStream: No official stream linked
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
 DURATION:PT2H
-DTSTART:20261226T113000Z
-SUMMARY:TheChampionGG vs BBV
-UID:cs-go-1903151@tournamentics
+DTSTART:20261230T163000Z
+SUMMARY:Round 1 match 8: OldMix vs TheChampionGG
+UID:cs-go-1903125@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
@@ -14,12 +14,5 @@ DURATION:PT2H
 DTSTART:20270106T090000Z
 SUMMARY:Elimination match: Mix5 vs TheChampionGG
 UID:cs-go-1903154@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
-DURATION:PT2H
-DTSTART:20261230T163000Z
-SUMMARY:Round 1 match 8: OldMix vs TheChampionGG
-UID:cs-go-1903125@tournamentics
 END:VEVENT
 END:VCALENDAR
