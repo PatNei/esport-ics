@@ -481,6 +481,10 @@ Subscribe to every match across all games:
 
 </details>
 
+### A Tier
+
+- [**All A Tier Call of Duty matches (.ics)**](https://raw.githubusercontent.com/PatNei/esport-ics/main/cod-mw/tiers/a.ics)
+
 <details>
 <summary>Teams (12)</summary>
 

@@ -30,6 +30,13 @@ SUMMARY:Upper Bracket Quarterfinal 1: T1 vs TBD
 UID:valorant-1885003@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Minor season 2 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
+DURATION:PT2H
+DTSTART:20270110T203000Z
+SUMMARY:Semifinal 2: TBD vs TBD
+UID:cod-mw-1903021@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: HULIGANI: 1 | V: 2\nStream: https://kick.com/epldota_en2
 DTEND:20261220T210934Z
 DTSTART:20261220T173526Z
@@ -47,7 +54,7 @@ BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/lamm1k
 DURATION:PT2H
 DTSTART:20261230T030000Z
-SUMMARY:Lower Bracket Final: LVG vs TBD
+SUMMARY:Lower Bracket Final: LVG vs WXM
 UID:cs-go-1865902@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -499,8 +506,15 @@ SUMMARY:Grand Final: Haze vs DNK
 UID:cs-go-1873600@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/lamm1k
+DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Minor season 2 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
 DURATION:PT2H
+DTSTART:20270110T190000Z
+SUMMARY:Semifinal 1: TBD vs TBD
+UID:cod-mw-1903020@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nResult: Morningstar: 0 | Wept Xyloid Melancholy: 2\nStream: https://www.twitch.tv/lamm1k
+DTEND:20261229T072438Z
 DTSTART:20261229T053100Z
 SUMMARY:Lower Bracket Semifinal: MSTAR vs WXM
 UID:cs-go-1865901@tournamentics
@@ -525,6 +539,13 @@ DURATION:PT2H
 DTSTART:20270122T060000Z
 SUMMARY:TKL vs WZ
 UID:kog-1898928@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Minor season 2 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
+DURATION:PT2H
+DTSTART:20270108T190000Z
+SUMMARY:Round 1 match 2: CRR vs TBD
+UID:cod-mw-1903009@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: GPK Club: 3 | Daxak Club: 1\nStream: https://www.twitch.tv/winlinestarseries
@@ -1045,6 +1066,13 @@ SUMMARY:Upper Bracket Final: 5S vs LVG
 UID:cs-go-1865900@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Minor season 2 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
+DURATION:PT2H
+DTSTART:20270108T190000Z
+SUMMARY:Round 1 match 1: RIYF vs TBD
+UID:cod-mw-1903008@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Daxak Club: 2 | NS Club: 0\nStream: https://www.twitch.tv/winlinestarseries
 DTEND:20261227T150015Z
 DTSTART:20261227T130212Z
@@ -1309,6 +1337,13 @@ DURATION:PT2H
 DTSTART:20270103T210000Z
 SUMMARY:Semifinal 1: TBD vs TBD
 UID:cs-go-1900154@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Minor season 2 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
+DURATION:PT2H
+DTSTART:20270109T233000Z
+SUMMARY:Quarterfinal 4: TOR vs TBD
+UID:cod-mw-1903019@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
@@ -1808,6 +1843,13 @@ SUMMARY:WLT vs BYG
 UID:kog-1898937@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Minor season 2 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
+DURATION:PT2H
+DTSTART:20270109T220000Z
+SUMMARY:Quarterfinal 3: PAR vs TBD
+UID:cod-mw-1903018@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270103T000000Z
@@ -2305,6 +2347,13 @@ SUMMARY:Quarterfinal 3: IMP vs Telas
 UID:cs-go-1900152@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Minor season 2 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
+DURATION:PT2H
+DTSTART:20270109T203000Z
+SUMMARY:Quarterfinal 2: TEX vs TBD
+UID:cod-mw-1903017@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team buster: 0 | Team VladRagovsky: 2\nStream: https://www.twitch.tv/betboom_sb_cs
 DTEND:20261220T163209Z
 DTSTART:20261220T151559Z
@@ -2751,6 +2800,13 @@ DURATION:PT2H
 DTSTART:20270102T180000Z
 SUMMARY:Quarterfinal 2: SHIN vs TdP
 UID:cs-go-1900151@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Minor season 2 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
+DURATION:PT2H
+DTSTART:20270109T190000Z
+SUMMARY:Quarterfinal 1: FAZE.V vs TBD
+UID:cod-mw-1903016@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team chopper: 1 | Team buster: 2\nStream: https://www.twitch.tv/betboom_sb_cs
@@ -3250,6 +3306,13 @@ SUMMARY:Quarterfinal 1: DEN vs FAKEDOI
 UID:cs-go-1900150@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Minor season 2 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
+DURATION:PT2H
+DTSTART:20270108T233000Z
+SUMMARY:Round 2 match 4: M80 vs TBD
+UID:cod-mw-1903015@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: 7Hope eSports: 1 | Monaspa: 2\nStream: https://www.twitch.tv/cisdota2
 DTEND:20261219T145519Z
 DTSTART:20261219T111629Z
@@ -3703,6 +3766,13 @@ DURATION:PT2H
 DTSTART:20270123T120000Z
 SUMMARY:BYG vs XLT
 UID:kog-1898933@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Minor season 2 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
+DURATION:PT2H
+DTSTART:20270108T233000Z
+SUMMARY:Round 2 match 3: LAT vs TBD
+UID:cod-mw-1903014@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team Shadowkek: 0 | Team VladRagovsky: 2\nStream: https://www.twitch.tv/betboom_sb_cs
@@ -4228,6 +4298,13 @@ DTEND:20261220T182653Z
 DTSTART:20261220T150413Z
 SUMMARY:Upper Bracket Final: TT vs PCFIC
 UID:valorant-1877215@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Minor season 2 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
+DURATION:PT2H
+DTSTART:20270108T220000Z
+SUMMARY:Round 2 match 2: HOU vs TBD
+UID:cod-mw-1903013@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - Europe season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
@@ -4762,6 +4839,13 @@ SUMMARY:WLT vs DMG
 UID:kog-1898931@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Minor season 2 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
+DURATION:PT2H
+DTSTART:20270108T220000Z
+SUMMARY:Round 2 match 1: VAN vs TBD
+UID:cod-mw-1903012@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: V: 1 | Team Lynx: 2\nStream: https://kick.com/epldota_en2
 DTEND:20261220T170819Z
 DTSTART:20261220T130757Z
@@ -5224,6 +5308,13 @@ SUMMARY:JA vs SYG
 UID:kog-1898930@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Minor season 2 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
+DURATION:PT2H
+DTSTART:20270108T203000Z
+SUMMARY:Round 1 match 4: MH vs TBD
+UID:cod-mw-1903011@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
 DURATION:PT2H
 DTSTART:20270117T060000Z
@@ -5448,6 +5539,13 @@ SUMMARY:Upper Bracket Quarterfinal 2: VARREL vs TBD
 UID:valorant-1885004@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Minor season 2 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
+DURATION:PT2H
+DTSTART:20270110T220000Z
+SUMMARY:Grand Final: TBD vs TBD
+UID:cod-mw-1903022@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: CyberHero: 2 | V: 0\nStream: https://kick.com/epldota_en2
 DTEND:20261221T120649Z
 DTSTART:20261221T100724Z
@@ -5656,6 +5754,13 @@ DURATION:PT2H
 DTSTART:20270214T160000Z
 SUMMARY:Qualification match 3: TBD vs TBD
 UID:league-of-legends-1901017@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Minor season 2 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
+DURATION:PT2H
+DTSTART:20270108T203000Z
+SUMMARY:Round 1 match 3: C9.NY vs TBD
+UID:cod-mw-1903010@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
