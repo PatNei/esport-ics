@@ -674,13 +674,6 @@ SUMMARY:Lower Bracket Quarterfinal 1: B8 vs HOTU
 UID:cs-go-1865430@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: eXTREMESLAND - Stage 2 2026\nMatch Type: Best Of\nResult: Lynn Vision: 0 | 100RA: 1\nStream: https://www.twitch.tv/extremeslandasia
-DTEND:20261219T044922Z
-DTSTART:20261219T040831Z
-SUMMARY:LVG vs 100RA
-UID:cs-go-1876558@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: KOMANDA: 2 | BALU TEAM: 0\nStream: https://kick.com/united21_en
 DTEND:20261220T105607Z
 DTSTART:20261220T091430Z
@@ -870,18 +863,18 @@ SUMMARY:Semifinal 2: Y27 vs ELI
 UID:cs-go-1885403@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Bad Beavers: 2 | The Chosen Few: 1\nStream: https://kick.com/united21_en
-DTEND:20261221T121930Z
-DTSTART:20261221T091516Z
-SUMMARY:Upper Bracket Round 1 match 1: BBV vs TCF
-UID:cs-go-1885227@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: LG UltraGear Cup - 2026\nMatch Type: Best Of\nResult: DEPO: 0 | Young27: 2\nStream: https://kick.com/analyticvictor
 DTEND:20261223T110103Z
 DTSTART:20261223T084903Z
 SUMMARY:Winners' Match: DEPO vs Y27
 UID:cs-go-1885400@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Bad Beavers: 2 | The Chosen Few: 1\nStream: https://kick.com/united21_en
+DTEND:20261221T121930Z
+DTSTART:20261221T091516Z
+SUMMARY:Upper Bracket Round 1 match 1: BBV vs TCF
+UID:cs-go-1885227@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: eXTREMESLAND - Stage 2 2026\nMatch Type: Best Of\nResult: TYLOO: 2 | 100RA: 0\nStream: https://www.twitch.tv/extremeslandasia
