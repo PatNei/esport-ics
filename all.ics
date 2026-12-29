@@ -1857,10 +1857,10 @@ SUMMARY:buster vs Shadowkek
 UID:cs-go-1882364@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: https://kick.com/united21_en
 DURATION:PT2H
 DTSTART:20270103T113000Z
-SUMMARY:Quarterfinal 2: TBD vs TBD
+SUMMARY:Quarterfinal 2: EAC vs TBD
 UID:cs-go-1903127@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -2487,8 +2487,8 @@ SUMMARY:MH vs LAT
 UID:cod-mw-1845241@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: S8UL Esports: 0 | Team Stallions: 3\nStream: https://www.twitch.tv/hok_esports
+DTEND:20261229T145843Z
 DTSTART:20261229T134500Z
 SUMMARY:Elimination match: S8UL vs Team Stallions
 UID:kog-1901134@tournamentics
@@ -5518,8 +5518,8 @@ SUMMARY:Round 3: TBD vs TBD
 UID:mlbb-1875410@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: https://kick.com/united21_en
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nResult: NEXT: 0 | Esport Academy Copenhagen: 2\nStream: https://kick.com/united21_en
+DTEND:20261229T150135Z
 DTSTART:20261229T141048Z
 SUMMARY:Round 1 match 3: NXT vs EAC
 UID:cs-go-1903120@tournamentics
