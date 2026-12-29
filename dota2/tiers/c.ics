@@ -65,18 +65,18 @@ SUMMARY:Upper Bracket Semifinals 1: RISE vs LEGION
 UID:dota-2-1876607@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Kalmychata: 0 | Natus Vincere: 2\nStream: https://kick.com/epldota_en2
-DTEND:20261225T175457Z
-DTSTART:20261225T160322Z
-SUMMARY:Upper Bracket Semifinals 2: KALMY vs Na`Vi
-UID:dota-2-1876608@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: LEGION: 0 | Natus Vincere: 2\nStream: https://kick.com/epldota_en2
 DTEND:20261226T154851Z
 DTSTART:20261226T135712Z
 SUMMARY:Upper Bracket Final: LEGION vs Na`Vi
 UID:dota-2-1876614@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Kalmychata: 1 | Yellow Submarine: 2\nStream: https://kick.com/epldota_en2
+DTEND:20261226T192407Z
+DTSTART:20261226T161110Z
+SUMMARY:Lower Bracket Quarterfinals 1: KALMY vs YeS
+UID:dota-2-1876611@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Monaspa: 1 | Legends Gaming: 2\nStream: https://www.twitch.tv/cisdota2
@@ -91,13 +91,6 @@ DTEND:20261224T162039Z
 DTSTART:20261224T130340Z
 SUMMARY:Upper Bracket Quarterfinals 2: LEGION vs YeS
 UID:dota-2-1876604@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Kalmychata: 1 | Yellow Submarine: 2\nStream: https://kick.com/epldota_en2
-DTEND:20261226T192407Z
-DTSTART:20261226T161110Z
-SUMMARY:Lower Bracket Quarterfinals 1: KALMY vs YeS
-UID:dota-2-1876611@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 2 | ggsel: 0\nStream: https://www.twitch.tv/cisdota2
@@ -429,18 +422,18 @@ SUMMARY:7Hope eSports vs GGS
 UID:dota-2-1872343@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: 7Hope eSports: 1 | Monaspa: 2\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261219T145519Z
-DTSTART:20261219T111629Z
-SUMMARY:7Hope eSports vs Mnsp
-UID:dota-2-1872339@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Froglings: 0 | Kalmychata: 2\nStream: https://kick.com/epldota_en2
 DTEND:20261224T184251Z
 DTSTART:20261224T164421Z
 SUMMARY:Upper Bracket Quarterfinals 3: Froglings vs KALMY
 UID:dota-2-1876605@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Kalmychata: 0 | Natus Vincere: 2\nStream: https://kick.com/epldota_en2
+DTEND:20261225T175457Z
+DTSTART:20261225T160322Z
+SUMMARY:Upper Bracket Semifinals 2: KALMY vs Na`Vi
+UID:dota-2-1876608@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Yellow Submarine: 2 | Monaspa: 0\nStream: https://www.twitch.tv/cisdota2

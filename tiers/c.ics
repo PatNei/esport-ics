@@ -324,13 +324,6 @@ SUMMARY:Quarterfinal 1: DEN vs FAKEDOI
 UID:cs-go-1900150@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: 7Hope eSports: 1 | Monaspa: 2\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261219T145519Z
-DTSTART:20261219T111629Z
-SUMMARY:7Hope eSports vs Mnsp
-UID:dota-2-1872339@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: V: 1 | Team Lynx: 2\nStream: https://kick.com/epldota_en2
 DTEND:20261220T170819Z
 DTSTART:20261220T130757Z
@@ -877,18 +870,18 @@ SUMMARY:LTG vs Invictus Gaming
 UID:kog-1898941@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Valorant\nTournament: SEN City Classic - 2026\nMatch Type: Best Of\nResult: Fnatic: 2 | LOUD: 1\nStream: https://www.youtube.com/watch?v=Oq7iFj0j_pU
-DTEND:20261219T230721Z
-DTSTART:20261219T201022Z
-SUMMARY:FNC vs LOUD
-UID:valorant-1881138@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: ESL Challenger China - Season 4 2026\nMatch Type: Best Of\nResult: Xtreme Gaming: 2 | Yakult Brothers: 0\nStream: https://www.twitch.tv/pro_cast2
 DTEND:20261220T074142Z
 DTSTART:20261220T051038Z
 SUMMARY:Upper Bracket Semifinal 1: Xtreme vs YB
 UID:dota-2-1872184@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Valorant\nTournament: SEN City Classic - 2026\nMatch Type: Best Of\nResult: Fnatic: 2 | LOUD: 1\nStream: https://www.youtube.com/watch?v=Oq7iFj0j_pU
+DTEND:20261219T230721Z
+DTSTART:20261219T201022Z
+SUMMARY:FNC vs LOUD
+UID:valorant-1881138@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | Spirit Academy: 0\nStream: https://www.twitch.tv/cisdota2

@@ -2,11 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: 7Hope eSports: 1 | Monaspa: 2\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261219T145519Z
-DTSTART:20261219T111629Z
-SUMMARY:7Hope eSports vs Mnsp
-UID:dota-2-1872339@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Monaspa: 2 | 4Pirates: 0\nStream: https://www.twitch.tv/cisdota2
+DTEND:20261227T170335Z
+DTSTART:20261227T143558Z
+SUMMARY:Lower bracket round 1 match 1: Mnsp vs 4P
+UID:dota-2-1872371@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Legends Gaming: 2 | Monaspa: 1\nStream: https://www.twitch.tv/cisdota2
@@ -21,13 +21,6 @@ DTEND:20261219T165154Z
 DTSTART:20261219T151812Z
 SUMMARY:YeS vs Mnsp
 UID:dota-2-1872340@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Monaspa: 2 | 4Pirates: 0\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261227T170335Z
-DTSTART:20261227T143558Z
-SUMMARY:Lower bracket round 1 match 1: Mnsp vs 4P
-UID:dota-2-1872371@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: MODUS: 2 | Monaspa: 0\nStream: https://www.twitch.tv/cisdota2
