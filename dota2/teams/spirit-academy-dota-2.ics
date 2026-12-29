@@ -2,13 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: potn9ki: 0 | Spirit Academy: 2\nStream: https://kick.com/epc_en
-DTEND:20261227T105559Z
-DTSTART:20261227T090625Z
-SUMMARY:P- vs TS.A
-UID:dota-2-1896205@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Yellow Submarine: 2 | Spirit Academy: 0\nStream: https://www.twitch.tv/cisdota2
 DTEND:20261222T151958Z
 DTSTART:20261222T130543Z
@@ -16,11 +9,53 @@ SUMMARY:YeS vs TS.A
 UID:dota-2-1872352@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 2 | ggsel: 0\nStream: https://www.twitch.tv/cisdota2
+DTEND:20261225T095440Z
+DTSTART:20261225T082146Z
+SUMMARY:TS.A vs GGS
+UID:dota-2-1872362@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 0 | Legends Gaming: 2\nStream: https://www.twitch.tv/epc_ru
+DTEND:20261225T145816Z
+DTSTART:20261225T121249Z
+SUMMARY:TS.A vs Legends Gaming
+UID:dota-2-1885037@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: potn9ki: 0 | Spirit Academy: 2\nStream: https://kick.com/epc_en
+DTEND:20261227T105559Z
+DTSTART:20261227T090625Z
+SUMMARY:P- vs TS.A
+UID:dota-2-1896205@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Spirit Academy: 1 | Inner Circle x Insanity: 2\nStream: https://kick.com/epldota_en2
 DTEND:20261221T224645Z
 DTSTART:20261221T192514Z
 SUMMARY:TS.A vs ICxI
 UID:dota-2-1876597@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
+DURATION:PT2H
+DTSTART:20270103T090000Z
+SUMMARY:TS.A vs Troll Division
+UID:dota-2-1903522@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 1 | Legends Gaming: 2\nStream: https://www.twitch.tv/cisdota2
+DTEND:20261223T113328Z
+DTSTART:20261223T080441Z
+SUMMARY:TS.A vs Legends Gaming
+UID:dota-2-1872354@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
+DURATION:PT2H
+DTSTART:20270106T090000Z
+SUMMARY:TS.A vs V
+UID:dota-2-1903544@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 0 | Team Synapse: 2\nStream: https://kick.com/epc_en
@@ -44,32 +79,11 @@ SUMMARY:TS.A vs Pandilo Brothers
 UID:dota-2-1885033@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | Spirit Academy: 0\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261221T190634Z
-DTSTART:20261221T170355Z
-SUMMARY:Z10 vs TS.A
-UID:dota-2-1872349@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 1 | Legends Gaming: 2\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261223T113328Z
-DTSTART:20261223T080441Z
-SUMMARY:TS.A vs Legends Gaming
-UID:dota-2-1872354@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 1 | 4Pirates: 2\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261224T115234Z
-DTSTART:20261224T080354Z
-SUMMARY:TS.A vs 4P
-UID:dota-2-1872358@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: Team Lynx: 1 | Spirit Academy: 2\nStream: https://www.twitch.tv/epc_ru
-DTEND:20261224T152555Z
-DTSTART:20261224T122027Z
-SUMMARY:LYNX vs TS.A
-UID:dota-2-1885035@tournamentics
+DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
+DURATION:PT2H
+DTSTART:20270105T090000Z
+SUMMARY:TS.A vs P-
+UID:dota-2-1903531@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Spirit Academy: 2 | PuckChamp: 0\nStream: https://kick.com/epldota_en2
@@ -79,11 +93,32 @@ SUMMARY:TS.A vs PckCp
 UID:dota-2-1876593@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 2 | ggsel: 0\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261225T095440Z
-DTSTART:20261225T082146Z
-SUMMARY:TS.A vs GGS
-UID:dota-2-1872362@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | Spirit Academy: 0\nStream: https://www.twitch.tv/cisdota2
+DTEND:20261221T190634Z
+DTSTART:20261221T170355Z
+SUMMARY:Z10 vs TS.A
+UID:dota-2-1872349@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
+DURATION:PT2H
+DTSTART:20270106T150000Z
+SUMMARY:TS.A vs ECP
+UID:dota-2-1903546@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Spirit Academy: 0 | MODUS: 2\nStream: https://kick.com/epldota_en2
+DTEND:20261220T235654Z
+DTSTART:20261220T212843Z
+SUMMARY:TS.A vs MODUS
+UID:dota-2-1876595@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: Team Lynx: 1 | Spirit Academy: 2\nStream: https://www.twitch.tv/epc_ru
+DTEND:20261224T152555Z
+DTSTART:20261224T122027Z
+SUMMARY:LYNX vs TS.A
+UID:dota-2-1885035@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 2 | Eclipse: 0\nStream: https://kick.com/epc_en
@@ -107,17 +142,10 @@ SUMMARY:YeS vs TS.A
 UID:dota-2-1876598@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 0 | Legends Gaming: 2\nStream: https://www.twitch.tv/epc_ru
-DTEND:20261225T145816Z
-DTSTART:20261225T121249Z
-SUMMARY:TS.A vs Legends Gaming
-UID:dota-2-1885037@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Spirit Academy: 0 | MODUS: 2\nStream: https://kick.com/epldota_en2
-DTEND:20261220T235654Z
-DTSTART:20261220T212843Z
-SUMMARY:TS.A vs MODUS
-UID:dota-2-1876595@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 1 | 4Pirates: 2\nStream: https://www.twitch.tv/cisdota2
+DTEND:20261224T115234Z
+DTSTART:20261224T080354Z
+SUMMARY:TS.A vs 4P
+UID:dota-2-1872358@tournamentics
 END:VEVENT
 END:VCALENDAR

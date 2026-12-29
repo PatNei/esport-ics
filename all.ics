@@ -3166,6 +3166,13 @@ SUMMARY:Grand Final: LUN vs Y27
 UID:cs-go-1885405@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
+DURATION:PT2H
+DTSTART:20270103T180000Z
+SUMMARY:P- vs Troll Division
+UID:dota-2-1903525@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
 DURATION:PT2H
 DTSTART:20270108T090000Z
@@ -3173,18 +3180,18 @@ SUMMARY:WZ vs SYG
 UID:kog-1898900@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - China Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorantesports_cn
-DURATION:PT2H
-DTSTART:20270114T120000Z
-SUMMARY:Upper Bracket Round 1 match 2: DRG vs AT
-UID:valorant-1903028@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: 3D!+Pomi Series - Winter 2026\nMatch Type: Best Of\nResult: Unknown Team: 2 | Unknown Team: 0\nStream: https://www.twitch.tv/3dclanru
 DTEND:20261226T172141Z
 DTSTART:20261226T170201Z
 SUMMARY:Shameless vs iosup
 UID:starcraft-2-1897425@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - China Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorantesports_cn
+DURATION:PT2H
+DTSTART:20270114T120000Z
+SUMMARY:Upper Bracket Round 1 match 2: DRG vs AT
+UID:valorant-1903028@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
@@ -3404,6 +3411,13 @@ SUMMARY:GDG vs SYG
 UID:kog-1898911@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
+DURATION:PT2H
+DTSTART:20270105T120000Z
+SUMMARY:V vs Troll Division
+UID:dota-2-1903536@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Cooman Club: 1 | NS Club: 2\nStream: https://www.twitch.tv/justcooman
 DTEND:20261224T201357Z
 DTSTART:20261224T161116Z
@@ -3533,7 +3547,7 @@ BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
 DURATION:PT2H
 DTSTART:20270107T113000Z
-SUMMARY:Winners match: EAC vs South Park
+SUMMARY:Winners match: South Park vs EAC
 UID:cs-go-1903158@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -3628,6 +3642,13 @@ SUMMARY:ByuN vs Rogue
 UID:starcraft-2-1883236@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
+DURATION:PT2H
+DTSTART:20270106T180000Z
+SUMMARY:ECP vs Troll Division
+UID:dota-2-1903547@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
 DURATION:PT2H
 DTSTART:20270118T060000Z
@@ -3696,6 +3717,13 @@ DTEND:20261223T170615Z
 DTSTART:20261223T145649Z
 SUMMARY:Semifinal 1: LUN vs WW
 UID:cs-go-1885404@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
+DURATION:PT2H
+DTSTART:20270103T150000Z
+SUMMARY:P- vs ECP
+UID:dota-2-1903524@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - China Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorantesports_cn
@@ -4139,6 +4167,13 @@ SUMMARY:XLT vs DMG
 UID:kog-1898921@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
+DURATION:PT2H
+DTSTART:20270106T150000Z
+SUMMARY:TS.A vs ECP
+UID:dota-2-1903546@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: 1win Streamers League - #4 2026\nMatch Type: Best Of\nResult: gpk Team: 0 | Stray Team: 3\nStream: https://www.twitch.tv/1win_dota_ru
 DTEND:20261222T191931Z
 DTSTART:20261222T162902Z
@@ -4209,11 +4244,11 @@ SUMMARY:Semifinal 2: Y27 vs ELI
 UID:cs-go-1885403@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - EMEA Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_emea
+DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
 DURATION:PT2H
-DTSTART:20270129T160000Z
-SUMMARY:Mid Bracket Round 3 match 1: TBD vs TBD
-UID:valorant-1885075@tournamentics
+DTSTART:20270103T120000Z
+SUMMARY:V vs ECP
+UID:dota-2-1903523@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: 3D!+Pomi Series - Winter 2026\nMatch Type: Best Of\nResult: Unknown Team: 2 | Unknown Team: 0\nStream: https://www.twitch.tv/3dclanru
@@ -4223,11 +4258,11 @@ SUMMARY:iosup vs themoOsician
 UID:starcraft-2-1897423@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: LEC - Winter 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/lec
+DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - EMEA Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_emea
 DURATION:PT2H
-DTSTART:20270201T181500Z
-SUMMARY:KC vs GX
-UID:league-of-legends-1853507@tournamentics
+DTSTART:20270129T160000Z
+SUMMARY:Mid Bracket Round 3 match 1: TBD vs TBD
+UID:valorant-1885075@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
@@ -4235,6 +4270,13 @@ DURATION:PT2H
 DTSTART:20270115T060000Z
 SUMMARY:LGD vs UUG
 UID:kog-1878581@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: LEC - Winter 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/lec
+DURATION:PT2H
+DTSTART:20270201T181500Z
+SUMMARY:KC vs GX
+UID:league-of-legends-1853507@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: eXTREMESLAND - Stage 2 2026\nMatch Type: Best Of\nResult: TYLOO: 2 | 100RA: 0\nStream: https://www.twitch.tv/extremeslandasia
@@ -4615,13 +4657,6 @@ SUMMARY:V vs Z10
 UID:dota-2-1876585@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team StRoGo: 0 | Team Solo: 2\nStream: https://www.twitch.tv/betboom_sb_cs
-DTEND:20261219T164358Z
-DTSTART:20261219T144249Z
-SUMMARY:StRoGo vs Solo
-UID:cs-go-1882370@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Yellow Submarine: 2 | 7Hope eSports: 0\nStream: https://www.twitch.tv/cisdota2
 DTEND:20261221T160027Z
 DTSTART:20261221T143814Z
@@ -4655,6 +4690,13 @@ DURATION:PT2H
 DTSTART:20270117T090000Z
 SUMMARY:WLT vs TKL
 UID:kog-1898920@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
+DURATION:PT2H
+DTSTART:20270106T120000Z
+SUMMARY:P- vs V
+UID:dota-2-1903545@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: 3D!+Pomi Series - Winter 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/3dclanru
@@ -4762,11 +4804,11 @@ SUMMARY:Shameless vs vaxxxooro
 UID:starcraft-2-1897422@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - EMEA Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_emea
+DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
 DURATION:PT2H
-DTSTART:20270124T190000Z
-SUMMARY:Mid Bracket Round 2 match 2: TBD vs TBD
-UID:valorant-1885074@tournamentics
+DTSTART:20270103T090000Z
+SUMMARY:TS.A vs Troll Division
+UID:dota-2-1903522@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
@@ -4774,6 +4816,13 @@ DURATION:PT2H
 DTSTART:20270113T090000Z
 SUMMARY:RW vs UUG
 UID:kog-1878580@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - EMEA Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_emea
+DURATION:PT2H
+DTSTART:20270124T190000Z
+SUMMARY:Mid Bracket Round 2 match 2: TBD vs TBD
+UID:valorant-1885074@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: LEC - Winter 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/lec
@@ -5194,6 +5243,13 @@ DTEND:20261220T153040Z
 DTSTART:20261220T150910Z
 SUMMARY:Percival vs Zoun
 UID:starcraft-2-1883233@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
+DURATION:PT2H
+DTSTART:20270106T090000Z
+SUMMARY:TS.A vs V
+UID:dota-2-1903544@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: 3D!+Pomi Series - Winter 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/3dclanru
@@ -5924,11 +5980,11 @@ SUMMARY:Lower Bracket Quarterfinal 1: PSN.A vs FOR
 UID:cs-go-1885238@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: LEC - Winter 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/lec
+DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
 DURATION:PT2H
-DTSTART:20270207T151500Z
-SUMMARY:GX vs FNC
-UID:league-of-legends-1853515@tournamentics
+DTSTART:20270105T090000Z
+SUMMARY:TS.A vs P-
+UID:dota-2-1903531@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - China Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorantesports_cn
@@ -5943,6 +5999,13 @@ DTEND:20261227T143311Z
 DTSTART:20261227T140309Z
 SUMMARY:Winners match: DefMars vs youngYakov
 UID:starcraft-2-1897431@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: LEC - Winter 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/lec
+DURATION:PT2H
+DTSTART:20270207T151500Z
+SUMMARY:GX vs FNC
+UID:league-of-legends-1853515@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
