@@ -272,7 +272,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (52)</summary>
+<summary>Teams (51)</summary>
 
 - [4Pirates](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/4pirates.ics)
 - [7Hope eSports](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/7hope-esports.ics)
@@ -300,7 +300,6 @@ Subscribe to every match across all games:
 - [MODUS](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/modus.ics)
 - [Monaspa](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/monaspa.ics)
 - [Natus Vincere](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/natus-vincere.ics)
-- [Novus Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/novus-gaming.ics)
 - [NS Club](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/ns-club.ics)
 - [Pandilo Brothers](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/pandilo-brothers.ics)
 - [potn9ki](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/potn9ki.ics)
