@@ -2291,11 +2291,11 @@ SUMMARY:SEN vs 100T
 UID:valorant-1881141@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: Punto Gamers Cup - Season 2 2026\nMatch Type: Best Of\nResult: 9z: 0 | ShindeN: 2\nStream: https://www.twitch.tv/puntogamers_
-DTEND:20261219T234523Z
-DTSTART:20261219T220927Z
-SUMMARY:Upper Bracket Final: 9z vs SHIN
-UID:cs-go-1871771@tournamentics
+DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270123T120000Z
+SUMMARY:Grand Final: TBD vs TBD
+UID:mlbb-1875439@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Yellow Submarine: 2 | Spirit Academy: 0\nStream: https://www.twitch.tv/cisdota2
@@ -2312,11 +2312,11 @@ SUMMARY:Lower Bracket Final : TT vs MISA
 UID:valorant-1877219@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
+DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
 DURATION:PT2H
-DTSTART:20270123T120000Z
-SUMMARY:Grand Final: TBD vs TBD
-UID:mlbb-1875439@tournamentics
+DTSTART:20270124T120000Z
+SUMMARY:LTG vs SYG
+UID:kog-1898936@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:❌ CANCELED\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
@@ -2338,13 +2338,6 @@ DTEND:20261220T163209Z
 DTSTART:20261220T151559Z
 SUMMARY:buster vs Team VladRagovsky
 UID:cs-go-1882363@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
-DURATION:PT2H
-DTSTART:20270124T120000Z
-SUMMARY:LTG vs SYG
-UID:kog-1898936@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
@@ -2711,18 +2704,18 @@ SUMMARY:LLL vs LOS
 UID:league-of-legends-1900980@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Mobile Legends: Bang Bang\nTournament: EPL World Series - Southeast Asia season 1 2026\nMatch Type: Best Of\nResult: Martial Mayhem TM: 0 | PRO Esports: 2\nStream: https://www.youtube.com/@euproleague/live
-DTEND:20261222T074500Z
-DTSTART:20261222T063000Z
-SUMMARY:MMTM vs PRO
-UID:mlbb-1892180@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | MODUS: 1\nStream: https://www.twitch.tv/cisdota2
 DTEND:20261227T142259Z
 DTSTART:20261227T110248Z
 SUMMARY:Upper bracket semifinal 2: Z10 vs MODUS
 UID:dota-2-1872374@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Mobile Legends: Bang Bang\nTournament: EPL World Series - Southeast Asia season 1 2026\nMatch Type: Best Of\nResult: Martial Mayhem TM: 0 | PRO Esports: 2\nStream: https://www.youtube.com/@euproleague/live
+DTEND:20261222T074500Z
+DTSTART:20261222T063000Z
+SUMMARY:MMTM vs PRO
+UID:mlbb-1892180@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: CBLOL - Cup 2027\nMatch Type: Best Of\nStream: https://twitch.tv/cblol
@@ -2933,13 +2926,6 @@ DTEND:20261227T163551Z
 DTSTART:20261227T151458Z
 SUMMARY:Pandilo Brothers vs Troll Division
 UID:dota-2-1896213@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: Stellar Fest 2 - Lunar Cup 2026\nMatch Type: Best Of\nResult: Unknown Team: 3 | Unknown Team: 1\nStream: https://www.youtube.com/watch?v=nXZ8mjt2cl0
-DTEND:20261219T231320Z
-DTSTART:20261219T225515Z
-SUMMARY:Lower Bracket Quarterfinal 2: Lambo vs trigger
-UID:starcraft-2-1883190@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: LEC - Winter 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/lec
@@ -4118,18 +4104,18 @@ SUMMARY:TBD vs TBD
 UID:mlbb-1875401@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: CCT Europe - Contenders #12 2026\nMatch Type: Best Of\nResult: ENCELADE: 2 | POOHANK: 1\nStream: https://kick.com/cct_cs3
-DTEND:20261220T004826Z
-DTSTART:20261219T225534Z
-SUMMARY:Lower Bracket Quarterfinal 2: ENCELADE vs POOHANK
-UID:cs-go-1873592@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: TNT Tropang Alab: 3 | Influence Rage: 2\nStream: https://www.twitch.tv/hok_esports
 DTEND:20261229T110014Z
 DTSTART:20261229T082713Z
 SUMMARY:Elimination match: TNT Tropang Alab vs INF
 UID:kog-1901165@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - EMEA Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_emea
+DURATION:PT2H
+DTSTART:20270129T160000Z
+SUMMARY:Mid Bracket Round 3 match 1: TBD vs TBD
+UID:valorant-1885075@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nResult: Unknown Team: 2 | Unknown Team: 1\nStream: https://www.twitch.tv/wardiii
@@ -4167,11 +4153,11 @@ SUMMARY:iosup vs themoOsician
 UID:starcraft-2-1897423@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - EMEA Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_emea
+DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: LEC - Winter 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/lec
 DURATION:PT2H
-DTSTART:20270129T160000Z
-SUMMARY:Mid Bracket Round 3 match 1: TBD vs TBD
-UID:valorant-1885075@tournamentics
+DTSTART:20270201T181500Z
+SUMMARY:KC vs GX
+UID:league-of-legends-1853507@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
@@ -4179,13 +4165,6 @@ DURATION:PT2H
 DTSTART:20270115T060000Z
 SUMMARY:LGD vs UUG
 UID:kog-1878581@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: LEC - Winter 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/lec
-DURATION:PT2H
-DTSTART:20270201T181500Z
-SUMMARY:KC vs GX
-UID:league-of-legends-1853507@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: eXTREMESLAND - Stage 2 2026\nMatch Type: Best Of\nResult: TYLOO: 2 | 100RA: 0\nStream: https://www.twitch.tv/extremeslandasia
@@ -5280,13 +5259,6 @@ SUMMARY:Winners match: 5S vs WXM
 UID:cs-go-1865915@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team Aunkere: 2 | Team Shadowkek: 1\nStream: https://www.twitch.tv/betboom_sb_cs
-DTEND:20261224T174205Z
-DTSTART:20261224T151744Z
-SUMMARY:Upper Bracket Final: AUNK vs Shadowkek
-UID:cs-go-1882380@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Spirit Academy: 0 | MODUS: 2\nStream: https://kick.com/epldota_en2
 DTEND:20261220T235654Z
 DTSTART:20261220T212843Z
@@ -5299,6 +5271,13 @@ DTEND:20261224T115234Z
 DTSTART:20261224T080354Z
 SUMMARY:TS.A vs 4P
 UID:dota-2-1872358@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team Aunkere: 2 | Team Shadowkek: 1\nStream: https://www.twitch.tv/betboom_sb_cs
+DTEND:20261224T174205Z
+DTSTART:20261224T151744Z
+SUMMARY:Upper Bracket Final: AUNK vs Shadowkek
+UID:cs-go-1882380@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
