@@ -377,14 +377,20 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (46)</summary>
+<summary>Teams (58)</summary>
 
 - [100 Thieves](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/100-thieves-valorant.ics)
 - [2GAME Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/2game-esports.ics)
 - [9z Team](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/9z-team-valorant.ics)
+- [A Team](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/a-team.ics)
+- [All Gamers](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/all-gamers.ics)
+- [Any Questions Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/any-questions-gaming.ics)
 - [Barça eSports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/barca-esports-valorant.ics)
 - [BBL Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/bbl-esports.ics)
+- [Bilibili Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/bilibili-gaming-valorant.ics)
 - [Crazy Raccoon](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/crazy-raccoon.ics)
+- [Dragon Ranger Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/dragon-ranger-gaming-valorant.ics)
+- [EDward Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/edward-gaming-valorant.ics)
 - [Eintracht Frankfurt](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/eintracht-frankfurt-valorant.ics)
 - [Eternal Fire](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/eternal-fire-valorant.ics)
 - [Fire Flux Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/fire-flux-esports.ics)
@@ -396,6 +402,7 @@ Subscribe to every match across all games:
 - [GAM Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/gam-esports-valorant.ics)
 - [Gen.G Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/gen-g-esports-valorant.ics)
 - [Gentle Mates](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/gentle-mates.ics)
+- [JD Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/jd-gaming-valorant.ics)
 - [Karmine Corp](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/karmine-corp-valorant.ics)
 - [Kryon Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/kryon-esports.ics)
 - [KRÜ Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/kru-esports.ics)
@@ -407,6 +414,7 @@ Subscribe to every match across all games:
 - [Misa Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/team-nvus.ics)
 - [Mix My Miks](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/mix-my-miks.ics)
 - [Nongshim RedForce](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/nongshim-redforce.ics)
+- [Nova Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/nova-esports-valorant.ics)
 - [NRG](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/nrg-valorant.ics)
 - [Paper Rex](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/paper-rex-valorant.ics)
 - [Pcific Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/pcific-esports.ics)
@@ -420,9 +428,13 @@ Subscribe to every match across all games:
 - [Team Heretics](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/team-heretic.ics)
 - [Team Liquid](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/team-liquid-valorant.ics)
 - [Team Vitality](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/team-vitality-valorant.ics)
+- [Team Weibo](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/team-weibo-valorant.ics)
+- [Trace Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/trace-esports-valorant.ics)
 - [Trigon Titans](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/trigon-titans.ics)
+- [TYLOO](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/tyloo-valorant.ics)
 - [VARREL](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/varrel-valorant.ics)
 - [Xipto Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/xipto-esports.ics)
+- [XLG Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/zy-gaming.ics)
 - [YFP Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/yfp-gaming.ics)
 - [ZETA DIVISION](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/zeta-division.ics)
 
