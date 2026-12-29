@@ -2,6 +2,13 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
+DURATION:PT2H
+DTSTART:20261230T073000Z
+SUMMARY:Decider Match: KAG vs TNT Tropang Alab
+UID:kog-1904278@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: TNT Tropang Alab: 1 | Kagendra: 3\nStream: https://www.youtube.com/watch?v=i1n_cgcevWE
 DTEND:20261226T120859Z
 DTSTART:20261226T100353Z
