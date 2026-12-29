@@ -205,18 +205,18 @@ SUMMARY:YeS vs GGS
 UID:dota-2-1872356@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | Level UP: 0\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261222T172932Z
-DTSTART:20261222T160523Z
-SUMMARY:Z10 vs LVLUP
-UID:dota-2-1872353@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: 1win Streamers League - #4 2026\nMatch Type: Best Of\nResult: Stray Team: 2 | Lizok_ssk Team: 0\nStream: https://www.twitch.tv/1win_dota_ru
 DTEND:20261219T142445Z
 DTSTART:20261219T122536Z
 SUMMARY:Winners Match: Stray vs Lizok_ssk Team
 UID:dota-2-1882249@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | Level UP: 0\nStream: https://www.twitch.tv/cisdota2
+DTEND:20261222T172932Z
+DTSTART:20261222T160523Z
+SUMMARY:Z10 vs LVLUP
+UID:dota-2-1872353@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Monaspa: 2 | 4Pirates: 0\nStream: https://www.twitch.tv/cisdota2
@@ -646,7 +646,7 @@ SUMMARY:Lower Bracket Round 1 Match 2: Froglings vs CH
 UID:dota-2-1876610@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/epc_en
+DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
 DURATION:PT2H
 DTSTART:20261229T090000Z
 SUMMARY:Legends Gaming vs Troll Division
@@ -945,13 +945,6 @@ DTEND:20261227T191159Z
 DTSTART:20261227T160508Z
 SUMMARY:Lower Bracket Final : LEGION vs YeS
 UID:dota-2-1876615@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: IESF World Championship - 2026\nMatch Type: Best Of\nResult: North Macedonia: 0 | Mongolia: 2\nStream: https://www.twitch.tv/IESF_DOTA2
-DTEND:20261219T102245Z
-DTSTART:20261219T081741Z
-SUMMARY:3rd place decider: MKD vs MGL
-UID:dota-2-1876439@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: RISE: 2 | Froglings: 1\nStream: https://kick.com/epldota_en2
