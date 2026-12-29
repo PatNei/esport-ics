@@ -67,7 +67,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (122)</summary>
+<summary>Teams (124)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [100RA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/100ra.ics)
@@ -103,6 +103,7 @@ Subscribe to every match across all games:
 - [fnatic](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fnatic-cs-go.ics)
 - [Fortress](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fortress.ics)
 - [FORZE Reload](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/forze-reload.ics)
+- [G300](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/g300.ics)
 - [Glitch Agency](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/glitch-cs-go.ics)
 - [GRINGOS](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/gringos.ics)
 - [HAVU](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/havu.ics)
@@ -129,6 +130,7 @@ Subscribe to every match across all games:
 - [Lynn Vision](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/lynn-vision.ics)
 - [Marsborne](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/marsborne.ics)
 - [MASONIC](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/masonic.ics)
+- [Mix5](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/mix5.ics)
 - [Mongolia](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/mongolia.ics)
 - [Morningstar](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/morningstar.ics)
 - [Movistar KOI](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/movistar-riders-cs-go.ics)

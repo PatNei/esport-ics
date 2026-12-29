@@ -2,6 +2,27 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270106T113000Z
+SUMMARY:Winners match: BALU TEAM vs BBV
+UID:cs-go-1903153@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Bad Beavers: 0 | Invicta: 2\nStream: https://kick.com/united21_en
+DTEND:20261225T134955Z
+DTSTART:20261225T114310Z
+SUMMARY:Lower Bracket Quarterfinal 2: BBV vs Invicta
+UID:cs-go-1885239@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nResult: TheChampionGG: 0 | Bad Beavers: 2\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20261226T113000Z
+SUMMARY:TheChampionGG vs BBV
+UID:cs-go-1903151@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: https://kick.com/united21_en
 DURATION:PT2H
 DTSTART:20261229T113000Z
@@ -21,12 +42,5 @@ DTEND:20261221T121930Z
 DTSTART:20261221T091516Z
 SUMMARY:Upper Bracket Round 1 match 1: BBV vs TCF
 UID:cs-go-1885227@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Bad Beavers: 0 | Invicta: 2\nStream: https://kick.com/united21_en
-DTEND:20261225T134955Z
-DTSTART:20261225T114310Z
-SUMMARY:Lower Bracket Quarterfinal 2: BBV vs Invicta
-UID:cs-go-1885239@tournamentics
 END:VEVENT
 END:VCALENDAR

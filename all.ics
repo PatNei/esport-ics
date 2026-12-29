@@ -2,6 +2,13 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270106T113000Z
+SUMMARY:Winners match: BALU TEAM vs BBV
+UID:cs-go-1903153@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: LEC - Winter 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/lec
 DURATION:PT2H
 DTSTART:20270221T181500Z
@@ -317,6 +324,13 @@ SUMMARY:Upper Bracket Semifinal 2: TBD vs TBD
 UID:mlbb-1875431@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270109T090000Z
+SUMMARY:Decider match: TBD vs TBD
+UID:cs-go-1903141@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: CBLOL - Cup 2027\nMatch Type: Best Of\nStream: https://twitch.tv/cblol
 DURATION:PT2H
 DTSTART:20270213T190000Z
@@ -483,6 +497,13 @@ DTEND:20261223T145323Z
 DTSTART:20261223T130901Z
 SUMMARY:GPK Club vs Recrent Club
 UID:dota-2-1885164@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nResult: Mix5: 0 | BALU TEAM: 2\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20261226T090000Z
+SUMMARY:Mix5 vs BALU TEAM
+UID:cs-go-1903152@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: LEC - Winter 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/lec
@@ -821,6 +842,13 @@ SUMMARY:DYG vs DRG
 UID:kog-1878600@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270105T143000Z
+SUMMARY:Elimination match: TBD vs Prestige Academy
+UID:cs-go-1903140@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
 DURATION:PT2H
 DTSTART:20270116T113000Z
@@ -1022,6 +1050,13 @@ DTEND:20261222T222038Z
 DTSTART:20261222T201434Z
 SUMMARY:Stariy Bog Club vs Stray Club
 UID:dota-2-1885163@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nResult: TheChampionGG: 0 | Bad Beavers: 2\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20261226T113000Z
+SUMMARY:TheChampionGG vs BBV
+UID:cs-go-1903151@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: LEC - Winter 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/lec
@@ -1563,6 +1598,13 @@ SUMMARY:GPK Club vs Stariy Bog Club
 UID:dota-2-1885162@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270109T113000Z
+SUMMARY:Decider match: TBD vs TBD
+UID:cs-go-1903150@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Valorant\nTournament: Spike Series - Convergence EMEA - Türkiye 2026\nMatch Type: Best Of\nResult: Pcific Esports: 0 | Trigon Titans: 3\nStream: https://www.twitch.tv/SpikeseriesTR
 DTEND:20261226T191310Z
 DTSTART:20261226T161142Z
@@ -1575,6 +1617,13 @@ DURATION:PT2H
 DTSTART:20270111T130000Z
 SUMMARY:Upper Bracket Round 1 match 2: ZETA vs CR
 UID:valorant-1885000@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270106T143000Z
+SUMMARY:Winners match: TBD vs TBD
+UID:cs-go-1903139@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
@@ -2102,6 +2151,13 @@ SUMMARY:Upper Bracket Quarterfinal 3: TBD vs TBD
 UID:mlbb-1875428@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270104T113000Z
+SUMMARY:PCIFIC vs FOR
+UID:cs-go-1903138@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
 DURATION:PT2H
 DTSTART:20270119T060000Z
@@ -2298,6 +2354,13 @@ SUMMARY:Upper Bracket Semifinal 1: Serral vs Solar
 UID:starcraft-2-1883180@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270108T113000Z
+SUMMARY:Decider match: TBD vs TBD
+UID:cs-go-1903160@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: ESL Challenger China - Season 4 2026\nMatch Type: Best Of\nResult: Yakult Brothers: 0 | Team Resilience: 2\nStream: https://www.twitch.tv/pro_cast2
 DTEND:20261220T095050Z
 DTSTART:20261220T081314Z
@@ -2305,18 +2368,18 @@ SUMMARY:Lower Bracket Quarterfinal 2: YB vs TR
 UID:dota-2-1872190@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270105T090000Z
+SUMMARY:Elimination match: G300 vs TBD
+UID:cs-go-1903149@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - Pacific Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_pacific
 DURATION:PT2H
 DTSTART:20270115T100000Z
 SUMMARY:Mid Bracket Round 1 match 1: TBD vs TBD
 UID:valorant-1885010@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
-DURATION:PT2H
-DTSTART:20270123T120000Z
-SUMMARY:Grand Final: TBD vs TBD
-UID:mlbb-1875439@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Valorant\nTournament: SEN City Classic - 2026\nMatch Type: Best Of\nResult: Sentinels: 0 | 100 Thieves: 2\nStream: https://www.youtube.com/watch?v=Oq7iFj0j_pU
@@ -2347,11 +2410,11 @@ SUMMARY:Lower Bracket Final : TT vs MISA
 UID:valorant-1877219@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
+DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
 DURATION:PT2H
-DTSTART:20270124T120000Z
-SUMMARY:LTG vs SYG
-UID:kog-1898936@tournamentics
+DTSTART:20270123T120000Z
+SUMMARY:Grand Final: TBD vs TBD
+UID:mlbb-1875439@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
@@ -2373,6 +2436,13 @@ DTEND:20261220T163209Z
 DTSTART:20261220T151559Z
 SUMMARY:buster vs Team VladRagovsky
 UID:cs-go-1882363@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
+DURATION:PT2H
+DTSTART:20270124T120000Z
+SUMMARY:LTG vs SYG
+UID:kog-1898936@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
@@ -2592,6 +2662,13 @@ SUMMARY:Upper Bracket Quarterfinal 2: TBD vs TBD
 UID:mlbb-1875427@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nResult: WIMOK: 2 | Prestige Academy: 0\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20261224T090000Z
+SUMMARY:WIMOK vs Prestige Academy
+UID:cs-go-1903137@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
 DURATION:PT2H
 DTSTART:20270118T120000Z
@@ -2772,6 +2849,13 @@ DTEND:20261220T222241Z
 DTSTART:20261220T200530Z
 SUMMARY:KC vs Rostik999 Club
 UID:dota-2-1885171@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270105T113000Z
+SUMMARY:Winners match: KOMANDA vs TBD
+UID:cs-go-1903148@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
@@ -2989,6 +3073,13 @@ DURATION:PT2H
 DTSTART:20270120T100000Z
 SUMMARY:Lower Bracket Round 1 Match 1: TBD vs TBD
 UID:valorant-1885020@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270107T090000Z
+SUMMARY:Elimination match: PSN.A vs TBD
+UID:cs-go-1903159@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Season 11 2026\nMatch Type: Best Of\nResult: Fire Flux Esports: 3 | NAVI Junior: 0\nStream: https://kick.com/eplcs_en
@@ -3292,6 +3383,13 @@ SUMMARY:Grand final: FX vs SZ
 UID:r6-siege-1887250@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nResult: KOMANDA: 2 | G300: 0\nStream: No official stream linked
+DTEND:20261229T100632Z
+DTSTART:20261229T100622Z
+SUMMARY:KOMANDA vs G300
+UID:cs-go-1903147@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
 DURATION:PT2H
 DTSTART:20270119T113000Z
@@ -3507,6 +3605,13 @@ DURATION:PT2H
 DTSTART:20270118T160000Z
 SUMMARY:TH vs SHFT
 UID:league-of-legends-1853484@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270107T113000Z
+SUMMARY:Winners match: TBD vs TBD
+UID:cs-go-1903158@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - Americas Kickoff 2027\nMatch Type: Best Of\nStream: https://www.kick.com/valorant_americas
@@ -3796,6 +3901,13 @@ SUMMARY:Lower Bracket Quarterfinal 2: TBD vs TBD
 UID:mlbb-1875436@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270104T140000Z
+SUMMARY:Invicta vs NAVI.J
+UID:cs-go-1903146@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
 DURATION:PT2H
 DTSTART:20270123T120000Z
@@ -4032,6 +4144,13 @@ DURATION:PT2H
 DTSTART:20270117T181500Z
 SUMMARY:KC vs FNC
 UID:league-of-legends-1853483@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20261229T110000Z
+SUMMARY:EAC vs OldMix
+UID:cs-go-1903157@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: Epicbet Open - Season 2 2026\nMatch Type: Best Of\nResult: HAVU: 2 | MASONIC: 1\nStream: https://www.twitch.tv/Epicbet1x2
@@ -4557,6 +4676,13 @@ DURATION:PT2H
 DTSTART:20270117T160000Z
 SUMMARY:GX vs SK
 UID:league-of-legends-1853482@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nResult: South Park: 2 | Passion Academy: 1\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20261227T090000Z
+SUMMARY:South Park vs PSN.A
+UID:cs-go-1903156@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Rainbow 6 Siege\nTournament: Six Invitational - Asia Closed Qualifier 2027\nMatch Type: Best Of\nResult: Elevate: 2 | The 5 : 0\nStream: https://www.twitch.tv/tiakycasts
@@ -5091,6 +5217,13 @@ SUMMARY:G2 vs TH
 UID:league-of-legends-1853481@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270108T090000Z
+SUMMARY:Decider match: TBD vs TBD
+UID:cs-go-1903155@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
 DURATION:PT2H
 DTSTART:20270126T120000Z
@@ -5579,6 +5712,13 @@ DURATION:PT2H
 DTSTART:20270116T160000Z
 SUMMARY:SHFT vs Navi
 UID:league-of-legends-1853480@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270106T090000Z
+SUMMARY:Elimination match: Mix5 vs TheChampionGG
+UID:cs-go-1903154@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187

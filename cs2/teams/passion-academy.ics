@@ -16,13 +16,6 @@ SUMMARY:Lower Bracket Quarterfinal 1: PSN.A vs FOR
 UID:cs-go-1885238@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Passion Academy: 1 | Fortress: 2\nStream: https://kick.com/united21_en
-DTEND:20261219T142035Z
-DTSTART:20261219T114540Z
-SUMMARY:Decider match: PSN.A vs FOR
-UID:cs-go-1868404@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Passion Academy: 0 | Esport Academy Copenhagen: 2\nStream: https://kick.com/united21_en
 DTEND:20261223T163927Z
 DTSTART:20261223T151305Z
@@ -30,10 +23,31 @@ SUMMARY:Upper Bracket Semifinal 2: PSN.A vs EAC
 UID:cs-go-1885232@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Passion Academy: 1 | Fortress: 2\nStream: https://kick.com/united21_en
+DTEND:20261219T142035Z
+DTSTART:20261219T114540Z
+SUMMARY:Decider match: PSN.A vs FOR
+UID:cs-go-1868404@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270107T090000Z
+SUMMARY:Elimination match: PSN.A vs TBD
+UID:cs-go-1903159@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
 DURATION:PT2H
 DTSTART:20261230T113000Z
 SUMMARY:Round 1 match 6: PSN.A vs HDC LAB
 UID:cs-go-1903123@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nResult: South Park: 2 | Passion Academy: 1\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20261227T090000Z
+SUMMARY:South Park vs PSN.A
+UID:cs-go-1903156@tournamentics
 END:VEVENT
 END:VCALENDAR
