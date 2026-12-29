@@ -372,7 +372,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (57)</summary>
+<summary>Teams (56)</summary>
 
 - [100 Thieves](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/100-thieves-valorant.ics)
 - [2GAME Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/2game-esports.ics)
@@ -417,7 +417,6 @@ Subscribe to every match across all games:
 - [Sentinels](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/sentinels.ics)
 - [Sharper Esport](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/sharper-esport.ics)
 - [Shopify Rebellion Black](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/shopify-rebellion-valorant.ics)
-- [Snake Team](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/snake-team.ics)
 - [T1](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/t1-valorant.ics)
 - [Team Heretics](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/team-heretic.ics)
 - [Team Liquid](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/team-liquid-valorant.ics)
