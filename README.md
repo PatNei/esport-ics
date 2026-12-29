@@ -67,7 +67,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (121)</summary>
+<summary>Teams (120)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [100RA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/100ra.ics)
@@ -182,7 +182,6 @@ Subscribe to every match across all games:
 - [VOIT](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/voit.ics)
 - [VP.Prodigy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/vp-prodigy-cs-go.ics)
 - [WBT](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/wbt.ics)
-- [WBT Academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/wbt-academy.ics)
 - [WeClear](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/weclear.ics)
 - [Wept Xyloid Melancholy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/wept-xyloid-melancholy.ics)
 - [WIMOK](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/wimok.ics)
@@ -269,7 +268,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (51)</summary>
+<summary>Teams (50)</summary>
 
 - [4Pirates](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/4pirates.ics)
 - [7Hope eSports](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/7hope-esports.ics)
@@ -302,7 +301,6 @@ Subscribe to every match across all games:
 - [potn9ki](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/potn9ki.ics)
 - [PuckChamp](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/puckchamp.ics)
 - [Recrent Club](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/recrent-club-dota-2.ics)
-- [Resp Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/resp-gaming.ics)
 - [RISE](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/rise-dota-2.ics)
 - [Rostik999 Club](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/rostik999-club.ics)
 - [Rostikfacekid Club](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/rostikfacekid-club.ics)

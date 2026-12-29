@@ -156,13 +156,6 @@ SUMMARY:Lower Bracket Final: TR vs TT
 UID:dota-2-1872192@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: ESL Challenger China - Season 4 2026\nMatch Type: Best Of\nResult: Team Resilience: 2 | Resp Gaming: 0\nStream: https://www.twitch.tv/kdacast2
-DTEND:20261219T141919Z
-DTSTART:20261219T120716Z
-SUMMARY:Lower Bracket Round 1 Match 2: TR vs RG
-UID:dota-2-1872188@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Inner Circle x Insanity: 2 | Yellow Submarine: 0\nStream: https://kick.com/epldota_en2
 DTEND:20261220T122235Z
 DTSTART:20261220T100423Z
@@ -177,13 +170,6 @@ SUMMARY:Z10 vs MODUS
 UID:dota-2-1872357@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: ESL Challenger China - Season 4 2026\nMatch Type: Best Of\nResult: Cloud Rising: 1 | Team Tidebound: 2\nStream: https://www.twitch.tv/kdacast2
-DTEND:20261220T081231Z
-DTSTART:20261220T050654Z
-SUMMARY:Upper Bracket Semifinal 2: CR vs TT
-UID:dota-2-1872185@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | Legends Gaming: 0\nStream: https://www.twitch.tv/cisdota2
 DTEND:20261224T190206Z
 DTSTART:20261224T170546Z
@@ -191,11 +177,11 @@ SUMMARY:Z10 vs Legends Gaming
 UID:dota-2-1872361@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 1 | Legends Gaming: 2\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261223T113328Z
-DTSTART:20261223T080441Z
-SUMMARY:TS.A vs Legends Gaming
-UID:dota-2-1872354@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: ESL Challenger China - Season 4 2026\nMatch Type: Best Of\nResult: Cloud Rising: 1 | Team Tidebound: 2\nStream: https://www.twitch.tv/kdacast2
+DTEND:20261220T081231Z
+DTSTART:20261220T050654Z
+SUMMARY:Upper Bracket Semifinal 2: CR vs TT
+UID:dota-2-1872185@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Natus Vincere: 3 | LEGION: 0\nStream: https://kick.com/epldota_en2
@@ -203,6 +189,13 @@ DTEND:20261228T192842Z
 DTSTART:20261228T160129Z
 SUMMARY:Grand Final: Na`Vi vs LEGION
 UID:dota-2-1876616@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 1 | Legends Gaming: 2\nStream: https://www.twitch.tv/cisdota2
+DTEND:20261223T113328Z
+DTSTART:20261223T080441Z
+SUMMARY:TS.A vs Legends Gaming
+UID:dota-2-1872354@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: RISE: 2 | Froglings: 1\nStream: https://kick.com/epldota_en2
