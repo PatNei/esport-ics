@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:TournamentICS
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Rainbow 6 Siege\nTournament: Six Invitational - China Last Chance Qualifier 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/rainbow6
+DURATION:PT2H
+DTSTART:20270108T120000Z
+SUMMARY:Lower Bracket Quarterfinal 1: LGD vs OC
+UID:r6-siege-1887927@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Rainbow 6 Siege\nTournament: Six Invitational - China Last Chance Qualifier 2027\nMatch Type: Best Of\nResult: Four Angry Men: 1 | LGD Gaming: 2\nStream: https://www.twitch.tv/rainbow6
+DTEND:20261225T115033Z
+DTSTART:20261225T091435Z
+SUMMARY:Upper Bracket Quarterfinal 2: 4AM vs LGD
+UID:r6-siege-1887920@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Rainbow 6 Siege\nTournament: Six Invitational - China Last Chance Qualifier 2027\nMatch Type: Best Of\nResult: KINGZERO eSports: 2 | LGD Gaming: 1\nStream: https://www.twitch.tv/fojig
+DTEND:20261227T140542Z
+DTSTART:20261227T110315Z
+SUMMARY:Upper Bracket Semifinal 2: KZ vs LGD
+UID:r6-siege-1887922@tournamentics
+END:VEVENT
+END:VCALENDAR

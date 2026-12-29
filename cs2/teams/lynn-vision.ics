@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:TournamentICS
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/Trottah
+DURATION:PT2H
+DTSTART:20261229T030000Z
+SUMMARY:Upper Bracket Final: 5S vs LVG
+UID:cs-go-1865900@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nResult: Lynn Vision: 2 | DQZS: 0\nStream: https://www.twitch.tv/vanfantv
+DTEND:20261225T043450Z
+DTSTART:20261225T030533Z
+SUMMARY:LVG vs DQZS
+UID:cs-go-1865905@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nResult: Lynn Vision: 2 | Wept Xyloid Melancholy: 0\nStream: https://www.twitch.tv/Trottah
+DTEND:20261228T071113Z
+DTSTART:20261228T053057Z
+SUMMARY:Upper Bracket Semifinal 1: LVG vs WXM
+UID:cs-go-1865898@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nResult: Lynn Vision: 2 | Morningstar: 0\nStream: https://www.twitch.tv/vanfantv
+DTEND:20261226T045941Z
+DTSTART:20261226T030255Z
+SUMMARY:Winners match: LVG vs MSTAR
+UID:cs-go-1865907@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: eXTREMESLAND - Stage 2 2026\nMatch Type: Best Of\nResult: 100RA: 2 | Lynn Vision: 1\nStream: https://www.twitch.tv/extremeslandasia
+DTEND:20261219T141234Z
+DTSTART:20261219T115331Z
+SUMMARY:Decider match: 100RA vs LVG
+UID:cs-go-1876562@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: eXTREMESLAND - Stage 2 2026\nMatch Type: Best Of\nResult: Lynn Vision: 0 | 100RA: 1\nStream: https://www.twitch.tv/extremeslandasia
+DTEND:20261219T044922Z
+DTSTART:20261219T040831Z
+SUMMARY:LVG vs 100RA
+UID:cs-go-1876558@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: eXTREMESLAND - Stage 2 2026\nMatch Type: Best Of\nResult: Lynn Vision: 2 | 6yuBoJlbl: 1\nStream: https://www.twitch.tv/extremeslandasia
+DTEND:20261219T111716Z
+DTSTART:20261219T081337Z
+SUMMARY:Elimination match: LVG vs 6yuBoJlbl
+UID:cs-go-1876561@tournamentics
+END:VEVENT
+END:VCALENDAR

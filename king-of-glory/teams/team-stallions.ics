@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:TournamentICS
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
+DURATION:PT2H
+DTSTART:20261229T123000Z
+SUMMARY:Elimination match: S8UL vs Team Stallions
+UID:kog-1901134@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: Team Stallions: 2 | Rex Regum Qeon: 3\nStream: https://www.youtube.com/watch?v=i1n_cgcevWE
+DTEND:20261226T152340Z
+DTSTART:20261226T125352Z
+SUMMARY:Team Stallions vs RRQ
+UID:kog-1864196@tournamentics
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:TournamentICS
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Valorant\nTournament: Project Blender - Phase 3 2026\nMatch Type: Best Of\nResult: Team Liquid: 1 | Gentle Mates: 2\nStream: https://www.twitch.tv/valorant_emea
+DTEND:20261219T181656Z
+DTSTART:20261219T153542Z
+SUMMARY:Semifinal 1: TL vs M8
+UID:valorant-1864401@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Valorant\nTournament: Project Blender - Phase 3 2026\nMatch Type: Best Of\nResult: Gentle Mates: 3 | Eintracht Frankfurt: 1\nStream: https://www.twitch.tv/valorant_emea
+DTEND:20261220T192744Z
+DTSTART:20261220T160712Z
+SUMMARY:Grand final: M8 vs SGE
+UID:valorant-1864403@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - EMEA Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_emea
+DURATION:PT2H
+DTSTART:20270114T160000Z
+SUMMARY:Upper Bracket Round 1 match 1: MMM vs M8
+UID:valorant-1885058@tournamentics
+END:VEVENT
+END:VCALENDAR

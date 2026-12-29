@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:TournamentICS
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/Trottah
+DURATION:PT2H
+DTSTART:20261229T030000Z
+SUMMARY:Upper Bracket Final: 5S vs LVG
+UID:cs-go-1865900@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: Asian Champions League - Challenger season 1 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/acl
+DURATION:PT2H
+DTSTART:20270102T070000Z
+SUMMARY:Quarterfinal 2: 5S vs TBD
+UID:cs-go-1900162@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nResult: 5star: 2 | Morningstar: 0\nStream: https://www.twitch.tv/Trottah
+DTEND:20261228T044750Z
+DTSTART:20261228T030453Z
+SUMMARY:Upper Bracket Semifinal 2: 5S vs MSTAR
+UID:cs-go-1865899@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nResult: 5star: 2 | Beast Gaming: 0\nStream: https://www.twitch.tv/vanfantv
+DTEND:20261225T070458Z
+DTSTART:20261225T051829Z
+SUMMARY:5S vs BG
+UID:cs-go-1865913@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nResult: 5star: 2 | Wept Xyloid Melancholy: 0\nStream: https://www.twitch.tv/vanfantv
+DTEND:20261226T072104Z
+DTSTART:20261226T053354Z
+SUMMARY:Winners match: 5S vs WXM
+UID:cs-go-1865915@tournamentics
+END:VEVENT
+END:VCALENDAR

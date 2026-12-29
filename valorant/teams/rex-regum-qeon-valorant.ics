@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:TournamentICS
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Valorant\nTournament: Gwangju Esports Series - 2026\nMatch Type: Best Of\nResult: Nongshim RedForce: 1 | Rex Regum Qeon: 2\nStream: https://www.youtube.com/watch?v=NwxllfMoN90
+DTEND:20261219T080841Z
+DTSTART:20261219T050910Z
+SUMMARY:NS vs RRQ
+UID:valorant-1872246@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Valorant\nTournament: Gwangju Esports Series - 2026\nMatch Type: Best Of\nResult: Gen.G Esports: 2 | Rex Regum Qeon: 1\nStream: https://www.youtube.com/watch?v=NQOXh-eZ5L8
+DTEND:20261220T080051Z
+DTSTART:20261220T051526Z
+SUMMARY:Gen.G vs RRQ
+UID:valorant-1872248@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - Pacific Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_pacific
+DURATION:PT2H
+DTSTART:20270112T100000Z
+SUMMARY:Upper Bracket Round 1 match 3: RRQ vs GAM
+UID:valorant-1885001@tournamentics
+END:VEVENT
+END:VCALENDAR

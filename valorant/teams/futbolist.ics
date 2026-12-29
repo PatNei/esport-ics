@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:TournamentICS
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Valorant\nTournament: TESFED Turkish Cup - 2026\nMatch Type: Best Of\nResult: FUT Esports: 2 | BBL Esports: 0\nStream: https://www.twitch.tv/tesfed
+DTEND:20261221T160039Z
+DTSTART:20261221T143758Z
+SUMMARY:Upper Bracket Final: FUT vs BBL
+UID:valorant-1874461@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - EMEA Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_emea
+DURATION:PT2H
+DTSTART:20270116T160000Z
+SUMMARY:Upper Bracket Quarterfinal 1: FUT vs TBD
+UID:valorant-1885062@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Valorant\nTournament: Project Blender - Phase 3 2026\nMatch Type: Best Of\nResult: Eintracht Frankfurt: 2 | FUT Esports: 0\nStream: https://www.twitch.tv/valorant_emea
+DTEND:20261219T145646Z
+DTSTART:20261219T131437Z
+SUMMARY:Semifinal 2: SGE vs FUT
+UID:valorant-1864402@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Valorant\nTournament: TESFED Turkish Cup - 2026\nMatch Type: Best Of\nResult: FUT Esports: 3 | Eternal Fire: 0\nStream: https://www.twitch.tv/tesfed
+DTEND:20261227T150958Z
+DTSTART:20261227T120216Z
+SUMMARY:Grand Final: FUT vs EF
+UID:valorant-1874464@tournamentics
+END:VEVENT
+END:VCALENDAR
