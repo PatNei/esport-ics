@@ -93,7 +93,7 @@ SUMMARY:Zoun vs Rogue
 UID:starcraft-2-1883231@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: https://kick.com/united21_en
 DURATION:PT2H
 DTSTART:20261229T113000Z
 SUMMARY:Round 1 match 2: Prestige Academy vs BBV
@@ -786,11 +786,11 @@ SUMMARY:Grand Final: SHIN vs 9z
 UID:cs-go-1871774@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Yellow Submarine: 2 | Kalmychata: 0\nStream: https://kick.com/epldota_en2
-DTEND:20261219T115601Z
-DTSTART:20261219T100440Z
-SUMMARY:YeS vs KALMY
-UID:dota-2-1876592@tournamentics
+DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: CBLOL - Cup 2027\nMatch Type: Best Of\nStream: https://twitch.tv/cblol
+DURATION:PT2H
+DTSTART:20270124T170000Z
+SUMMARY:PNG vs FXW7
+UID:league-of-legends-1900961@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Level UP: 1 | ggsel: 2\nStream: https://www.twitch.tv/cisdota2
@@ -798,13 +798,6 @@ DTEND:20261223T144135Z
 DTSTART:20261223T115549Z
 SUMMARY:LVLUP vs GGS
 UID:dota-2-1872355@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: CBLOL - Cup 2027\nMatch Type: Best Of\nStream: https://twitch.tv/cblol
-DURATION:PT2H
-DTSTART:20270124T170000Z
-SUMMARY:PNG vs FXW7
-UID:league-of-legends-1900961@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
@@ -2289,13 +2282,6 @@ DTEND:20261226T114452Z
 DTSTART:20261226T092141Z
 SUMMARY:TS.A vs ECP
 UID:dota-2-1896203@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Arena of Valor International Championship - 2026\nMatch Type: Best Of\nResult: FPT Polytechnic: 4 | FULL SENSE: 2\nStream: https://www.youtube.com/watch?v=N4R0CKk6JkE
-DTEND:20261219T135022Z
-DTSTART:20261219T100800Z
-SUMMARY:Upper bracket semifinal 2: FPL vs FS
-UID:kog-1872465@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Daxak Club: 2 | Rostik999 Club: 1\nStream: https://www.twitch.tv/winlinestarseries
@@ -4398,7 +4384,7 @@ SUMMARY:Round 3: TBD vs TBD
 UID:mlbb-1875412@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: https://kick.com/united21_en
 DURATION:PT2H
 DTSTART:20261229T163000Z
 SUMMARY:Round 1 match 4: KOMANDA vs FOR
@@ -5336,13 +5322,6 @@ SUMMARY:Winners match: 5S vs WXM
 UID:cs-go-1865915@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 1 | 4Pirates: 2\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261224T115234Z
-DTSTART:20261224T080354Z
-SUMMARY:TS.A vs 4P
-UID:dota-2-1872358@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team Aunkere: 2 | Team Shadowkek: 1\nStream: https://www.twitch.tv/betboom_sb_cs
 DTEND:20261224T174205Z
 DTSTART:20261224T151744Z
@@ -5355,6 +5334,13 @@ DTEND:20261220T235654Z
 DTSTART:20261220T212843Z
 SUMMARY:TS.A vs MODUS
 UID:dota-2-1876595@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 1 | 4Pirates: 2\nStream: https://www.twitch.tv/cisdota2
+DTEND:20261224T115234Z
+DTSTART:20261224T080354Z
+SUMMARY:TS.A vs 4P
+UID:dota-2-1872358@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
@@ -5434,7 +5420,7 @@ SUMMARY:Round 3: TBD vs TBD
 UID:mlbb-1875410@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: https://kick.com/united21_en
 DURATION:PT2H
 DTSTART:20261229T140000Z
 SUMMARY:Round 1 match 3: NXT vs EAC
