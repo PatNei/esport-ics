@@ -67,7 +67,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (115)</summary>
+<summary>Teams (114)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [100RA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/100ra.ics)
@@ -168,7 +168,6 @@ Subscribe to every match across all games:
 - [Telas](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/telas.ics)
 - [The Chosen Few](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/the-chosen-few.ics)
 - [THE GRIT](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/the-grit.ics)
-- [TheChampionGG](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/thechampiongg.ics)
 - [TrafficPills Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/trafficpills-esports.ics)
 - [TTG Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/ttg-esports.ics)
 - [Turma do Pagode](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/turma-do-pagode.ics)

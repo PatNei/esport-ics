@@ -2,25 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: KOMANDA: 2 | Esport Academy Copenhagen: 0\nStream: https://kick.com/united21_en
-DTEND:20261226T104711Z
-DTSTART:20261226T091502Z
-SUMMARY:Upper Bracket Final: KOMANDA vs EAC
-UID:cs-go-1885233@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Invicta: 0 | Esport Academy Copenhagen: 2\nStream: https://kick.com/united21_en
 DTEND:20261222T131947Z
 DTSTART:20261222T114247Z
 SUMMARY:Upper Bracket Round 1 match 4: Invicta vs EAC
 UID:cs-go-1885230@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: KOMANDA: 2 | Esport Academy Copenhagen: 1\nStream: https://kick.com/united21_en
-DTEND:20261228T114258Z
-DTSTART:20261228T092049Z
-SUMMARY:Grand Final: KOMANDA vs EAC
-UID:cs-go-1885235@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Passion Academy: 0 | Esport Academy Copenhagen: 2\nStream: https://kick.com/united21_en
@@ -30,10 +16,17 @@ SUMMARY:Upper Bracket Semifinal 2: PSN.A vs EAC
 UID:cs-go-1885232@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Esport Academy Copenhagen: 2 | TheChampionGG: 0\nStream: https://kick.com/united21_en
-DTEND:20261219T105446Z
-DTSTART:20261219T091829Z
-SUMMARY:Decider match: EAC vs TheChampionGG
-UID:cs-go-1868399@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: KOMANDA: 2 | Esport Academy Copenhagen: 0\nStream: https://kick.com/united21_en
+DTEND:20261226T104711Z
+DTSTART:20261226T091502Z
+SUMMARY:Upper Bracket Final: KOMANDA vs EAC
+UID:cs-go-1885233@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: KOMANDA: 2 | Esport Academy Copenhagen: 1\nStream: https://kick.com/united21_en
+DTEND:20261228T114258Z
+DTSTART:20261228T092049Z
+SUMMARY:Grand Final: KOMANDA vs EAC
+UID:cs-go-1885235@tournamentics
 END:VEVENT
 END:VCALENDAR
