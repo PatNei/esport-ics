@@ -2,13 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: eXTREMESLAND - Stage 2 2026\nMatch Type: Best Of\nResult: TYLOO: 2 | 100RA: 0\nStream: https://www.twitch.tv/extremeslandasia
-DTEND:20261220T054603Z
-DTSTART:20261220T041029Z
-SUMMARY:Semifinal 1: TYLOO vs 100RA
-UID:cs-go-1876566@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: eXTREMESLAND - Stage 2 2026\nMatch Type: Best Of\nResult: TYLOO: 0 | BC.Game Esports: 2\nStream: https://www.twitch.tv/extremeslandasia
 DTEND:20261220T113019Z
 DTSTART:20261220T095809Z
@@ -23,17 +16,17 @@ SUMMARY:Decider match: 100RA vs LVG
 UID:cs-go-1876562@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: eXTREMESLAND - Stage 2 2026\nMatch Type: Best Of\nResult: TYLOO: 2 | 100RA: 0\nStream: https://www.twitch.tv/extremeslandasia
+DTEND:20261220T054603Z
+DTSTART:20261220T041029Z
+SUMMARY:Semifinal 1: TYLOO vs 100RA
+UID:cs-go-1876566@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: eXTREMESLAND - Stage 2 2026\nMatch Type: Best Of\nResult: FlyQuest: 0 | BC.Game Esports: 2\nStream: https://www.twitch.tv/extremeslandasia
 DTEND:20261220T085758Z
 DTSTART:20261220T070718Z
 SUMMARY:Semifinal 2: FLY vs BCG
 UID:cs-go-1876567@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: eXTREMESLAND - Stage 2 2026\nMatch Type: Best Of\nResult: Lynn Vision: 2 | 6yuBoJlbl: 1\nStream: https://www.twitch.tv/extremeslandasia
-DTEND:20261219T111716Z
-DTSTART:20261219T081337Z
-SUMMARY:Elimination match: LVG vs 6yuBoJlbl
-UID:cs-go-1876561@tournamentics
 END:VEVENT
 END:VCALENDAR

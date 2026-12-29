@@ -67,14 +67,13 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (117)</summary>
+<summary>Teams (116)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [100RA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/100ra.ics)
 - [1113](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/1113.ics)
 - [1wing Lab](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/1wing-lab.ics)
 - [5star](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/5star.ics)
-- [6yuBoJlbl](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/6yubojlbl.ics)
 - [9z](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/9z.ics)
 - [Alliance](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alliance-cs-go.ics)
 - [APG](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/apg.ics)
@@ -377,7 +376,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (58)</summary>
+<summary>Teams (57)</summary>
 
 - [100 Thieves](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/100-thieves-valorant.ics)
 - [2GAME Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/2game-esports.ics)
@@ -404,7 +403,6 @@ Subscribe to every match across all games:
 - [Gentle Mates](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/gentle-mates.ics)
 - [JD Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/jd-gaming-valorant.ics)
 - [Karmine Corp](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/karmine-corp-valorant.ics)
-- [Kryon Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/kryon-esports.ics)
 - [KRÜ Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/kru-esports.ics)
 - [Leviatán Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/leviatan-esports-valorant.ics)
 - [LOUD](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/loud-valorant.ics)
@@ -651,7 +649,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (27)</summary>
+<summary>Teams (26)</summary>
 
 - [ Vigor Apex](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/vigor-apex.ics)
 - [Aurevia Team](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/aurevia-team.ics)
@@ -663,7 +661,6 @@ Subscribe to every match across all games:
 - [Evil](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/evil.ics)
 - [Falcon Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/falcon-esports.ics)
 - [FUT Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/fut-esports-mlbb.ics)
-- [Leon Esports TH](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/leon-esports-th.ics)
 - [Martial Mayhem TM](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/martial-mayhem-tm.ics)
 - [Mythic SEAL](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/mythic-seal.ics)
 - [Natus Vincere](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/natus-vincere-mlbb.ics)
