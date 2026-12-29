@@ -1108,11 +1108,11 @@ SUMMARY:Lower Bracket Semifinal: FOR vs ENCELADE
 UID:cs-go-1873598@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nResult: Unknown Team: 0 | Unknown Team: 2\nStream: https://www.twitch.tv/wardiii
-DTEND:20261219T134924Z
-DTSTART:20261219T133102Z
-SUMMARY:herO vs Classic
-UID:starcraft-2-1883218@tournamentics
+DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: 3D!+Pomi Series - Winter 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/3dclanru
+DURATION:PT2H
+DTSTART:20261230T160000Z
+SUMMARY:Quarterfinal 2: iosup vs GgMaChine
+UID:starcraft-2-1897440@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nResult: 5star: 2 | Morningstar: 0\nStream: https://www.twitch.tv/Trottah
@@ -1120,13 +1120,6 @@ DTEND:20261228T044750Z
 DTSTART:20261228T030453Z
 SUMMARY:Upper Bracket Semifinal 2: 5S vs MSTAR
 UID:cs-go-1865899@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: 3D!+Pomi Series - Winter 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/3dclanru
-DURATION:PT2H
-DTSTART:20261230T160000Z
-SUMMARY:Quarterfinal 2: iosup vs GgMaChine
-UID:starcraft-2-1897440@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
@@ -2489,7 +2482,7 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
 DURATION:PT2H
-DTSTART:20261229T133000Z
+DTSTART:20261229T134500Z
 SUMMARY:Elimination match: S8UL vs Team Stallions
 UID:kog-1901134@tournamentics
 END:VEVENT
