@@ -2606,13 +2606,6 @@ SUMMARY:ByuN vs Zoun
 UID:starcraft-2-1883238@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Yellow Submarine: 2 | Monaspa: 0\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261219T165154Z
-DTSTART:20261219T151812Z
-SUMMARY:YeS vs Mnsp
-UID:dota-2-1872340@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
 DURATION:PT2H
 DTSTART:20270118T120000Z
@@ -2865,7 +2858,7 @@ SUMMARY:Round 4: TBD vs TBD
 UID:mlbb-1875415@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: https://kick.com/united21_en
 DURATION:PT2H
 DTSTART:20261230T163000Z
 SUMMARY:Round 1 match 8: OldMix vs TheChampionGG
@@ -3376,7 +3369,7 @@ SUMMARY:Semifinal 1: TBD vs TBD
 UID:cs-go-1900139@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: https://kick.com/united21_en
 DURATION:PT2H
 DTSTART:20261230T140000Z
 SUMMARY:Round 1 match 7: South Park vs WIMOK
@@ -3512,7 +3505,7 @@ BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/cisdota2
 DURATION:PT2H
 DTSTART:20261229T160000Z
-SUMMARY:Grand final: YeS vs TBD
+SUMMARY:Grand final: YeS vs Z10
 UID:dota-2-1872384@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -3887,7 +3880,7 @@ SUMMARY:Quarterfinal 4: VP vs LUN
 UID:cs-go-1900138@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: https://kick.com/united21_en
 DURATION:PT2H
 DTSTART:20261230T113000Z
 SUMMARY:Round 1 match 6: PSN.A vs HDC LAB
@@ -4055,8 +4048,8 @@ SUMMARY:Lower Bracket Final: TBD vs TBD
 UID:valorant-1885122@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/cisdota2
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | Legends Gaming: 1\nStream: https://www.twitch.tv/cisdota2
+DTEND:20261229T150858Z
 DTSTART:20261229T120159Z
 SUMMARY:Lower bracket final: Z10 vs Legends Gaming
 UID:dota-2-1872383@tournamentics
@@ -5007,18 +5000,11 @@ SUMMARY:Round 3: TBD vs TBD
 UID:mlbb-1875411@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: https://kick.com/united21_en
 DURATION:PT2H
 DTSTART:20261230T090000Z
 SUMMARY:Round 1 match 5: TOOBISIE vs BALU TEAM
 UID:cs-go-1903121@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nResult: Unknown Team: 0 | Unknown Team: 2\nStream: https://www.twitch.tv/wardiii
-DTEND:20261219T154042Z
-DTSTART:20261219T152245Z
-SUMMARY:Solar vs Classic
-UID:starcraft-2-1883222@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - EMEA Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_emea

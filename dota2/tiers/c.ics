@@ -103,7 +103,7 @@ BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/cisdota2
 DURATION:PT2H
 DTSTART:20261229T160000Z
-SUMMARY:Grand final: YeS vs TBD
+SUMMARY:Grand final: YeS vs Z10
 UID:dota-2-1872384@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -198,13 +198,6 @@ SUMMARY:TS.A vs Legends Gaming
 UID:dota-2-1872354@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: RISE: 2 | Froglings: 1\nStream: https://kick.com/epldota_en2
-DTEND:20261226T133840Z
-DTSTART:20261226T100044Z
-SUMMARY:Lower Bracket Quarterfinals 2: RISE vs Froglings
-UID:dota-2-1876612@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Team Lynx: 0 | HULIGANI: 2\nStream: https://kick.com/epldota_en2
 DTEND:20261221T152755Z
 DTSTART:20261221T131541Z
@@ -261,8 +254,8 @@ SUMMARY:Upper Bracket Quarterfinals 1: RISE vs V
 UID:dota-2-1876603@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/cisdota2
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | Legends Gaming: 1\nStream: https://www.twitch.tv/cisdota2
+DTEND:20261229T150858Z
 DTSTART:20261229T120159Z
 SUMMARY:Lower bracket final: Z10 vs Legends Gaming
 UID:dota-2-1872383@tournamentics
@@ -422,13 +415,6 @@ SUMMARY:Upper Bracket Semifinals 2: KALMY vs Na`Vi
 UID:dota-2-1876608@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Yellow Submarine: 2 | Monaspa: 0\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261219T165154Z
-DTSTART:20261219T151812Z
-SUMMARY:YeS vs Mnsp
-UID:dota-2-1872340@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: V: 1 | Team Lynx: 2\nStream: https://kick.com/epldota_en2
 DTEND:20261220T170819Z
 DTSTART:20261220T130757Z
@@ -441,6 +427,13 @@ DTEND:20261223T161248Z
 DTSTART:20261223T130524Z
 SUMMARY:ICxI vs MODUS
 UID:dota-2-1876602@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: RISE: 2 | Froglings: 1\nStream: https://kick.com/epldota_en2
+DTEND:20261226T133840Z
+DTSTART:20261226T100044Z
+SUMMARY:Lower Bracket Quarterfinals 2: RISE vs Froglings
+UID:dota-2-1876612@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | Monaspa: 0\nStream: https://www.twitch.tv/cisdota2

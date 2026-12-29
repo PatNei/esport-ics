@@ -404,7 +404,7 @@ BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/cisdota2
 DURATION:PT2H
 DTSTART:20261229T160000Z
-SUMMARY:Grand final: YeS vs TBD
+SUMMARY:Grand final: YeS vs Z10
 UID:dota-2-1872384@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -793,8 +793,8 @@ SUMMARY:LTG vs BYG
 UID:kog-1898889@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/cisdota2
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | Legends Gaming: 1\nStream: https://www.twitch.tv/cisdota2
+DTEND:20261229T150858Z
 DTSTART:20261229T120159Z
 SUMMARY:Lower bracket final: Z10 vs Legends Gaming
 UID:dota-2-1872383@tournamentics
@@ -889,13 +889,6 @@ DURATION:PT2H
 DTSTART:20270118T120000Z
 SUMMARY:GDG vs WZ
 UID:kog-1898924@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Yellow Submarine: 2 | Monaspa: 0\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261219T165154Z
-DTSTART:20261219T151812Z
-SUMMARY:YeS vs Mnsp
-UID:dota-2-1872340@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
