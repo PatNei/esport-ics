@@ -40,7 +40,7 @@ BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/lamm1k
 DURATION:PT2H
 DTSTART:20261230T030000Z
-SUMMARY:Lower Bracket Final: TBD vs TBD
+SUMMARY:Lower Bracket Final: LVG vs TBD
 UID:cs-go-1865902@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -782,12 +782,12 @@ BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/lamm1k
 DURATION:PT2H
 DTSTART:20261230T050000Z
-SUMMARY:Grand Final: TBD vs TBD
+SUMMARY:Grand Final: 5S vs TBD
 UID:cs-go-1865903@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/Trottah
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nResult: 5star: 2 | Lynn Vision: 0\nStream: https://www.twitch.tv/Trottah
+DTEND:20261229T045310Z
 DTSTART:20261229T030639Z
 SUMMARY:Upper Bracket Final: 5S vs LVG
 UID:cs-go-1865900@tournamentics
