@@ -324,18 +324,18 @@ SUMMARY:Mid Bracket Round 3 match 2: TBD vs TBD
 UID:valorant-1885076@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Valorant\nTournament: VCT - Pacific Kickoff - Last Chance Qualifier 2026\nMatch Type: Best Of\nResult: MeatZn: 0 | Sharper Esport: 3\nStream: https://www.twitch.tv/valorant_pacific
-DTEND:20261220T102905Z
-DTSTART:20261220T080642Z
-SUMMARY:Grand Final: MeatZn vs SPE
-UID:valorant-1875602@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - EMEA Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_emea
 DURATION:PT2H
 DTSTART:20270124T160000Z
 SUMMARY:Mid Bracket Round 2 match 1: TBD vs TBD
 UID:valorant-1885073@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Valorant\nTournament: VCT - Pacific Kickoff - Last Chance Qualifier 2026\nMatch Type: Best Of\nResult: MeatZn: 0 | Sharper Esport: 3\nStream: https://www.twitch.tv/valorant_pacific
+DTEND:20261220T102905Z
+DTSTART:20261220T080642Z
+SUMMARY:Grand Final: MeatZn vs SPE
+UID:valorant-1875602@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - EMEA Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_emea
@@ -756,13 +756,6 @@ DTEND:20261220T102503Z
 DTSTART:20261220T084007Z
 SUMMARY:NS vs QTD
 UID:valorant-1872249@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Valorant\nTournament: Gwangju Esports Series - 2026\nMatch Type: Best Of\nResult: Nongshim RedForce: 1 | Rex Regum Qeon: 2\nStream: https://www.youtube.com/watch?v=NwxllfMoN90
-DTEND:20261219T080841Z
-DTSTART:20261219T050910Z
-SUMMARY:NS vs RRQ
-UID:valorant-1872246@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - Americas Kickoff 2027\nMatch Type: Best Of\nStream: https://www.kick.com/valorant_americas

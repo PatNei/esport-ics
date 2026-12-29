@@ -1003,13 +1003,6 @@ SUMMARY:VIT vs KC
 UID:league-of-legends-1871150@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: ESL Challenger China - Season 4 2026\nMatch Type: Best Of\nResult: Yakult Brothers: 2 | Novus Gaming: 1\nStream: https://www.twitch.tv/kdacast2
-DTEND:20261219T082405Z
-DTSTART:20261219T050920Z
-SUMMARY:Upper Bracket Quarterfinal 2: YB vs NOVUS
-UID:dota-2-1872181@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - Pacific Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_pacific
 DURATION:PT2H
 DTSTART:20270112T100000Z
@@ -1663,7 +1656,7 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
 DURATION:PT2H
-DTSTART:20261229T050000Z
+DTSTART:20261229T051000Z
 SUMMARY:Elimination match: JGE vs LOS
 UID:kog-1901147@tournamentics
 END:VEVENT
@@ -2905,13 +2898,6 @@ DTEND:20261226T133840Z
 DTSTART:20261226T100044Z
 SUMMARY:Lower Bracket Quarterfinals 2: RISE vs Froglings
 UID:dota-2-1876612@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Valorant\nTournament: Gwangju Esports Series - 2026\nMatch Type: Best Of\nResult: Nongshim RedForce: 1 | Rex Regum Qeon: 2\nStream: https://www.youtube.com/watch?v=NwxllfMoN90
-DTEND:20261219T080841Z
-DTSTART:20261219T050910Z
-SUMMARY:NS vs RRQ
-UID:valorant-1872246@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Major 1 Qualifiers 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
@@ -5091,9 +5077,9 @@ SUMMARY:Semifinal 2: FV vs kairo
 UID:cs-go-1877806@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: EPL World Series - Southeast Asia season 1 2026\nMatch Type: Best Of\nStream: https://www.youtube.com/watch?v=T-HDvrEWQQM
+DESCRIPTION:🔴 LIVE NOW\nGame: Mobile Legends: Bang Bang\nTournament: EPL World Series - Southeast Asia season 1 2026\nMatch Type: Best Of\nStream: https://www.youtube.com/watch?v=T-HDvrEWQQM
 DURATION:PT2H
-DTSTART:20261229T050000Z
+DTSTART:20261229T050435Z
 SUMMARY:Lower Bracket Quarterfinal 1: Mythic SEAL vs TS
 UID:mlbb-1892211@tournamentics
 END:VEVENT
