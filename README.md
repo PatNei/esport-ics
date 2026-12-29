@@ -67,7 +67,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (116)</summary>
+<summary>Teams (115)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [100RA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/100ra.ics)
@@ -103,7 +103,6 @@ Subscribe to every match across all games:
 - [fnatic](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fnatic-cs-go.ics)
 - [Fortress](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fortress.ics)
 - [FORZE Reload](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/forze-reload.ics)
-- [GenOne](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/genone.ics)
 - [Glitch Agency](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/glitch-cs-go.ics)
 - [GRINGOS](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/gringos.ics)
 - [HAVU](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/havu.ics)

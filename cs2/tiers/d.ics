@@ -667,18 +667,18 @@ SUMMARY:Lower Bracket Round 1 Match 2: VOIT vs Invicta
 UID:cs-go-1885241@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: CCT Europe - Contenders #12 2026\nMatch Type: Best Of\nResult: ENCELADE: 2 | POOHANK: 1\nStream: https://kick.com/cct_cs3
-DTEND:20261220T004826Z
-DTSTART:20261219T225534Z
-SUMMARY:Lower Bracket Quarterfinal 2: ENCELADE vs POOHANK
-UID:cs-go-1873592@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: LG UltraGear Cup - 2026\nMatch Type: Best Of\nResult: Elimai Esports: 0 | WW Team: 2\nStream: https://www.twitch.tv/myskill_top
 DTEND:20261224T120918Z
 DTSTART:20261224T103157Z
 SUMMARY:3rd Place Decider: ELI vs WW
 UID:cs-go-1885406@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: CCT Europe - Contenders #12 2026\nMatch Type: Best Of\nResult: ENCELADE: 2 | POOHANK: 1\nStream: https://kick.com/cct_cs3
+DTEND:20261220T004826Z
+DTSTART:20261219T225534Z
+SUMMARY:Lower Bracket Quarterfinal 2: ENCELADE vs POOHANK
+UID:cs-go-1873592@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: LG UltraGear Cup - 2026\nMatch Type: Best Of\nResult: Young27: 2 | Elimai Esports: 1\nStream: https://www.twitch.tv/myskill_top
@@ -784,13 +784,6 @@ DTEND:20261224T120844Z
 DTSTART:20261224T103508Z
 SUMMARY:Lower Bracket Quarterfinal 2: Solo vs OverDrive
 UID:cs-go-1882382@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Season 11 2026\nMatch Type: Best Of\nResult: GenOne: 0 | Nice Try: 2\nStream: https://kick.com/eplcs_en
-DTEND:20261219T113333Z
-DTSTART:20261219T091123Z
-SUMMARY:Quarterfinal 1: G1 vs Nice Try
-UID:cs-go-1856463@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: Punto Gamers Cup - Season 2 2026\nMatch Type: Best Of\nResult: 9z: 2 | PAPAGAIO: 0\nStream: https://www.twitch.tv/puntogamers_
