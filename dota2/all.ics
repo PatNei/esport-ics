@@ -387,13 +387,6 @@ SUMMARY:Decider Match: Avice Team vs Lizok_ssk Team
 UID:dota-2-1882251@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: ESL Challenger China - Season 4 2026\nMatch Type: Best Of\nResult: Team Resilience: 1 | Cloud Rising: 2\nStream: https://www.twitch.tv/kdacast2
-DTEND:20261219T113749Z
-DTSTART:20261219T084355Z
-SUMMARY:Upper Bracket Quarterfinal 3: TR vs CR
-UID:dota-2-1872182@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Team Lynx: 0 | HULIGANI: 2\nStream: https://kick.com/epldota_en2
 DTEND:20261221T152755Z
 DTSTART:20261221T131541Z
@@ -534,18 +527,18 @@ SUMMARY:Grand Final: Xtreme vs TT
 UID:dota-2-1872193@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Spirit Academy: 0 | MODUS: 2\nStream: https://kick.com/epldota_en2
-DTEND:20261220T235654Z
-DTSTART:20261220T212843Z
-SUMMARY:TS.A vs MODUS
-UID:dota-2-1876595@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 1 | 4Pirates: 2\nStream: https://www.twitch.tv/cisdota2
 DTEND:20261224T115234Z
 DTSTART:20261224T080354Z
 SUMMARY:TS.A vs 4P
 UID:dota-2-1872358@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Spirit Academy: 0 | MODUS: 2\nStream: https://kick.com/epldota_en2
+DTEND:20261220T235654Z
+DTSTART:20261220T212843Z
+SUMMARY:TS.A vs MODUS
+UID:dota-2-1876595@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: ESL Challenger China - Season 4 2026\nMatch Type: Best Of\nResult: Yakult Brothers: 0 | Team Resilience: 2\nStream: https://www.twitch.tv/pro_cast2
