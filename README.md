@@ -66,7 +66,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (117)</summary>
+<summary>Teams (116)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [100RA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/100ra.ics)
@@ -82,11 +82,11 @@ Subscribe to every match across all games:
 - [BC.Game Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/bc-game-esports.ics)
 - [Beast Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/beast-gaming.ics)
 - [BIG](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/big.ics)
-- [BIG Academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/big-academy.ics)
 - [Chaos Enforcers](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/chaos-enforcers.ics)
 - [Chinggis Warriors](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/chinggis-warriors.ics)
 - [DENDELE CS](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/dendele-cs.ics)
 - [DEPO](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/depo.ics)
+- [DKR](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/dkr.ics)
 - [DNK](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/dnk.ics)
 - [DQZS](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/dqzs.ics)
 - [Elimai Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/elimai-esports.ics)
@@ -150,7 +150,6 @@ Subscribe to every match across all games:
 - [RBA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/rba.ics)
 - [RCSF x crazytime](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/rcsf-x-crazytime.ics)
 - [Romania](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/romania-cs-go.ics)
-- [SAW](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/saw.ics)
 - [ShindeN](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/shinden.ics)
 - [South Park](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/south-park.ics)
 - [Spectre Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/spectre-esports.ics)

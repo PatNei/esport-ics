@@ -912,6 +912,13 @@ SUMMARY:MilkiCow vs Rake
 UID:starcraft-2-1897418@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DURATION:PT2H
+DTSTART:20270103T000000Z
+SUMMARY:Quarterfinal 4: paiN vs Telas
+UID:cs-go-1904254@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
 DURATION:PT2H
 DTSTART:20270108T120000Z
@@ -1430,6 +1437,13 @@ SUMMARY:Nicoract vs ART
 UID:starcraft-2-1897417@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DURATION:PT2H
+DTSTART:20270102T210000Z
+SUMMARY:Quarterfinal 3: IMP vs DKR
+UID:cs-go-1904253@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
 DURATION:PT2H
 DTSTART:20270107T060000Z
@@ -1605,11 +1619,11 @@ SUMMARY:RIYF vs MH
 UID:cod-mw-1845277@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: Roman Imperium Cup - Season 10 2026\nMatch Type: Best Of\nResult: SAW: 2 | BIG Academy: 0\nStream: https://www.twitch.tv/roman
-DTEND:20261219T172659Z
-DTSTART:20261219T160333Z
-SUMMARY:Grand final: SAW vs BIG.A
-UID:cs-go-1865622@tournamentics
+DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270107T153000Z
+SUMMARY:Round 3: TBD vs TBD
+UID:mlbb-1875406@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: CCT Europe - Contenders #12 2026\nMatch Type: Best Of\nResult: DNK: 0 | Haze: 2\nStream: https://kick.com/cct_cs3
@@ -1617,13 +1631,6 @@ DTEND:20261220T205605Z
 DTSTART:20261220T191507Z
 SUMMARY:Upper Bracket Final: DNK vs Haze
 UID:cs-go-1873597@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
-DURATION:PT2H
-DTSTART:20270107T153000Z
-SUMMARY:Round 3: TBD vs TBD
-UID:mlbb-1875406@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nResult: Lynn Vision: 2 | Wept Xyloid Melancholy: 0\nStream: https://www.twitch.tv/Trottah
@@ -1836,10 +1843,10 @@ SUMMARY:Quarterfinal 3: PAR vs TBD
 UID:cod-mw-1903018@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DESCRIPTION:❌ CANCELED\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270103T000000Z
-SUMMARY:Quarterfinal 4: paiN vs tt
+SUMMARY:paiN vs tt
 UID:cs-go-1900153@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -1960,6 +1967,13 @@ DTEND:20261226T135558Z
 DTSTART:20261226T133442Z
 SUMMARY:Nicoract vs Rake
 UID:starcraft-2-1897416@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DURATION:PT2H
+DTSTART:20270102T180000Z
+SUMMARY:Quarterfinal 2: SHIN vs tt
+UID:cs-go-1904252@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
@@ -2340,10 +2354,10 @@ SUMMARY:Grand Final: TBD vs TBD
 UID:mlbb-1875439@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DESCRIPTION:❌ CANCELED\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270102T210000Z
-SUMMARY:Quarterfinal 3: IMP vs Telas
+SUMMARY:IMP vs Telas
 UID:cs-go-1900152@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -2816,7 +2830,7 @@ SUMMARY:GDG vs TKL
 UID:kog-1898935@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DESCRIPTION:❌ CANCELED\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270102T180000Z
 SUMMARY:Quarterfinal 2: SHIN vs TdP
@@ -3495,9 +3509,9 @@ SUMMARY:VTE vs AH
 UID:mlbb-1892190@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/cisdota2
+DESCRIPTION:🔴 LIVE NOW\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/cisdota2
 DURATION:PT2H
-DTSTART:20261229T160000Z
+DTSTART:20261229T160200Z
 SUMMARY:Grand final: YeS vs Z10
 UID:dota-2-1872384@tournamentics
 END:VEVENT
@@ -4452,13 +4466,6 @@ DURATION:PT2H
 DTSTART:20270205T190000Z
 SUMMARY:Lower Bracket Semifinal: TBD vs TBD
 UID:valorant-1885086@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nResult: Unknown Team: 2 | Unknown Team: 0\nStream: https://www.twitch.tv/wardiii
-DTEND:20261219T161848Z
-DTSTART:20261219T154640Z
-SUMMARY:Clem vs SHIN
-UID:starcraft-2-1883223@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: LEC - Winter 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/lec

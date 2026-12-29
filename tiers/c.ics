@@ -100,13 +100,6 @@ SUMMARY:XLT vs Invictus Gaming
 UID:kog-1898906@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: Roman Imperium Cup - Season 10 2026\nMatch Type: Best Of\nResult: SAW: 2 | BIG Academy: 0\nStream: https://www.twitch.tv/roman
-DTEND:20261219T172659Z
-DTSTART:20261219T160333Z
-SUMMARY:Grand final: SAW vs BIG.A
-UID:cs-go-1865622@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
 DURATION:PT2H
 DTSTART:20270109T090000Z
@@ -289,10 +282,10 @@ SUMMARY:Mnsp vs 4P
 UID:dota-2-1872350@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DESCRIPTION:❌ CANCELED\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270103T000000Z
-SUMMARY:Quarterfinal 4: paiN vs tt
+SUMMARY:paiN vs tt
 UID:cs-go-1900153@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -387,6 +380,13 @@ SUMMARY:Lower Bracket Semifinals: B8 vs WBT
 UID:cs-go-1865431@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DURATION:PT2H
+DTSTART:20270102T180000Z
+SUMMARY:Quarterfinal 2: SHIN vs tt
+UID:cs-go-1904252@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: LEGION: 0 | Natus Vincere: 2\nStream: https://kick.com/epldota_en2
 DTEND:20261226T154851Z
 DTSTART:20261226T135712Z
@@ -401,9 +401,9 @@ SUMMARY:Lower Bracket Quarterfinals 1: KALMY vs YeS
 UID:dota-2-1876611@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/cisdota2
+DESCRIPTION:🔴 LIVE NOW\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/cisdota2
 DURATION:PT2H
-DTSTART:20261229T160000Z
+DTSTART:20261229T160200Z
 SUMMARY:Grand final: YeS vs Z10
 UID:dota-2-1872384@tournamentics
 END:VEVENT
@@ -674,10 +674,10 @@ SUMMARY:BYG vs XLT
 UID:kog-1898933@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DESCRIPTION:❌ CANCELED\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270102T210000Z
-SUMMARY:Quarterfinal 3: IMP vs Telas
+SUMMARY:IMP vs Telas
 UID:cs-go-1900152@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -763,6 +763,13 @@ DTEND:20261220T193811Z
 DTSTART:20261220T180705Z
 SUMMARY:Grand Final: HERO vs B8
 UID:cs-go-1865433@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DURATION:PT2H
+DTSTART:20270103T000000Z
+SUMMARY:Quarterfinal 4: paiN vs Telas
+UID:cs-go-1904254@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Natus Vincere: 3 | LEGION: 0\nStream: https://kick.com/epldota_en2
@@ -1059,7 +1066,7 @@ SUMMARY:LTG vs WZ
 UID:kog-1898932@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DESCRIPTION:❌ CANCELED\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270102T180000Z
 SUMMARY:Quarterfinal 2: SHIN vs TdP
@@ -1120,6 +1127,13 @@ DTEND:20261220T165542Z
 DTSTART:20261220T140209Z
 SUMMARY:Lower Bracket Final: ICE vs B8
 UID:cs-go-1865432@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DURATION:PT2H
+DTSTART:20270102T210000Z
+SUMMARY:Quarterfinal 3: IMP vs DKR
+UID:cs-go-1904253@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: LEGION: 2 | Yellow Submarine: 1\nStream: https://kick.com/epldota_en2

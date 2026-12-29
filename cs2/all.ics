@@ -72,13 +72,6 @@ SUMMARY:Grand Final: MARS vs FV
 UID:cs-go-1877807@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: Roman Imperium Cup - Season 10 2026\nMatch Type: Best Of\nResult: SAW: 2 | BIG Academy: 0\nStream: https://www.twitch.tv/roman
-DTEND:20261219T172659Z
-DTSTART:20261219T160333Z
-SUMMARY:Grand final: SAW vs BIG.A
-UID:cs-go-1865622@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: CCT Europe - Contenders #12 2026\nMatch Type: Best Of\nResult: DNK: 0 | Haze: 2\nStream: https://kick.com/cct_cs3
 DTEND:20261220T205605Z
 DTSTART:20261220T191507Z
@@ -247,10 +240,10 @@ SUMMARY:Grand Final: TBD vs TBD
 UID:cs-go-1900156@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DESCRIPTION:❌ CANCELED\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270103T000000Z
-SUMMARY:Quarterfinal 4: paiN vs tt
+SUMMARY:paiN vs tt
 UID:cs-go-1900153@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -357,6 +350,13 @@ DTEND:20261219T205832Z
 DTSTART:20261219T190225Z
 SUMMARY:Lower Bracket Semifinals: B8 vs WBT
 UID:cs-go-1865431@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DURATION:PT2H
+DTSTART:20270102T180000Z
+SUMMARY:Quarterfinal 2: SHIN vs tt
+UID:cs-go-1904252@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: BLAST Bounty - North American Qualifier season 1 2027\nMatch Type: Best Of\nStream: No official stream linked
@@ -681,10 +681,10 @@ SUMMARY:Invicta vs NAVI.J
 UID:cs-go-1903146@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DESCRIPTION:❌ CANCELED\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270102T210000Z
-SUMMARY:Quarterfinal 3: IMP vs Telas
+SUMMARY:IMP vs Telas
 UID:cs-go-1900152@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -777,6 +777,13 @@ DTEND:20261222T131947Z
 DTSTART:20261222T114247Z
 SUMMARY:Upper Bracket Round 1 match 4: Invicta vs EAC
 UID:cs-go-1885230@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DURATION:PT2H
+DTSTART:20270103T000000Z
+SUMMARY:Quarterfinal 4: paiN vs Telas
+UID:cs-go-1904254@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: KOMANDA: 2 | BALU TEAM: 0\nStream: https://kick.com/united21_en
@@ -1094,7 +1101,7 @@ SUMMARY:Semifinal 1: TBD vs TBD
 UID:cs-go-1900154@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DESCRIPTION:❌ CANCELED\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270102T180000Z
 SUMMARY:Quarterfinal 2: SHIN vs TdP
@@ -1183,6 +1190,13 @@ DTEND:20261220T165542Z
 DTSTART:20261220T140209Z
 SUMMARY:Lower Bracket Final: ICE vs B8
 UID:cs-go-1865432@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DURATION:PT2H
+DTSTART:20270102T210000Z
+SUMMARY:Quarterfinal 3: IMP vs DKR
+UID:cs-go-1904253@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: ESEA - European Finals season 59 2026\nMatch Type: Best Of\nResult: TrafficPills Esports: 0 | TTG Esports: 2\nStream: https://www.twitch.tv/trafficpillsesports

@@ -2,10 +2,17 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
+DESCRIPTION:❌ CANCELED\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DURATION:PT2H
+DTSTART:20270102T210000Z
+SUMMARY:IMP vs Telas
+UID:cs-go-1900152@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270102T210000Z
-SUMMARY:Quarterfinal 3: IMP vs Telas
-UID:cs-go-1900152@tournamentics
+SUMMARY:Quarterfinal 3: IMP vs DKR
+UID:cs-go-1904253@tournamentics
 END:VEVENT
 END:VCALENDAR

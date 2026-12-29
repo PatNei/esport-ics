@@ -4,8 +4,15 @@ PRODID:TournamentICS
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
+DTSTART:20270102T180000Z
+SUMMARY:Quarterfinal 2: SHIN vs tt
+UID:cs-go-1904252@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:❌ CANCELED\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DURATION:PT2H
 DTSTART:20270103T000000Z
-SUMMARY:Quarterfinal 4: paiN vs tt
+SUMMARY:paiN vs tt
 UID:cs-go-1900153@tournamentics
 END:VEVENT
 END:VCALENDAR

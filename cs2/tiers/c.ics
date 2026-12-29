@@ -11,15 +11,22 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
+DTSTART:20270102T180000Z
+SUMMARY:Quarterfinal 2: SHIN vs tt
+UID:cs-go-1904252@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DURATION:PT2H
 DTSTART:20270104T000000Z
 SUMMARY:Semifinal 2: TBD vs TBD
 UID:cs-go-1900155@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DESCRIPTION:❌ CANCELED\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270102T210000Z
-SUMMARY:Quarterfinal 3: IMP vs Telas
+SUMMARY:IMP vs Telas
 UID:cs-go-1900152@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -35,13 +42,6 @@ DURATION:PT2H
 DTSTART:20270102T100000Z
 SUMMARY:Quarterfinal 1: BIG vs 1113
 UID:cs-go-1900135@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: Roman Imperium Cup - Season 10 2026\nMatch Type: Best Of\nResult: SAW: 2 | BIG Academy: 0\nStream: https://www.twitch.tv/roman
-DTEND:20261219T172659Z
-DTSTART:20261219T160333Z
-SUMMARY:Grand final: SAW vs BIG.A
-UID:cs-go-1865622@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: BLAST Bounty - North American Qualifier season 1 2027\nMatch Type: Best Of\nStream: No official stream linked
@@ -67,12 +67,19 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
+DTSTART:20270103T000000Z
+SUMMARY:Quarterfinal 4: paiN vs Telas
+UID:cs-go-1904254@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DURATION:PT2H
 DTSTART:20270103T210000Z
 SUMMARY:Semifinal 1: TBD vs TBD
 UID:cs-go-1900154@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DESCRIPTION:❌ CANCELED\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270102T180000Z
 SUMMARY:Quarterfinal 2: SHIN vs TdP
@@ -123,15 +130,22 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
+DTSTART:20270102T210000Z
+SUMMARY:Quarterfinal 3: IMP vs DKR
+UID:cs-go-1904253@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DURATION:PT2H
 DTSTART:20270104T180000Z
 SUMMARY:Grand Final: TBD vs TBD
 UID:cs-go-1900156@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DESCRIPTION:❌ CANCELED\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270103T000000Z
-SUMMARY:Quarterfinal 4: paiN vs tt
+SUMMARY:paiN vs tt
 UID:cs-go-1900153@tournamentics
 END:VEVENT
 BEGIN:VEVENT
