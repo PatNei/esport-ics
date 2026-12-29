@@ -2,6 +2,13 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team chopper: 2 | Team Shadowkek: 0\nStream: https://www.twitch.tv/betboom_sb_cs
+DTEND:20261219T172440Z
+DTSTART:20261219T161452Z
+SUMMARY:CHO vs Shadowkek
+UID:cs-go-1882361@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team OverDrive: 2 | Team Aunkere: 0\nStream: https://www.twitch.tv/betboom_sb_cs
 DTEND:20261221T170809Z
 DTSTART:20261221T152222Z
@@ -9,32 +16,18 @@ SUMMARY:OverDrive vs AUNK
 UID:cs-go-1882373@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team StRoGo: 0 | Team Solo: 2\nStream: https://www.twitch.tv/betboom_sb_cs
-DTEND:20261219T164358Z
-DTSTART:20261219T144249Z
-SUMMARY:StRoGo vs Solo
-UID:cs-go-1882370@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team buster: 0 | Team VladRagovsky: 2\nStream: https://www.twitch.tv/betboom_sb_cs
-DTEND:20261220T163209Z
-DTSTART:20261220T151559Z
-SUMMARY:buster vs Team VladRagovsky
-UID:cs-go-1882363@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team Shadowkek: 0 | Team VladRagovsky: 2\nStream: https://www.twitch.tv/betboom_sb_cs
-DTEND:20261219T133517Z
-DTSTART:20261219T121424Z
-SUMMARY:Shadowkek vs Team VladRagovsky
-UID:cs-go-1882360@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team Aunkere: 2 | Team Shadowkek: 3\nStream: https://www.twitch.tv/betboom_sb_cs
 DTEND:20261227T205309Z
 DTSTART:20261227T143000Z
 SUMMARY:Grand Final: AUNK vs Shadowkek
 UID:cs-go-1882385@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team StRoGo: 0 | Team Solo: 2\nStream: https://www.twitch.tv/betboom_sb_cs
+DTEND:20261219T164358Z
+DTSTART:20261219T144249Z
+SUMMARY:StRoGo vs Solo
+UID:cs-go-1882370@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team Solo: 0 | Team OverDrive: 2\nStream: https://www.twitch.tv/betboom_sb_cs
@@ -51,6 +44,13 @@ SUMMARY:Upper Bracket Semifinal 1: Solo vs AUNK
 UID:cs-go-1882378@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team buster: 0 | Team VladRagovsky: 2\nStream: https://www.twitch.tv/betboom_sb_cs
+DTEND:20261220T163209Z
+DTSTART:20261220T151559Z
+SUMMARY:buster vs Team VladRagovsky
+UID:cs-go-1882363@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team OverDrive: 1 | Team Solo: 2\nStream: https://www.twitch.tv/betboom_sb_cs
 DTEND:20261221T142149Z
 DTSTART:20261221T122010Z
@@ -58,11 +58,11 @@ SUMMARY:OverDrive vs Solo
 UID:cs-go-1882372@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team chopper: 1 | Team buster: 2\nStream: https://www.twitch.tv/betboom_sb_cs
-DTEND:20261219T210449Z
-DTSTART:20261219T182243Z
-SUMMARY:CHO vs buster
-UID:cs-go-1882362@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team Aunkere: 2 | Team Shadowkek: 1\nStream: https://www.twitch.tv/betboom_sb_cs
+DTEND:20261224T174205Z
+DTSTART:20261224T151744Z
+SUMMARY:Upper Bracket Final: AUNK vs Shadowkek
+UID:cs-go-1882380@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team Shadowkek: 2 | Team chopper: 1\nStream: https://www.twitch.tv/betboom_sb_cs
@@ -86,25 +86,18 @@ SUMMARY:Lower Bracket Quarterfinal 1: Team VladRagovsky vs CHO
 UID:cs-go-1882381@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team chopper: 1 | Team buster: 2\nStream: https://www.twitch.tv/betboom_sb_cs
+DTEND:20261219T210449Z
+DTSTART:20261219T182243Z
+SUMMARY:CHO vs buster
+UID:cs-go-1882362@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team OverDrive: 2 | Team StRoGo: 0\nStream: https://www.twitch.tv/betboom_sb_cs
 DTEND:20261220T200824Z
 DTSTART:20261220T181658Z
 SUMMARY:OverDrive vs StRoGo
 UID:cs-go-1882371@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team buster: 0 | Team Shadowkek: 2\nStream: https://www.twitch.tv/betboom_sb_cs
-DTEND:20261221T205220Z
-DTSTART:20261221T181052Z
-SUMMARY:buster vs Shadowkek
-UID:cs-go-1882364@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team chopper: 2 | Team Shadowkek: 0\nStream: https://www.twitch.tv/betboom_sb_cs
-DTEND:20261219T172440Z
-DTSTART:20261219T161452Z
-SUMMARY:CHO vs Shadowkek
-UID:cs-go-1882361@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team chopper: 2 | Team OverDrive: 1\nStream: https://www.twitch.tv/betboom_sb_cs
@@ -121,11 +114,11 @@ SUMMARY:Upper Bracket Semifinal 2: Team VladRagovsky vs Shadowkek
 UID:cs-go-1882379@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team Aunkere: 2 | Team Shadowkek: 1\nStream: https://www.twitch.tv/betboom_sb_cs
-DTEND:20261224T174205Z
-DTSTART:20261224T151744Z
-SUMMARY:Upper Bracket Final: AUNK vs Shadowkek
-UID:cs-go-1882380@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team buster: 0 | Team Shadowkek: 2\nStream: https://www.twitch.tv/betboom_sb_cs
+DTEND:20261221T205220Z
+DTSTART:20261221T181052Z
+SUMMARY:buster vs Shadowkek
+UID:cs-go-1882364@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team chopper: 0 | Team Aunkere: 2\nStream: https://www.twitch.tv/betboom_sb_cs
