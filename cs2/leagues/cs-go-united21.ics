@@ -2,11 +2,53 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: WIMOK: 1 | BALU TEAM: 2\nStream: https://kick.com/united21_en
-DTEND:20261219T170938Z
-DTSTART:20261219T143305Z
-SUMMARY:Elimination match: WIMOK vs BALU TEAM
-UID:cs-go-1868406@tournamentics
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270103T140000Z
+SUMMARY:Quarterfinal 3: TBD vs TBD
+UID:cs-go-1903129@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270104T090000Z
+SUMMARY:Semifinal 1: TBD vs TBD
+UID:cs-go-1903130@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270103T090000Z
+SUMMARY:Quarterfinal 1: PCIFIC vs TBD
+UID:cs-go-1903126@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20261230T113000Z
+SUMMARY:Round 1 match 6: PSN.A vs HDC LAB
+UID:cs-go-1903123@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20261229T113000Z
+SUMMARY:Round 1 match 2: Prestige Academy vs BBV
+UID:cs-go-1903119@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20261229T140000Z
+SUMMARY:Round 1 match 3: NXT vs EAC
+UID:cs-go-1903120@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Bad Beavers: 0 | Invicta: 2\nStream: https://kick.com/united21_en
+DTEND:20261225T134955Z
+DTSTART:20261225T114310Z
+SUMMARY:Lower Bracket Quarterfinal 2: BBV vs Invicta
+UID:cs-go-1885239@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: The Chosen Few: 1 | Fortress: 2\nStream: https://kick.com/united21_en
@@ -37,6 +79,48 @@ SUMMARY:Upper Bracket Round 1 match 4: Invicta vs EAC
 UID:cs-go-1885230@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: KOMANDA: 2 | BALU TEAM: 0\nStream: https://kick.com/united21_en
+DTEND:20261220T105607Z
+DTSTART:20261220T091430Z
+SUMMARY:Decider match: KOMANDA vs BALU TEAM
+UID:cs-go-1868407@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Passion Academy: 1 | Fortress: 2\nStream: https://kick.com/united21_en
+DTEND:20261219T142035Z
+DTSTART:20261219T114540Z
+SUMMARY:Decider match: PSN.A vs FOR
+UID:cs-go-1868404@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270105T090000Z
+SUMMARY:Grand final: TBD vs TBD
+UID:cs-go-1903132@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270103T163000Z
+SUMMARY:Quarterfinal 4: TBD vs TBD
+UID:cs-go-1903128@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20261230T163000Z
+SUMMARY:Round 1 match 8: OldMix vs TheChampionGG
+UID:cs-go-1903125@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20261229T163000Z
+SUMMARY:Round 1 match 4: KOMANDA vs FOR
+UID:cs-go-1903122@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Passion Academy: 0 | Fortress: 2\nStream: https://kick.com/united21_en
 DTEND:20261225T102856Z
 DTSTART:20261225T091256Z
@@ -49,13 +133,6 @@ DTEND:20261228T114258Z
 DTSTART:20261228T092049Z
 SUMMARY:Grand Final: KOMANDA vs EAC
 UID:cs-go-1885235@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Bad Beavers: 0 | Invicta: 2\nStream: https://kick.com/united21_en
-DTEND:20261225T134955Z
-DTSTART:20261225T114310Z
-SUMMARY:Lower Bracket Quarterfinal 2: BBV vs Invicta
-UID:cs-go-1885239@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Passion Academy: 0 | Esport Academy Copenhagen: 2\nStream: https://kick.com/united21_en
@@ -72,11 +149,46 @@ SUMMARY:Upper Bracket Round 1 match 2: FOR vs KOMANDA
 UID:cs-go-1885228@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: KOMANDA: 2 | BALU TEAM: 0\nStream: https://kick.com/united21_en
-DTEND:20261220T105607Z
-DTSTART:20261220T091430Z
-SUMMARY:Decider match: KOMANDA vs BALU TEAM
-UID:cs-go-1868407@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: The Chosen Few: 2 | THE GRIT: 1\nStream: https://kick.com/united21_en
+DTEND:20261220T150549Z
+DTSTART:20261220T123648Z
+SUMMARY:Decider match: TCF vs THE GRIT
+UID:cs-go-1868410@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: WIMOK: 1 | BALU TEAM: 2\nStream: https://kick.com/united21_en
+DTEND:20261219T170938Z
+DTSTART:20261219T143305Z
+SUMMARY:Elimination match: WIMOK vs BALU TEAM
+UID:cs-go-1868406@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270104T113000Z
+SUMMARY:Semifinal 2: TBD vs TBD
+UID:cs-go-1903131@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20270103T113000Z
+SUMMARY:Quarterfinal 2: TBD vs TBD
+UID:cs-go-1903127@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20261230T140000Z
+SUMMARY:Round 1 match 7: South Park vs WIMOK
+UID:cs-go-1903124@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: No official stream linked
+DURATION:PT2H
+DTSTART:20261230T090000Z
+SUMMARY:Round 1 match 5: TOOBISIE vs BALU TEAM
+UID:cs-go-1903121@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: VOIT: 1 | Invicta: 2\nStream: https://kick.com/united21_en
@@ -93,13 +205,6 @@ SUMMARY:Lower Bracket Semifinal: FOR vs Invicta
 UID:cs-go-1885237@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Passion Academy: 1 | Fortress: 2\nStream: https://kick.com/united21_en
-DTEND:20261219T142035Z
-DTSTART:20261219T114540Z
-SUMMARY:Decider match: PSN.A vs FOR
-UID:cs-go-1868404@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Bad Beavers: 1 | KOMANDA: 2\nStream: https://kick.com/united21_en
 DTEND:20261224T120652Z
 DTSTART:20261224T090305Z
@@ -112,12 +217,5 @@ DTEND:20261221T121930Z
 DTSTART:20261221T091516Z
 SUMMARY:Upper Bracket Round 1 match 1: BBV vs TCF
 UID:cs-go-1885227@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: The Chosen Few: 2 | THE GRIT: 1\nStream: https://kick.com/united21_en
-DTEND:20261220T150549Z
-DTSTART:20261220T123648Z
-SUMMARY:Decider match: TCF vs THE GRIT
-UID:cs-go-1868410@tournamentics
 END:VEVENT
 END:VCALENDAR
