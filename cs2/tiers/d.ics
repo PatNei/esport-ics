@@ -236,7 +236,7 @@ BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: https://kick.com/united21_en
 DURATION:PT2H
 DTSTART:20270103T113000Z
-SUMMARY:Quarterfinal 2: EAC vs TBD
+SUMMARY:Quarterfinal 2: EAC vs KOMANDA
 UID:cs-go-1903127@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -940,8 +940,8 @@ SUMMARY:Round 1 match 8: OldMix vs TheChampionGG
 UID:cs-go-1903125@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: https://kick.com/united21_en
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nResult: KOMANDA: 2 | Fortress: 0\nStream: https://kick.com/united21_en
+DTEND:20261229T174957Z
 DTSTART:20261229T163317Z
 SUMMARY:Round 1 match 4: KOMANDA vs FOR
 UID:cs-go-1903122@tournamentics
