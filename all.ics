@@ -4981,7 +4981,7 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
 DURATION:PT2H
-DTSTART:20261230T100000Z
+DTSTART:20261230T101500Z
 SUMMARY:Decider Match: DMT vs Team Stallions
 UID:kog-1904275@tournamentics
 END:VEVENT
@@ -5644,11 +5644,11 @@ SUMMARY:Quarterfinal 4: NAVI.J vs QUA
 UID:cs-go-1856466@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Inner Circle x Insanity: 2 | Yellow Submarine: 0\nStream: https://kick.com/epldota_en2
-DTEND:20261220T122235Z
-DTSTART:20261220T100423Z
-SUMMARY:ICxI vs YeS
-UID:dota-2-1876594@tournamentics
+DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: CBLOL - Cup 2027\nMatch Type: Best Of\nStream: https://twitch.tv/cblol
+DURATION:PT2H
+DTSTART:20270124T190000Z
+SUMMARY:VKS vs LOS
+UID:league-of-legends-1900963@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | MODUS: 0\nStream: https://www.twitch.tv/cisdota2
@@ -5656,13 +5656,6 @@ DTEND:20261223T190037Z
 DTSTART:20261223T170600Z
 SUMMARY:Z10 vs MODUS
 UID:dota-2-1872357@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: CBLOL - Cup 2027\nMatch Type: Best Of\nStream: https://twitch.tv/cblol
-DURATION:PT2H
-DTSTART:20270124T190000Z
-SUMMARY:VKS vs LOS
-UID:league-of-legends-1900963@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: https://kick.com/eplcs_en
