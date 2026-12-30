@@ -66,7 +66,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (90)</summary>
+<summary>Teams (88)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [1113](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/1113.ics)
@@ -88,7 +88,6 @@ Subscribe to every match across all games:
 - [ENCELADE](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/encelade.ics)
 - [Esport Academy Copenhagen](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/esport-academy-copenhagen.ics)
 - [FAKEDOI](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fakedoi.ics)
-- [Falcons Force](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/falcons-force.ics)
 - [FarmVille](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/farmville.ics)
 - [Fire Flux Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fire-flux-esports-cs-go.ics)
 - [fnatic](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fnatic-cs-go.ics)
@@ -145,7 +144,6 @@ Subscribe to every match across all games:
 - [The Chosen Few](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/the-chosen-few.ics)
 - [TheChampionGG](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/thechampiongg.ics)
 - [TOOBISIE](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/toobisie.ics)
-- [TTG Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/ttg-esports.ics)
 - [Turma do Pagode](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/turma-do-pagode.ics)
 - [TYLOO](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/tyloo-cs-go.ics)
 - [Virtus.pro](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/virtus-pro-75b4744b-43d9-4ebd-a8dc-f1e0f9be69b3.ics)
@@ -341,7 +339,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (69)</summary>
+<summary>Teams (68)</summary>
 
 - [100 Thieves](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/100-thieves-valorant.ics)
 - [2GAME Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/2game-esports.ics)
@@ -358,7 +356,6 @@ Subscribe to every match across all games:
 - [EDward Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/edward-gaming-valorant.ics)
 - [Eternal Fire](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/eternal-fire-valorant.ics)
 - [Fancy United](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/fancy-united.ics)
-- [Fire Flux Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/fire-flux-esports.ics)
 - [Fnatic](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/fnatic-valorant.ics)
 - [FULL SENSE](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/full-sense.ics)
 - [FUT Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/futbolist.ics)
