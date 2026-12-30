@@ -2,18 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Koma Club: 0 | Rostik999 Club: 2\nStream: https://www.twitch.tv/winlinestarseries
-DTEND:20261220T222241Z
-DTSTART:20261220T200530Z
-SUMMARY:KC vs Rostik999 Club
-UID:dota-2-1885171@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Rostik999 Club: 0 | NS Club: 2\nStream: https://www.twitch.tv/winlinestarseries
-DTEND:20261225T183320Z
-DTSTART:20261225T161001Z
-SUMMARY:Lower Bracket Quarterfinals 2: Rostik999 Club vs NS Club
-UID:dota-2-1894331@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Daxak Club: 2 | Rostik999 Club: 1\nStream: https://www.twitch.tv/winlinestarseries
+DTEND:20261221T195714Z
+DTSTART:20261221T162514Z
+SUMMARY:Daxak Club vs Rostik999 Club
+UID:dota-2-1885172@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Cooman Club: 0 | Rostik999 Club: 2\nStream: https://www.twitch.tv/avice
@@ -30,10 +23,10 @@ SUMMARY:NS Club vs Rostik999 Club
 UID:dota-2-1885175@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Daxak Club: 2 | Rostik999 Club: 1\nStream: https://www.twitch.tv/winlinestarseries
-DTEND:20261221T195714Z
-DTSTART:20261221T162514Z
-SUMMARY:Daxak Club vs Rostik999 Club
-UID:dota-2-1885172@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Rostik999 Club: 0 | NS Club: 2\nStream: https://www.twitch.tv/winlinestarseries
+DTEND:20261225T183320Z
+DTSTART:20261225T161001Z
+SUMMARY:Lower Bracket Quarterfinals 2: Rostik999 Club vs NS Club
+UID:dota-2-1894331@tournamentics
 END:VEVENT
 END:VCALENDAR
