@@ -58,9 +58,9 @@ SUMMARY:Z10 vs 4P
 UID:dota-2-1872345@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/lamm1k
+DESCRIPTION:🔴 LIVE NOW\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/lamm1k
 DURATION:PT2H
-DTSTART:20261230T030000Z
+DTSTART:20261230T030719Z
 SUMMARY:Lower Bracket Final: LVG vs WXM
 UID:cs-go-1865902@tournamentics
 END:VEVENT
@@ -2158,13 +2158,6 @@ SUMMARY:LAT vs C9.NY
 UID:cod-mw-1845253@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: IESF World Championship - 2026\nMatch Type: Best Of\nResult: Indonesia: 2 | Belarus: 0\nStream: https://www.twitch.tv/iesf_dota2
-DTEND:20261220T052319Z
-DTSTART:20261220T030942Z
-SUMMARY:Grand final: INA vs BLR
-UID:dota-2-1876440@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: The Chosen Few: 2 | THE GRIT: 1\nStream: https://kick.com/united21_en
 DTEND:20261220T150549Z
 DTSTART:20261220T123648Z
@@ -3530,13 +3523,6 @@ SUMMARY:Upper Bracket Quarterfinal 3: 100T vs TBD
 UID:valorant-1885099@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: IESF World Championship - 2026\nMatch Type: Best Of\nResult: Mongolia: 0 | Romania: 2\nStream: https://www.twitch.tv/iesf_cs
-DTEND:20261220T044310Z
-DTSTART:20261220T030001Z
-SUMMARY:3rd place decider: Mongolia vs ROU
-UID:cs-go-1881109@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
 DURATION:PT2H
 DTSTART:20261231T164000Z
@@ -3544,18 +3530,18 @@ SUMMARY:ByuN vs Rogue
 UID:starcraft-2-1883236@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
-DURATION:PT2H
-DTSTART:20270106T180000Z
-SUMMARY:ECP vs Troll Division
-UID:dota-2-1903547@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
 DURATION:PT2H
 DTSTART:20270118T060000Z
 SUMMARY:BYG vs Invictus Gaming
 UID:kog-1898922@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
+DURATION:PT2H
+DTSTART:20270106T180000Z
+SUMMARY:ECP vs Troll Division
+UID:dota-2-1903547@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Rainbow 6 Siege\nTournament: Six Invitational - China Last Chance Qualifier 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/rainbow6

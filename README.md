@@ -66,7 +66,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (104)</summary>
+<summary>Teams (102)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [100RA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/100ra.ics)
@@ -117,7 +117,6 @@ Subscribe to every match across all games:
 - [Lynn Vision](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/lynn-vision.ics)
 - [Marsborne](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/marsborne.ics)
 - [Mix5](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/mix5.ics)
-- [Mongolia](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/mongolia.ics)
 - [Morningstar](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/morningstar.ics)
 - [Movistar KOI](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/movistar-riders-cs-go.ics)
 - [mskLANERS](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/msklaners.ics)
@@ -140,7 +139,6 @@ Subscribe to every match across all games:
 - [QUAZAR](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/quazar.ics)
 - [RBA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/rba.ics)
 - [RCSF x crazytime](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/rcsf-x-crazytime.ics)
-- [Romania](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/romania-cs-go.ics)
 - [ShindeN](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/shinden.ics)
 - [South Park](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/south-park.ics)
 - [STRASHLIKI](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/strashliki.ics)
@@ -251,12 +249,11 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (49)</summary>
+<summary>Teams (47)</summary>
 
 - [4Pirates](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/4pirates.ics)
 - [7Hope eSports](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/7hope-esports.ics)
 - [Avice Team](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/avice-team-dota-2.ics)
-- [Belarus](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/belarus-dota-2.ics)
 - [Cloud Rising](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/cloud-rising.ics)
 - [Cooman Club](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/cooman-club.ics)
 - [CyberHero](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/cyberhero.ics)
@@ -268,7 +265,6 @@ Subscribe to every match across all games:
 - [GPK Club](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/gpk-club.ics)
 - [gpk Team](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/gpk-team-dota-2.ics)
 - [HULIGANI](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/huligani.ics)
-- [Indonesia](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/indonesia.ics)
 - [Inner Circle x Insanity](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/inner-circle.ics)
 - [Kalmychata](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/kalmychata.ics)
 - [Koma Club](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/koma-club.ics)
