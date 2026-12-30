@@ -29,12 +29,10 @@ Subscribe to every match across all games:
 - [**All C Tier Counter-Strike 2 matches (.ics)**](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/tiers/c.ics)
 
 <details>
-<summary>Leagues (4)</summary>
+<summary>Leagues (2)</summary>
 
 - [BLAST Bounty](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-blast-bounty.ics)
-- [DraculaN](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-draculan.ics)
 - [RES Showdown](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-res-showdown-fall.ics)
-- [Roman Imperium Cup](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-roman-imperium-cup.ics)
 
 </details>
 
@@ -43,30 +41,25 @@ Subscribe to every match across all games:
 - [**All D Tier Counter-Strike 2 matches (.ics)**](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/tiers/d.ics)
 
 <details>
-<summary>Leagues (17)</summary>
+<summary>Leagues (12)</summary>
 
 - [Asian Champions League](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-asian-champions-league.ics)
 - [BetBoom Streamers Battle](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-betboom-streamers-battle.ics)
 - [CCT Europe](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-cct-europe.ics)
 - [CyberClash](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-cyberclash.ics)
-- [Epicbet Open](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-epicbet-open.ics)
 - [ESEA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-esea.ics)
 - [European Pro League](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-european-pro-league.ics)
 - [Exort Fiesta](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-exort-fiesta.ics)
-- [eXTREMESLAND](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-extremesland-cs-go-asia.ics)
 - [GLuck Community RAVE](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-gluck-community-rave.ics)
-- [IESF World Championship](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-iesf-world-championship.ics)
 - [LG UltraGear Cup](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-lg-ultragear-1000hz-cup.ics)
 - [Punto Gamers Cup](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-punto-gamers-cup.ics)
-- [Spanish Circuit](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-spanish-circuit.ics)
-- [Svenska Cupen](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-svenska-cupen.ics)
 - [United21](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-united21.ics)
 - [VOID Masters](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-void-masters.ics)
 
 </details>
 
 <details>
-<summary>Teams (90)</summary>
+<summary>Teams (89)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [1113](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/1113.ics)
@@ -96,7 +89,6 @@ Subscribe to every match across all games:
 - [G300](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/g300.ics)
 - [Glitch Agency](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/glitch-cs-go.ics)
 - [Haze](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/haze.ics)
-- [HDC LAB](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/hdc-lab.ics)
 - [Imperial](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/imperial-cs-go.ics)
 - [Inner Circle Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/inner-circle-esports.ics)
 - [Invicta](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/invicta.ics)
@@ -227,11 +219,10 @@ Subscribe to every match across all games:
 - [**All D Tier Dota 2 matches (.ics)**](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/tiers/d.ics)
 
 <details>
-<summary>Leagues (4)</summary>
+<summary>Leagues (3)</summary>
 
 - [1win Streamers League](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/leagues/dota-2-1win-streamers-league.ics)
 - [Esports Pro Circuit ](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/leagues/dota-2-esports-pro-circuit.ics)
-- [IESF World Championship](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/leagues/dota-2-iesf-world-championship.ics)
 - [Winline Star Series](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/leagues/dota-2-winline-star-series.ics)
 
 </details>
@@ -307,21 +298,13 @@ Subscribe to every match across all games:
 
 - [**All B Tier Valorant matches (.ics)**](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/tiers/b.ics)
 
-<details>
-<summary>Leagues (1)</summary>
-
-- [Gwangju Esports Series](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/leagues/valorant-gwangju-esports-series.ics)
-
-</details>
-
 ### C Tier
 
 - [**All C Tier Valorant matches (.ics)**](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/tiers/c.ics)
 
 <details>
-<summary>Leagues (2)</summary>
+<summary>Leagues (1)</summary>
 
-- [Project Blender](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/leagues/valorant-project-blender.ics)
 - [SEN City Classic](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/leagues/valorant-sen-city-classic.ics)
 
 </details>
@@ -665,17 +648,6 @@ Subscribe to every match across all games:
 <summary>Leagues (1)</summary>
 
 - [WardiTV](https://raw.githubusercontent.com/PatNei/esport-ics/main/starcraft-2/leagues/starcraft-2-warditv.ics)
-
-</details>
-
-### A Tier
-
-- [**All A Tier StarCraft 2 matches (.ics)**](https://raw.githubusercontent.com/PatNei/esport-ics/main/starcraft-2/tiers/a.ics)
-
-<details>
-<summary>Leagues (1)</summary>
-
-- [Stellar Fest 2](https://raw.githubusercontent.com/PatNei/esport-ics/main/starcraft-2/leagues/starcraft-2-stellar-fest.ics)
 
 </details>
 
