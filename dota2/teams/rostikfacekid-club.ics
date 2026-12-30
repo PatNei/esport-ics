@@ -2,13 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: GPK Club: 2 | Rostikfacekid Club: 0\nStream: https://www.twitch.tv/winlinestarseries
-DTEND:20261224T151801Z
-DTSTART:20261224T130000Z
-SUMMARY:GPK Club vs Rostikfacekid Club
-UID:dota-2-1885167@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Rostikfacekid Club: 2 | Stray Club: 1\nStream: https://www.twitch.tv/winlinestarseries
 DTEND:20261223T233027Z
 DTSTART:20261223T195414Z
@@ -16,11 +9,11 @@ SUMMARY:Rostikfacekid Club vs Stray Club
 UID:dota-2-1885166@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Rostikfacekid Club: 2 | Stariy Bog Club: 1\nStream: https://www.twitch.tv/winlinestarseries
-DTEND:20261220T134230Z
-DTSTART:20261220T101740Z
-SUMMARY:Rostikfacekid Club vs Stariy Bog Club
-UID:dota-2-1885160@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Rostikfacekid Club: 1 | Stariy Bog Club: 2\nStream: https://www.twitch.tv/winlinestarseries
+DTEND:20261225T221908Z
+DTSTART:20261225T191221Z
+SUMMARY:Lower Bracket Quarterfinals 1: Rostikfacekid Club vs Stariy Bog Club
+UID:dota-2-1894328@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Recrent Club: 2 | Rostikfacekid Club: 1\nStream: https://www.twitch.tv/recrent
@@ -30,10 +23,10 @@ SUMMARY:Recrent Club vs Rostikfacekid Club
 UID:dota-2-1885165@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Rostikfacekid Club: 1 | Stariy Bog Club: 2\nStream: https://www.twitch.tv/winlinestarseries
-DTEND:20261225T221908Z
-DTSTART:20261225T191221Z
-SUMMARY:Lower Bracket Quarterfinals 1: Rostikfacekid Club vs Stariy Bog Club
-UID:dota-2-1894328@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: GPK Club: 2 | Rostikfacekid Club: 0\nStream: https://www.twitch.tv/winlinestarseries
+DTEND:20261224T151801Z
+DTSTART:20261224T130000Z
+SUMMARY:GPK Club vs Rostikfacekid Club
+UID:dota-2-1885167@tournamentics
 END:VEVENT
 END:VCALENDAR

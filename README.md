@@ -531,7 +531,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (50)</summary>
+<summary>Teams (49)</summary>
 
 - [AG Super Play](https://raw.githubusercontent.com/PatNei/esport-ics/main/king-of-glory/teams/ag-super-play.ics)
 - [ANK Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/king-of-glory/teams/ank-gaming.ics)
@@ -547,7 +547,6 @@ Subscribe to every match across all games:
 - [EDward Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/king-of-glory/teams/edward-gaming-kog.ics)
 - [eStar Pro](https://raw.githubusercontent.com/PatNei/esport-ics/main/king-of-glory/teams/estar-pro.ics)
 - [FPT Polytechnic](https://raw.githubusercontent.com/PatNei/esport-ics/main/king-of-glory/teams/fpt-polytechnic.ics)
-- [FULL SENSE](https://raw.githubusercontent.com/PatNei/esport-ics/main/king-of-glory/teams/full-sense-kog.ics)
 - [Geekay Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/king-of-glory/teams/geekay-esports-kog.ics)
 - [Glory Driven Group](https://raw.githubusercontent.com/PatNei/esport-ics/main/king-of-glory/teams/glory-driven-group.ics)
 - [Hero JiuJing](https://raw.githubusercontent.com/PatNei/esport-ics/main/king-of-glory/teams/hero-jiujing.ics)

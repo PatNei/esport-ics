@@ -44,18 +44,18 @@ SUMMARY:Lower Bracket Round 3 Match 2: TBD vs TBD
 UID:valorant-1885025@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - Pacific Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_pacific
-DURATION:PT2H
-DTSTART:20270111T100000Z
-SUMMARY:Upper Bracket Round 1 match 1: QTD vs Gen.G
-UID:valorant-1884999@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Arena of Valor International Championship - 2026\nMatch Type: Best Of\nResult: ANK Gaming: 0 | Tenacity: 4\nStream: https://www.youtube.com/watch?v=uBlPONzL2sM
 DTEND:20261227T141302Z
 DTSTART:20261227T130417Z
 SUMMARY:Grand final: ANK Gaming vs TEN
 UID:kog-1872471@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - Pacific Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_pacific
+DURATION:PT2H
+DTSTART:20270111T100000Z
+SUMMARY:Upper Bracket Round 1 match 1: QTD vs Gen.G
+UID:valorant-1884999@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - Pacific Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_pacific
@@ -154,13 +154,6 @@ DTEND:20261227T081044Z
 DTSTART:20261227T041244Z
 SUMMARY:Lower bracket final: FPL vs TEN
 UID:kog-1872470@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Arena of Valor International Championship - 2026\nMatch Type: Best Of\nResult: FULL SENSE: 3 | Tenacity: 4\nStream: https://www.youtube.com/watch?v=Xh4ubDx2Kk4
-DTEND:20261220T145635Z
-DTSTART:20261220T101750Z
-SUMMARY:Lower bracket quarterfinal 1: FS vs TEN
-UID:kog-1872466@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - China Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorantesports_cn
