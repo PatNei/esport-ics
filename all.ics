@@ -1591,13 +1591,6 @@ SUMMARY:BYG vs DMG
 UID:kog-1898926@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Monaspa: 1 | Legends Gaming: 2\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261220T120223Z
-DTSTART:20261220T081417Z
-SUMMARY:Mnsp vs Legends Gaming
-UID:dota-2-1872342@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: NS Club: 2 | Stariy Bog Club: 0\nStream: https://www.twitch.tv/winlinestarseries
 DTEND:20261226T145948Z
 DTSTART:20261226T140345Z
@@ -2263,11 +2256,11 @@ SUMMARY:Decider match: TBD vs TBD
 UID:cs-go-1903160@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: ESL Challenger China - Season 4 2026\nMatch Type: Best Of\nResult: Yakult Brothers: 0 | Team Resilience: 2\nStream: https://www.twitch.tv/pro_cast2
-DTEND:20261220T095050Z
-DTSTART:20261220T081314Z
-SUMMARY:Lower Bracket Quarterfinal 2: YB vs TR
-UID:dota-2-1872190@tournamentics
+DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - Pacific Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_pacific
+DURATION:PT2H
+DTSTART:20270115T100000Z
+SUMMARY:Mid Bracket Round 1 match 1: TBD vs TBD
+UID:valorant-1885010@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
@@ -2275,13 +2268,6 @@ DURATION:PT2H
 DTSTART:20270105T090000Z
 SUMMARY:Elimination match: G300 vs TBD
 UID:cs-go-1903149@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - Pacific Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_pacific
-DURATION:PT2H
-DTSTART:20270115T100000Z
-SUMMARY:Mid Bracket Round 1 match 1: TBD vs TBD
-UID:valorant-1885010@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
