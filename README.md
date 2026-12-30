@@ -66,13 +66,14 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (87)</summary>
+<summary>Teams (90)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [1113](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/1113.ics)
 - [5star](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/5star.ics)
 - [9z](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/9z.ics)
 - [APG](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/apg.ics)
+- [Avengers](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/avengers-cs-go.ics)
 - [Bad Beavers](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/bad-beavers.ics)
 - [BALU TEAM](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/balu-team.ics)
 - [Beast Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/beast-gaming.ics)
@@ -106,6 +107,7 @@ Subscribe to every match across all games:
 - [Lunacy Team](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/lunacy-team.ics)
 - [LUNTIKI](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/luntiki.ics)
 - [Lynn Vision](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/lynn-vision.ics)
+- [madlikewizards](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/madlikewizards.ics)
 - [Marsborne](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/marsborne.ics)
 - [Mix5](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/mix5.ics)
 - [Morningstar](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/morningstar.ics)
@@ -141,6 +143,7 @@ Subscribe to every match across all games:
 - [Team VladRagovsky](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/vladr.ics)
 - [Telas](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/telas.ics)
 - [The Chosen Few](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/the-chosen-few.ics)
+- [The Huns Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/the-huns-esports.ics)
 - [TheChampionGG](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/thechampiongg.ics)
 - [TOOBISIE](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/toobisie.ics)
 - [Turma do Pagode](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/turma-do-pagode.ics)
