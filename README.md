@@ -66,7 +66,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (106)</summary>
+<summary>Teams (105)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [100RA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/100ra.ics)
@@ -93,7 +93,6 @@ Subscribe to every match across all games:
 - [FAKEDOI](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fakedoi.ics)
 - [Falcons Force](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/falcons-force.ics)
 - [FarmVille](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/farmville.ics)
-- [feet67](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/feet67.ics)
 - [Fire Flux Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fire-flux-esports-cs-go.ics)
 - [FlyQuest](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/flyquest-cs-go.ics)
 - [fnatic](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fnatic-cs-go.ics)
