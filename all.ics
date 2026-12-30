@@ -856,8 +856,8 @@ SUMMARY:JA vs WZ
 UID:kog-1898916@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nResult: Team WE: 2 | Douyu Gaming: 3\nStream: https://www.twitch.tv/hok_esports_kpl
+DTEND:20261230T090908Z
 DTSTART:20261230T062007Z
 SUMMARY:WE vs DYG
 UID:kog-1878599@tournamentics
@@ -3005,13 +3005,6 @@ SUMMARY:TKL vs SYG
 UID:kog-1898923@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: Troll Division: 2 | potn9ki: 1\nStream: https://www.twitch.tv/epc_ru
-DTEND:20261220T123938Z
-DTSTART:20261220T090508Z
-SUMMARY:Troll Division vs P-
-UID:dota-2-1885044@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:🔴 LIVE NOW\nGame: Mobile Legends: Bang Bang\nTournament: EPL World Series - Southeast Asia season 1 2026\nMatch Type: Best Of\nStream: https://www.youtube.com/watch?v=eCmQJpkVmD4
 DURATION:PT2H
 DTSTART:20261230T074725Z
@@ -4818,9 +4811,9 @@ SUMMARY:Round 3: TBD vs TBD
 UID:mlbb-1875411@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: https://kick.com/united21_en
+DESCRIPTION:🔴 LIVE NOW\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: https://kick.com/united21_en
 DURATION:PT2H
-DTSTART:20261230T090000Z
+DTSTART:20261230T090805Z
 SUMMARY:Round 1 match 5: TOOBISIE vs BALU TEAM
 UID:cs-go-1903121@tournamentics
 END:VEVENT
