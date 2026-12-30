@@ -198,13 +198,6 @@ SUMMARY:Z10 vs ECP
 UID:dota-2-1885046@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: 1win Streamers League - #4 2026\nMatch Type: Best Of\nResult: Avice Team: 2 | Gorgc Team: 1\nStream: https://www.twitch.tv/1win_dota_ru
-DTEND:20261220T232130Z
-DTSTART:20261220T194745Z
-SUMMARY:Lower Bracket Quarterfinal 2: Avice Team vs Gorgc
-UID:dota-2-1882308@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Daxak Club: 1 | GPK Club: 2\nStream: https://www.twitch.tv/winlinestarseries
 DTEND:20261226T193858Z
 DTSTART:20261226T160229Z
@@ -226,6 +219,13 @@ SUMMARY:Legends Gaming vs Troll Division
 UID:dota-2-1896217@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
+DURATION:PT2H
+DTSTART:20270106T090000Z
+SUMMARY:TS.A vs V
+UID:dota-2-1903544@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 0 | Team Synapse: 2\nStream: https://kick.com/epc_en
 DTEND:20261228T150340Z
 DTSTART:20261228T121358Z
@@ -245,13 +245,6 @@ DTEND:20261223T143230Z
 DTSTART:20261223T121332Z
 SUMMARY:LYNX vs Legends Gaming
 UID:dota-2-1885040@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
-DURATION:PT2H
-DTSTART:20270106T090000Z
-SUMMARY:TS.A vs V
-UID:dota-2-1903544@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Koma Club: 0 | Cooman Club: 2\nStream: https://www.twitch.tv/justcooman
