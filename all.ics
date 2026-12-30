@@ -4041,13 +4041,6 @@ SUMMARY:KG vs MSTAR
 UID:cs-go-1865906@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team OverDrive: 2 | Team StRoGo: 0\nStream: https://www.twitch.tv/betboom_sb_cs
-DTEND:20261220T200824Z
-DTSTART:20261220T181658Z
-SUMMARY:OverDrive vs StRoGo
-UID:cs-go-1882371@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | Spirit Academy: 0\nStream: https://www.twitch.tv/cisdota2
 DTEND:20261221T190634Z
 DTSTART:20261221T170355Z
@@ -4055,18 +4048,18 @@ SUMMARY:Z10 vs TS.A
 UID:dota-2-1872349@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: Bigetron by Vitality: 3 | Natus Vincere: 1\nStream: https://www.twitch.tv/hok_esports
-DTEND:20261230T140444Z
-DTSTART:20261230T121647Z
-SUMMARY:Decider Match: BTR vs NAVI
-UID:kog-1904277@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: CBLOL - Cup 2027\nMatch Type: Best Of\nStream: https://twitch.tv/cblol
 DURATION:PT2H
 DTSTART:20270123T160000Z
 SUMMARY:LOS vs FUR
 UID:league-of-legends-1900955@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: Bigetron by Vitality: 3 | Natus Vincere: 1\nStream: https://www.twitch.tv/hok_esports
+DTEND:20261230T140444Z
+DTSTART:20261230T121647Z
+SUMMARY:Decider Match: BTR vs NAVI
+UID:kog-1904277@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187

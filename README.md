@@ -66,7 +66,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (91)</summary>
+<summary>Teams (90)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [1113](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/1113.ics)
@@ -140,7 +140,6 @@ Subscribe to every match across all games:
 - [Team OverDrive](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/team-overdrive.ics)
 - [Team Shadowkek](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/team-shadowkek.ics)
 - [Team Solo](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/team-solo.ics)
-- [Team StRoGo](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/team-strogo.ics)
 - [Team VladRagovsky](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/vladr.ics)
 - [Telas](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/telas.ics)
 - [The Chosen Few](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/the-chosen-few.ics)
