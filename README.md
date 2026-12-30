@@ -350,7 +350,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (56)</summary>
+<summary>Teams (55)</summary>
 
 - [100 Thieves](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/100-thieves-valorant.ics)
 - [2GAME Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/2game-esports.ics)
@@ -381,7 +381,6 @@ Subscribe to every match across all games:
 - [Leviatán Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/leviatan-esports-valorant.ics)
 - [LOUD](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/loud-valorant.ics)
 - [Mandatory](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/mandatory.ics)
-- [MeatZn](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/meatzn.ics)
 - [MIBR](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/mibr-valorant.ics)
 - [Misa Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/team-nvus.ics)
 - [Mix My Miks](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/mix-my-miks.ics)

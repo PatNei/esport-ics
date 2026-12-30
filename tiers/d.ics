@@ -926,13 +926,6 @@ SUMMARY:Semifinal 1: LUN vs WW
 UID:cs-go-1885404@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Valorant\nTournament: VCT - Pacific Kickoff - Last Chance Qualifier 2026\nMatch Type: Best Of\nResult: MeatZn: 0 | Sharper Esport: 3\nStream: https://www.twitch.tv/valorant_pacific
-DTEND:20261220T102905Z
-DTSTART:20261220T080642Z
-SUMMARY:Grand Final: MeatZn vs SPE
-UID:valorant-1875602@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
 DURATION:PT2H
 DTSTART:20270103T150000Z
@@ -1675,18 +1668,18 @@ SUMMARY:iosup vs themoOsician
 UID:starcraft-2-1897423@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Bad Beavers: 2 | The Chosen Few: 1\nStream: https://kick.com/united21_en
-DTEND:20261221T121930Z
-DTSTART:20261221T091516Z
-SUMMARY:Upper Bracket Round 1 match 1: BBV vs TCF
-UID:cs-go-1885227@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: LG UltraGear Cup - 2026\nMatch Type: Best Of\nResult: DEPO: 0 | Young27: 2\nStream: https://kick.com/analyticvictor
 DTEND:20261223T110103Z
 DTSTART:20261223T084903Z
 SUMMARY:Winners' Match: DEPO vs Y27
 UID:cs-go-1885400@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Bad Beavers: 2 | The Chosen Few: 1\nStream: https://kick.com/united21_en
+DTEND:20261221T121930Z
+DTSTART:20261221T091516Z
+SUMMARY:Upper Bracket Round 1 match 1: BBV vs TCF
+UID:cs-go-1885227@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Valorant\nTournament: TESFED Turkish Cup - 2026\nMatch Type: Best Of\nResult: BBL Esports: 2 | Eternal Fire: 3\nStream: https://www.twitch.tv/tesfed
