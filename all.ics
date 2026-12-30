@@ -1710,13 +1710,6 @@ SUMMARY:Round 3: TBD vs TBD
 UID:mlbb-1875406@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: CCT Europe - Contenders #12 2026\nMatch Type: Best Of\nResult: DNK: 0 | Haze: 2\nStream: https://kick.com/cct_cs3
-DTEND:20261220T205605Z
-DTSTART:20261220T191507Z
-SUMMARY:Upper Bracket Final: DNK vs Haze
-UID:cs-go-1873597@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nResult: Lynn Vision: 2 | Wept Xyloid Melancholy: 0\nStream: https://www.twitch.tv/Trottah
 DTEND:20261228T071113Z
 DTSTART:20261228T053057Z
@@ -4769,10 +4762,10 @@ SUMMARY:P- vs V
 UID:dota-2-1903545@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: 3D!+Pomi Series - Winter 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/3dclanru
+DESCRIPTION:🔴 LIVE NOW\nGame: StarCraft 2\nTournament: 3D!+Pomi Series - Winter 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/3dclanru
 DURATION:PT2H
-DTSTART:20261230T200000Z
-SUMMARY:Grand Final: GgMaChine vs TBD
+DTSTART:20261230T191825Z
+SUMMARY:Grand Final: GgMaChine vs Shameless
 UID:starcraft-2-1897445@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -5329,8 +5322,8 @@ SUMMARY:TS.A vs V
 UID:dota-2-1903544@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: StarCraft 2\nTournament: 3D!+Pomi Series - Winter 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/3dclanru
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: 3D!+Pomi Series - Winter 2026\nMatch Type: Best Of\nResult: Unknown Team: 3 | Unknown Team: 1\nStream: https://www.twitch.tv/3dclanru
+DTEND:20261230T191218Z
 DTSTART:20261230T183625Z
 SUMMARY:Semifinal 2: Shameless vs DefMars
 UID:starcraft-2-1897444@tournamentics
