@@ -1332,13 +1332,6 @@ SUMMARY:Round 4: TBD vs TBD
 UID:mlbb-1875418@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nResult: Unknown Team: 1 | Unknown Team: 2\nStream: https://www.twitch.tv/wardiii
-DTEND:20261220T140517Z
-DTSTART:20261220T131632Z
-SUMMARY:Percival vs Rogue
-UID:starcraft-2-1883229@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
 DURATION:PT2H
 DTSTART:20270115T120000Z
@@ -4706,13 +4699,6 @@ SUMMARY:Round 2 match 1: VAN vs TBD
 UID:cod-mw-1903012@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: V: 1 | Team Lynx: 2\nStream: https://kick.com/epldota_en2
-DTEND:20261220T170819Z
-DTSTART:20261220T130757Z
-SUMMARY:V vs LYNX
-UID:dota-2-1876573@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - Europe season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270102T130000Z
@@ -4916,9 +4902,9 @@ SUMMARY:Upper Bracket Quarterfinal 3: PR vs TBD
 UID:valorant-1885005@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
+DESCRIPTION:🔴 LIVE NOW\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
 DURATION:PT2H
-DTSTART:20261230T132000Z
+DTSTART:20261230T131459Z
 SUMMARY:herO vs Solar
 UID:starcraft-2-1903239@tournamentics
 END:VEVENT
@@ -5399,8 +5385,8 @@ SUMMARY:Upper Bracket Quarterfinal 2: VARREL vs TBD
 UID:valorant-1885004@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nResult: Unknown Team: 2 | Unknown Team: 1\nStream: https://www.twitch.tv/wardiii
+DTEND:20261230T131009Z
 DTSTART:20261230T123658Z
 SUMMARY:MaxPax vs SHIN
 UID:starcraft-2-1903238@tournamentics
