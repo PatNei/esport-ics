@@ -538,7 +538,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (51)</summary>
+<summary>Teams (50)</summary>
 
 - [AG Super Play](https://raw.githubusercontent.com/PatNei/esport-ics/main/king-of-glory/teams/ag-super-play.ics)
 - [ANK Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/king-of-glory/teams/ank-gaming.ics)
@@ -546,7 +546,6 @@ Subscribe to every match across all games:
 - [Bai Yi Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/king-of-glory/teams/bai-yi-gaming.ics)
 - [Bigetron by Vitality](https://raw.githubusercontent.com/PatNei/esport-ics/main/king-of-glory/teams/bigetron-by-vitality-kog.ics)
 - [BOOM Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/king-of-glory/teams/boom-esports-kog.ics)
-- [BOOM Esports VN](https://raw.githubusercontent.com/PatNei/esport-ics/main/king-of-glory/teams/boom-esports-vn.ics)
 - [Buriram United Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/king-of-glory/teams/buriram-united-esports-kog.ics)
 - [DOMINATOR by NEMESIS](https://raw.githubusercontent.com/PatNei/esport-ics/main/king-of-glory/teams/dominator-esports.ics)
 - [Douyu Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/king-of-glory/teams/douyu-gaming.ics)

@@ -835,9 +835,9 @@ SUMMARY:JA vs WZ
 UID:kog-1898916@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
+DESCRIPTION:🔴 LIVE NOW\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
 DURATION:PT2H
-DTSTART:20261230T062000Z
+DTSTART:20261230T062007Z
 SUMMARY:WE vs DYG
 UID:kog-1878599@tournamentics
 END:VEVENT
@@ -1232,13 +1232,6 @@ DURATION:PT2H
 DTSTART:20270102T200000Z
 SUMMARY:Quarterfinal 2: TBD vs TBD
 UID:cs-go-1900177@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Arena of Valor International Championship - 2026\nMatch Type: Best Of\nResult: BOOM Esports VN: 1 | Buriram United Esports: 4\nStream: https://www.youtube.com/watch?v=Xh4ubDx2Kk4
-DTEND:20261220T091643Z
-DTSTART:20261220T061714Z
-SUMMARY:Lower bracket quarterfinal 2: BOOM Esports VN vs BRU
-UID:kog-1872467@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: NS Club: 2 | Koma Club: 0\nStream: https://www.twitch.tv/winlinestarseries
@@ -2676,18 +2669,18 @@ SUMMARY:LLL vs LOS
 UID:league-of-legends-1900980@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | MODUS: 1\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261227T142259Z
-DTSTART:20261227T110248Z
-SUMMARY:Upper bracket semifinal 2: Z10 vs MODUS
-UID:dota-2-1872374@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Mobile Legends: Bang Bang\nTournament: EPL World Series - Southeast Asia season 1 2026\nMatch Type: Best Of\nResult: Martial Mayhem TM: 0 | PRO Esports: 2\nStream: https://www.youtube.com/@euproleague/live
 DTEND:20261222T074500Z
 DTSTART:20261222T063000Z
 SUMMARY:MMTM vs PRO
 UID:mlbb-1892180@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | MODUS: 1\nStream: https://www.twitch.tv/cisdota2
+DTEND:20261227T142259Z
+DTSTART:20261227T110248Z
+SUMMARY:Upper bracket semifinal 2: Z10 vs MODUS
+UID:dota-2-1872374@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: CBLOL - Cup 2027\nMatch Type: Best Of\nStream: https://twitch.tv/cblol
