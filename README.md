@@ -619,7 +619,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (25)</summary>
+<summary>Teams (24)</summary>
 
 - [ Vigor Apex](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/vigor-apex.ics)
 - [Aurevia Team](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/aurevia-team.ics)
@@ -636,7 +636,6 @@ Subscribe to every match across all games:
 - [Natus Vincere](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/natus-vincere-mlbb.ics)
 - [NAVI Junior](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/navi-junior-mlbb.ics)
 - [PRO Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/pro-esports.ics)
-- [Saigon Phantom](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/saigon-phantom-mlbb.ics)
 - [Selangor Red Giants](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/selangor-red-giants.ics)
 - [Team Falcons](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/team-falcons-mlbb.ics)
 - [Team Falcons PH](https://raw.githubusercontent.com/PatNei/esport-ics/main/mobile-legends/teams/team-falcons-ph.ics)
