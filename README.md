@@ -245,7 +245,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (46)</summary>
+<summary>Teams (45)</summary>
 
 - [4Pirates](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/4pirates.ics)
 - [7Hope eSports](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/7hope-esports.ics)
@@ -290,7 +290,6 @@ Subscribe to every match across all games:
 - [Troll Division](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/troll-division.ics)
 - [V](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/v-dota-2.ics)
 - [Xtreme Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/xtreme-gaming.ics)
-- [Yakult Brothers.QuestionMark](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/yakult-brothers-questionmark.ics)
 - [Yellow Submarine](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/yellow-submarine.ics)
 - [Zero Tenacity](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/zero-tenacity-dota-2.ics)
 
