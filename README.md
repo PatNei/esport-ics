@@ -66,7 +66,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (94)</summary>
+<summary>Teams (93)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [1113](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/1113.ics)
@@ -106,7 +106,6 @@ Subscribe to every match across all games:
 - [JUMBO TEAM](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/jumbo-team.ics)
 - [Kaleido Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/kaleido.ics)
 - [KOMANDA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/komanda-cs-go.ics)
-- [LA FALCONETA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/la-falconeta.ics)
 - [Lunacy Team](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/lunacy-team.ics)
 - [LUNTIKI](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/luntiki.ics)
 - [Lynn Vision](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/lynn-vision.ics)
@@ -344,7 +343,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (54)</summary>
+<summary>Teams (53)</summary>
 
 - [100 Thieves](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/100-thieves-valorant.ics)
 - [2GAME Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/2game-esports.ics)
@@ -358,7 +357,6 @@ Subscribe to every match across all games:
 - [Crazy Raccoon](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/crazy-raccoon.ics)
 - [Dragon Ranger Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/dragon-ranger-gaming-valorant.ics)
 - [EDward Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/edward-gaming-valorant.ics)
-- [Eintracht Frankfurt](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/eintracht-frankfurt-valorant.ics)
 - [Eternal Fire](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/eternal-fire-valorant.ics)
 - [Fire Flux Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/fire-flux-esports.ics)
 - [Fnatic](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/fnatic-valorant.ics)
