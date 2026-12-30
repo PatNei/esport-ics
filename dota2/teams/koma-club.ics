@@ -2,11 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Daxak Club: 2 | Koma Club: 1\nStream: https://www.twitch.tv/winlinestarseries
-DTEND:20261220T194517Z
-DTSTART:20261220T160012Z
-SUMMARY:Daxak Club vs KC
-UID:dota-2-1885170@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: NS Club: 2 | Koma Club: 0\nStream: https://www.twitch.tv/winlinestarseries
+DTEND:20261222T150732Z
+DTSTART:20261222T130503Z
+SUMMARY:NS Club vs KC
+UID:dota-2-1885174@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Koma Club: 0 | Cooman Club: 2\nStream: https://www.twitch.tv/justcooman
@@ -14,13 +14,6 @@ DTEND:20261224T154316Z
 DTSTART:20261224T130428Z
 SUMMARY:KC vs Cooman Club
 UID:dota-2-1885176@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: NS Club: 2 | Koma Club: 0\nStream: https://www.twitch.tv/winlinestarseries
-DTEND:20261222T150732Z
-DTSTART:20261222T130503Z
-SUMMARY:NS Club vs KC
-UID:dota-2-1885174@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Koma Club: 0 | Rostik999 Club: 2\nStream: https://www.twitch.tv/winlinestarseries
