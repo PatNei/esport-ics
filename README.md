@@ -66,7 +66,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (96)</summary>
+<summary>Teams (95)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [1113](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/1113.ics)
@@ -130,7 +130,6 @@ Subscribe to every match across all games:
 - [PARTIZAN](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/partizan-cs-go.ics)
 - [Passion Academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/passion-academy.ics)
 - [Prestige Academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/prestige-academy.ics)
-- [QUAZAR](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/quazar.ics)
 - [RBA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/rba.ics)
 - [RCSF x crazytime](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/rcsf-x-crazytime.ics)
 - [ShindeN](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/shinden.ics)
