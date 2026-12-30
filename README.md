@@ -349,7 +349,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (55)</summary>
+<summary>Teams (54)</summary>
 
 - [100 Thieves](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/100-thieves-valorant.ics)
 - [2GAME Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/2game-esports.ics)
@@ -383,7 +383,6 @@ Subscribe to every match across all games:
 - [MIBR](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/mibr-valorant.ics)
 - [Misa Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/team-nvus.ics)
 - [Mix My Miks](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/mix-my-miks.ics)
-- [Nongshim RedForce](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/nongshim-redforce.ics)
 - [Nova Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/nova-esports-valorant.ics)
 - [NRG](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/nrg-valorant.ics)
 - [Paper Rex](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/teams/paper-rex-valorant.ics)
