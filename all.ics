@@ -3187,9 +3187,9 @@ SUMMARY:Semifinal 1: TBD vs TBD
 UID:cs-go-1900139@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: https://kick.com/united21_en
+DESCRIPTION:🔴 LIVE NOW\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: https://kick.com/united21_en
 DURATION:PT2H
-DTSTART:20261230T140000Z
+DTSTART:20261230T140414Z
 SUMMARY:Round 1 match 7: South Park vs WIMOK
 UID:cs-go-1903124@tournamentics
 END:VEVENT
@@ -3887,8 +3887,8 @@ SUMMARY:Z10 vs TS.A
 UID:dota-2-1872349@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: Bigetron by Vitality: 3 | Natus Vincere: 1\nStream: https://www.twitch.tv/hok_esports
+DTEND:20261230T140444Z
 DTSTART:20261230T121647Z
 SUMMARY:Decider Match: BTR vs NAVI
 UID:kog-1904277@tournamentics
@@ -4256,13 +4256,6 @@ DURATION:PT2H
 DTSTART:20270129T203000Z
 SUMMARY:VAN vs TOR
 UID:cod-mw-1845260@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: DraculaN - Season 8 2026\nMatch Type: Best Of\nResult: Inner Circle Esports: 1 | B8: 2\nStream: https://kick.com/draculancs
-DTEND:20261220T165542Z
-DTSTART:20261220T140209Z
-SUMMARY:Lower Bracket Final: ICE vs B8
-UID:cs-go-1865432@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - EMEA Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_emea
