@@ -66,7 +66,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (105)</summary>
+<summary>Teams (104)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [100RA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/100ra.ics)
@@ -107,7 +107,6 @@ Subscribe to every match across all games:
 - [Invicta](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/invicta.ics)
 - [Johnny Speeds](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/johnny-speeds.ics)
 - [JUMBO TEAM](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/jumbo-team.ics)
-- [kairo](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/kairo.ics)
 - [Kaleido Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/kaleido.ics)
 - [Kazakhstan](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/kazakhstan-cs-go.ics)
 - [KOMANDA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/komanda-cs-go.ics)

@@ -534,13 +534,6 @@ SUMMARY:Maxmor vs youngYakov
 UID:starcraft-2-1897430@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Rainbow 6 Siege\nTournament: Six Invitational - China Last Chance Qualifier 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/rainbow6
-DURATION:PT2H
-DTSTART:20270110T120000Z
-SUMMARY:Grand Final: TBD vs TBD
-UID:r6-siege-1887930@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Bad Beavers: 1 | KOMANDA: 2\nStream: https://kick.com/united21_en
 DTEND:20261224T120652Z
 DTSTART:20261224T090305Z
@@ -821,18 +814,18 @@ SUMMARY:Lower Bracket Final: PRO vs TS
 UID:mlbb-1892214@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: ESEA - North American Finals season 59 2026\nMatch Type: Best Of\nResult: FarmVille: 2 | kairo: 1\nStream: https://kick.com/sv_theunknown
-DTEND:20261220T043538Z
-DTSTART:20261220T014159Z
-SUMMARY:Semifinal 2: FV vs kairo
-UID:cs-go-1877806@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: CCT Europe - Contenders #12 2026\nMatch Type: Best Of\nResult: DNK: 2 | ENCELADE: 1\nStream: https://kick.com/cct_cs3
 DTEND:20261221T221428Z
 DTSTART:20261221T190836Z
 SUMMARY:Lower Bracket Final: DNK vs ENCELADE
 UID:cs-go-1873599@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: 3D!+Pomi Series - Winter 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/3dclanru
+DURATION:PT2H
+DTSTART:20261230T160000Z
+SUMMARY:Quarterfinal 3: Shameless vs  SickNess
+UID:starcraft-2-1897441@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Mobile Legends: Bang Bang\nTournament: EPL World Series - Southeast Asia season 1 2026\nMatch Type: Best Of\nResult: Mythic SEAL: 1 | Team Secret: 3\nStream: https://www.youtube.com/watch?v=T-HDvrEWQQM
@@ -856,18 +849,18 @@ SUMMARY:Upper Bracket Quarterfinal 1: LEV vs OC
 UID:r6-siege-1887919@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: 3D!+Pomi Series - Winter 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/3dclanru
-DURATION:PT2H
-DTSTART:20261230T160000Z
-SUMMARY:Quarterfinal 3: Shameless vs  SickNess
-UID:starcraft-2-1897441@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
 DURATION:PT2H
 DTSTART:20270107T090000Z
 SUMMARY:Elimination match: PSN.A vs OldMix
 UID:cs-go-1903159@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Rainbow 6 Siege\nTournament: Six Invitational - China Last Chance Qualifier 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/rainbow6
+DURATION:PT2H
+DTSTART:20270110T120000Z
+SUMMARY:Grand Final: TBD vs TBD
+UID:r6-siege-1887930@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: CyberClash - Season 3 2026\nMatch Type: Best Of\nResult: Young27: 1 | LUNTIKI: 2\nStream: https://www.twitch.tv/epl_pro
