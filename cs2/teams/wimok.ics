@@ -9,10 +9,17 @@ SUMMARY:Winners match: TBD vs WIMOK
 UID:cs-go-1903139@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: https://kick.com/united21_en
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nResult: South Park: 1 | WIMOK: 2\nStream: https://kick.com/united21_en
+DTEND:20261230T162911Z
 DTSTART:20261230T140414Z
 SUMMARY:Round 1 match 7: South Park vs WIMOK
 UID:cs-go-1903124@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: https://kick.com/united21_en
+DURATION:PT2H
+DTSTART:20270103T163000Z
+SUMMARY:Quarterfinal 4: WIMOK vs TBD
+UID:cs-go-1903128@tournamentics
 END:VEVENT
 END:VCALENDAR
