@@ -2,9 +2,9 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
+DESCRIPTION:🔴 LIVE NOW\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
 DURATION:PT2H
-DTSTART:20261230T120000Z
+DTSTART:20261230T121038Z
 SUMMARY:SHIN vs Classic
 UID:starcraft-2-1903237@tournamentics
 END:VEVENT
@@ -163,9 +163,9 @@ SUMMARY:VAN vs FAZE.V
 UID:cod-mw-1845251@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
+DESCRIPTION:🔴 LIVE NOW\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
 DURATION:PT2H
-DTSTART:20261230T120000Z
+DTSTART:20261230T120803Z
 SUMMARY:WOL vs WB
 UID:kog-1878569@tournamentics
 END:VEVENT
@@ -623,13 +623,6 @@ DTEND:20261230T090908Z
 DTSTART:20261230T062007Z
 SUMMARY:WE vs DYG
 UID:kog-1878599@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nResult: Unknown Team: 0 | Unknown Team: 2\nStream: https://www.twitch.tv/wardiii
-DTEND:20261220T123651Z
-DTSTART:20261220T120857Z
-SUMMARY:Nicoract vs Percival
-UID:starcraft-2-1883224@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked

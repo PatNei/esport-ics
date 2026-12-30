@@ -2,9 +2,9 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
+DESCRIPTION:🔴 LIVE NOW\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
 DURATION:PT2H
-DTSTART:20261230T120000Z
+DTSTART:20261230T121038Z
 SUMMARY:SHIN vs Classic
 UID:starcraft-2-1903237@tournamentics
 END:VEVENT
@@ -42,13 +42,6 @@ DURATION:PT2H
 DTSTART:20261231T152000Z
 SUMMARY:Shameless vs Percival
 UID:starcraft-2-1883227@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nResult: Unknown Team: 0 | Unknown Team: 2\nStream: https://www.twitch.tv/wardiii
-DTEND:20261220T123651Z
-DTSTART:20261220T120857Z
-SUMMARY:Nicoract vs Percival
-UID:starcraft-2-1883224@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nResult: Unknown Team: 2 | Unknown Team: 0\nStream: https://www.twitch.tv/wardiii

@@ -30,9 +30,9 @@ SUMMARY:Upper Bracket Quarterfinal 1: T1 vs TBD
 UID:valorant-1885003@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
+DESCRIPTION:🔴 LIVE NOW\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
 DURATION:PT2H
-DTSTART:20261230T120000Z
+DTSTART:20261230T121038Z
 SUMMARY:SHIN vs Classic
 UID:starcraft-2-1903237@tournamentics
 END:VEVENT
@@ -1057,13 +1057,6 @@ DTEND:20261229T045310Z
 DTSTART:20261229T030639Z
 SUMMARY:Upper Bracket Final: 5S vs LVG
 UID:cs-go-1865900@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: 7Hope eSports: 0 | ggsel: 2\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261220T141924Z
-DTSTART:20261220T121316Z
-SUMMARY:7Hope eSports vs GGS
-UID:dota-2-1872343@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: TNT Tropang Alab: 1 | Kagendra: 3\nStream: https://www.youtube.com/watch?v=i1n_cgcevWE
@@ -2984,8 +2977,8 @@ SUMMARY:TKL vs SYG
 UID:kog-1898923@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: Mobile Legends: Bang Bang\nTournament: EPL World Series - Southeast Asia season 1 2026\nMatch Type: Best Of\nStream: https://www.youtube.com/watch?v=eCmQJpkVmD4
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: Mobile Legends: Bang Bang\nTournament: EPL World Series - Southeast Asia season 1 2026\nMatch Type: Best Of\nResult: Evil: 3 | PRO Esports: 4\nStream: https://www.youtube.com/watch?v=eCmQJpkVmD4
+DTEND:20261230T121517Z
 DTSTART:20261230T074725Z
 SUMMARY:Grand Final: EVIL vs PRO
 UID:mlbb-1892215@tournamentics
@@ -3726,13 +3719,6 @@ SUMMARY:LTG vs TKL
 UID:kog-1898910@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nResult: Unknown Team: 0 | Unknown Team: 2\nStream: https://www.twitch.tv/wardiii
-DTEND:20261220T123651Z
-DTSTART:20261220T120857Z
-SUMMARY:Nicoract vs Percival
-UID:starcraft-2-1883224@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - EMEA Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_emea
 DURATION:PT2H
 DTSTART:20270206T160000Z
@@ -3931,7 +3917,7 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
 DURATION:PT2H
-DTSTART:20261230T123000Z
+DTSTART:20261230T122000Z
 SUMMARY:Decider Match: BTR vs NAVI
 UID:kog-1904277@tournamentics
 END:VEVENT
@@ -4608,9 +4594,9 @@ SUMMARY:TH vs SK
 UID:league-of-legends-1853506@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
+DESCRIPTION:🔴 LIVE NOW\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
 DURATION:PT2H
-DTSTART:20261230T120000Z
+DTSTART:20261230T120803Z
 SUMMARY:WOL vs WB
 UID:kog-1878569@tournamentics
 END:VEVENT
