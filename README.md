@@ -66,7 +66,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (97)</summary>
+<summary>Teams (96)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [1113](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/1113.ics)
@@ -76,7 +76,6 @@ Subscribe to every match across all games:
 - [B8](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/b8-cs-go.ics)
 - [Bad Beavers](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/bad-beavers.ics)
 - [BALU TEAM](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/balu-team.ics)
-- [BC.Game Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/bc-game-esports.ics)
 - [Beast Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/beast-gaming.ics)
 - [BIG](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/big.ics)
 - [Chaos Enforcers](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/chaos-enforcers.ics)
