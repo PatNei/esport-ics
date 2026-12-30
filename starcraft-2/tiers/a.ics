@@ -2,11 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: Stellar Fest 2 - Lunar Cup 2026\nMatch Type: Best Of\nResult: Unknown Team: 4 | Unknown Team: 1\nStream: https://www.twitch.tv/UrsaTV_eSports
-DTEND:20261220T182908Z
-DTSTART:20261220T171242Z
-SUMMARY:Lower Bracket Semifinal: Solar vs Lambo
-UID:starcraft-2-1883191@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: Stellar Fest 2 - Lunar Cup 2026\nMatch Type: Best Of\nResult: Unknown Team: 4 | Unknown Team: 3\nStream: https://www.twitch.tv/UrsaTV_eSports
+DTEND:20261220T223615Z
+DTSTART:20261220T203102Z
+SUMMARY:Grand Final: Clem vs Serral
+UID:starcraft-2-1883193@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: Stellar Fest 2 - Lunar Cup 2026\nMatch Type: Best Of\nResult: Unknown Team: 4 | Unknown Team: 0\nStream: https://www.twitch.tv/UrsaTV_eSports
@@ -14,12 +14,5 @@ DTEND:20261220T194833Z
 DTSTART:20261220T190237Z
 SUMMARY:Lower Bracket Final: Serral vs Solar
 UID:starcraft-2-1883192@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: Stellar Fest 2 - Lunar Cup 2026\nMatch Type: Best Of\nResult: Unknown Team: 4 | Unknown Team: 3\nStream: https://www.twitch.tv/UrsaTV_eSports
-DTEND:20261220T223615Z
-DTSTART:20261220T203102Z
-SUMMARY:Grand Final: Clem vs Serral
-UID:starcraft-2-1883193@tournamentics
 END:VEVENT
 END:VCALENDAR
