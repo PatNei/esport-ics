@@ -837,7 +837,7 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
 DURATION:PT2H
-DTSTART:20261230T060000Z
+DTSTART:20261230T061000Z
 SUMMARY:WE vs DYG
 UID:kog-1878599@tournamentics
 END:VEVENT
@@ -2758,13 +2758,6 @@ DURATION:PT2H
 DTSTART:20270109T190000Z
 SUMMARY:Quarterfinal 1: FAZE.V vs TBD
 UID:cod-mw-1903016@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: IESF World Championship - 2026\nMatch Type: Best Of\nResult: Kazakhstan: 0 | Lithuania: 2\nStream: https://www.twitch.tv/iesf_cs
-DTEND:20261220T074144Z
-DTSTART:20261220T060108Z
-SUMMARY:Grand Final: KAZ vs LTU
-UID:cs-go-1881110@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked

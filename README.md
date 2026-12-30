@@ -66,7 +66,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (101)</summary>
+<summary>Teams (99)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [1113](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/1113.ics)
@@ -107,10 +107,8 @@ Subscribe to every match across all games:
 - [Johnny Speeds](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/johnny-speeds.ics)
 - [JUMBO TEAM](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/jumbo-team.ics)
 - [Kaleido Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/kaleido.ics)
-- [Kazakhstan](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/kazakhstan-cs-go.ics)
 - [KOMANDA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/komanda-cs-go.ics)
 - [LA FALCONETA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/la-falconeta.ics)
-- [Lithuania](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/lithuania.ics)
 - [Lunacy Team](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/lunacy-team.ics)
 - [LUNTIKI](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/luntiki.ics)
 - [Lynn Vision](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/lynn-vision.ics)
