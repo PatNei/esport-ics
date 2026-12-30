@@ -66,14 +66,13 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (93)</summary>
+<summary>Teams (91)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [1113](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/1113.ics)
 - [5star](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/5star.ics)
 - [9z](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/9z.ics)
 - [APG](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/apg.ics)
-- [B8](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/b8-cs-go.ics)
 - [Bad Beavers](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/bad-beavers.ics)
 - [BALU TEAM](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/balu-team.ics)
 - [Beast Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/beast-gaming.ics)
@@ -98,7 +97,6 @@ Subscribe to every match across all games:
 - [Glitch Agency](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/glitch-cs-go.ics)
 - [Haze](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/haze.ics)
 - [HDC LAB](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/hdc-lab.ics)
-- [Heroic](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/heroic.ics)
 - [Imperial](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/imperial-cs-go.ics)
 - [Inner Circle Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/inner-circle-esports.ics)
 - [Invicta](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/invicta.ics)
