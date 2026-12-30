@@ -2,8 +2,15 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: https://kick.com/united21_en
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nStream: https://kick.com/united21_en
 DURATION:PT2H
+DTSTART:20270103T140000Z
+SUMMARY:Quarterfinal 3: PSN.A vs TOOBISIE
+UID:cs-go-1903129@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nResult: TOOBISIE: 2 | BALU TEAM: 0\nStream: https://kick.com/united21_en
+DTEND:20261230T102630Z
 DTSTART:20261230T090805Z
 SUMMARY:Round 1 match 5: TOOBISIE vs BALU TEAM
 UID:cs-go-1903121@tournamentics
