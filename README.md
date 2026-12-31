@@ -41,25 +41,23 @@ Subscribe to every match across all games:
 - [**All D Tier Counter-Strike 2 matches (.ics)**](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/tiers/d.ics)
 
 <details>
-<summary>Leagues (12)</summary>
+<summary>Leagues (10)</summary>
 
 - [Asian Champions League](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-asian-champions-league.ics)
 - [BetBoom Streamers Battle](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-betboom-streamers-battle.ics)
 - [CCT Europe](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-cct-europe.ics)
 - [CyberClash](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-cyberclash.ics)
-- [ESEA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-esea.ics)
 - [European Pro League](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-european-pro-league.ics)
 - [Exort Fiesta](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-exort-fiesta.ics)
 - [GLuck Community RAVE](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-gluck-community-rave.ics)
 - [LG UltraGear Cup](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-lg-ultragear-1000hz-cup.ics)
-- [Punto Gamers Cup](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-punto-gamers-cup.ics)
 - [United21](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-united21.ics)
 - [VOID Masters](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/leagues/cs-go-void-masters.ics)
 
 </details>
 
 <details>
-<summary>Teams (84)</summary>
+<summary>Teams (83)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [1113](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/1113.ics)
@@ -85,7 +83,6 @@ Subscribe to every match across all games:
 - [Fortress](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fortress.ics)
 - [G300](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/g300.ics)
 - [Glitch Agency](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/glitch-cs-go.ics)
-- [Haze](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/haze.ics)
 - [Imperial](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/imperial-cs-go.ics)
 - [Inner Circle Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/inner-circle-esports.ics)
 - [Invicta](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/invicta.ics)
@@ -288,17 +285,6 @@ Subscribe to every match across all games:
 ### B Tier
 
 - [**All B Tier Valorant matches (.ics)**](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/tiers/b.ics)
-
-### C Tier
-
-- [**All C Tier Valorant matches (.ics)**](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/tiers/c.ics)
-
-<details>
-<summary>Leagues (1)</summary>
-
-- [SEN City Classic](https://raw.githubusercontent.com/PatNei/esport-ics/main/valorant/leagues/valorant-sen-city-classic.ics)
-
-</details>
 
 ### D Tier
 
