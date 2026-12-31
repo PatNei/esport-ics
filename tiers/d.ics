@@ -324,13 +324,6 @@ SUMMARY:ECP vs TS
 UID:dota-2-1896204@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Cooman Club: 2 | Daxak Club: 0\nStream: https://www.twitch.tv/winlinestarseries
-DTEND:20261221T160634Z
-DTSTART:20261221T131221Z
-SUMMARY:Cooman Club vs Daxak Club
-UID:dota-2-1885173@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: Asia Pacific Predator League - 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/predatorgaming_ph_a
 DURATION:PT2H
 DTSTART:20270110T110000Z
@@ -688,11 +681,11 @@ SUMMARY:BON vs IGNITE
 UID:valorant-1906332@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Stariy Bog Club: 2 | Recrent Club: 1\nStream: https://www.twitch.tv/earthq__
-DTEND:20261221T170408Z
-DTSTART:20261221T131220Z
-SUMMARY:Stariy Bog Club vs Recrent Club
-UID:dota-2-1885161@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nResult: Mix5: 0 | BALU TEAM: 2\nStream: No official stream linked
+DTEND:20261226T104500Z
+DTSTART:20261226T090000Z
+SUMMARY:Mix5 vs BALU TEAM
+UID:cs-go-1903152@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nResult: Lynn Vision: 2 | Morningstar: 0\nStream: https://www.twitch.tv/vanfantv
@@ -700,13 +693,6 @@ DTEND:20261226T045941Z
 DTSTART:20261226T030255Z
 SUMMARY:Winners match: LVG vs MSTAR
 UID:cs-go-1865907@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nResult: Mix5: 0 | BALU TEAM: 2\nStream: No official stream linked
-DTEND:20261226T104500Z
-DTSTART:20261226T090000Z
-SUMMARY:Mix5 vs BALU TEAM
-UID:cs-go-1903152@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: Asian Champions League - Challenger season 1 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/acl
@@ -728,6 +714,13 @@ DURATION:PT2H
 DTSTART:20270108T090000Z
 SUMMARY:Decider match: TBD vs TBD
 UID:cs-go-1903155@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: https://kick.com/eplcs_en
+DURATION:PT2H
+DTSTART:20270112T090000Z
+SUMMARY:Lower bracket round 1 match 1: TBD vs TBD
+UID:cs-go-1905089@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: CCT Europe - Contenders #12 2026\nMatch Type: Best Of\nResult: Haze: 1 | DNK: 2\nStream: https://kick.com/cct_cs3
@@ -767,9 +760,9 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: https://kick.com/eplcs_en
 DURATION:PT2H
-DTSTART:20270112T090000Z
-SUMMARY:Lower bracket round 1 match 1: TBD vs TBD
-UID:cs-go-1905089@tournamentics
+DTSTART:20270113T113000Z
+SUMMARY:Upper bracket semifinal 2: TBD vs TBD
+UID:cs-go-1905086@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: https://kick.com/eplcs_en
@@ -777,13 +770,6 @@ DURATION:PT2H
 DTSTART:20270111T090000Z
 SUMMARY:Upper bracket quarterfinal 3: TBD vs TBD
 UID:cs-go-1905083@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: https://kick.com/eplcs_en
-DURATION:PT2H
-DTSTART:20270113T113000Z
-SUMMARY:Upper bracket semifinal 2: TBD vs TBD
-UID:cs-go-1905086@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: GPK Club: 3 | Daxak Club: 1\nStream: https://www.twitch.tv/winlinestarseries
