@@ -3665,7 +3665,7 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
 DURATION:PT2H
-DTSTART:20261231T164000Z
+DTSTART:20261231T160500Z
 SUMMARY:ByuN vs Rogue
 UID:starcraft-2-1883236@tournamentics
 END:VEVENT
@@ -5728,8 +5728,8 @@ SUMMARY:Upper Bracket Round 1 match 3: KRÜ vs YFP
 UID:valorant-1885095@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nResult: Unknown Team: 0 | Unknown Team: 2\nStream: https://www.twitch.tv/wardiii
+DTEND:20261231T160006Z
 DTSTART:20261231T153329Z
 SUMMARY:Rogue vs Shameless
 UID:starcraft-2-1883232@tournamentics
