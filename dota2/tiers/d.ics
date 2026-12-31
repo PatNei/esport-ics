@@ -100,13 +100,6 @@ SUMMARY:P- vs TS.A
 UID:dota-2-1896205@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
-DURATION:PT2H
-DTSTART:20270106T180000Z
-SUMMARY:ECP vs Troll Division
-UID:dota-2-1903547@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: NS Club: 2 | Koma Club: 0\nStream: https://www.twitch.tv/winlinestarseries
 DTEND:20261222T150732Z
 DTSTART:20261222T130503Z
@@ -184,25 +177,11 @@ SUMMARY:Z10 vs Troll Division
 UID:dota-2-1885050@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | Eclipse: 0\nStream: https://kick.com/epc_en
-DTEND:20261221T135841Z
-DTSTART:20261221T120659Z
-SUMMARY:Z10 vs ECP
-UID:dota-2-1885046@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Daxak Club: 1 | GPK Club: 2\nStream: https://www.twitch.tv/winlinestarseries
 DTEND:20261226T193858Z
 DTSTART:20261226T160229Z
 SUMMARY:Upper Bracket Final: Daxak Club vs GPK Club
 UID:dota-2-1894332@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: Legends Gaming: 2 | V: 0\nStream: https://kick.com/epc_en
-DTEND:20261227T202532Z
-DTSTART:20261227T180444Z
-SUMMARY:Legends Gaming vs V
-UID:dota-2-1896214@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: Legends Gaming: 2 | Troll Division: 0\nStream: https://kick.com/epc_en
@@ -212,11 +191,25 @@ SUMMARY:Legends Gaming vs Troll Division
 UID:dota-2-1896217@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: Legends Gaming: 2 | V: 0\nStream: https://kick.com/epc_en
+DTEND:20261227T202532Z
+DTSTART:20261227T180444Z
+SUMMARY:Legends Gaming vs V
+UID:dota-2-1896214@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
 DURATION:PT2H
 DTSTART:20270106T090000Z
 SUMMARY:TS.A vs V
 UID:dota-2-1903544@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
+DURATION:PT2H
+DTSTART:20270106T180000Z
+SUMMARY:ECP vs Troll Division
+UID:dota-2-1903547@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 0 | Team Synapse: 2\nStream: https://kick.com/epc_en

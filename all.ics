@@ -2069,7 +2069,7 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
 DURATION:PT2H
-DTSTART:20261231T120000Z
+DTSTART:20261231T121500Z
 SUMMARY:JDG vs ESP
 UID:kog-1878551@tournamentics
 END:VEVENT
@@ -2198,13 +2198,6 @@ DURATION:PT2H
 DTSTART:20270107T090000Z
 SUMMARY:Quarterfinal 1: RORA vs TBD
 UID:kog-1906382@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | Eclipse: 0\nStream: https://kick.com/epc_en
-DTEND:20261221T135841Z
-DTSTART:20261221T120659Z
-SUMMARY:Z10 vs ECP
-UID:dota-2-1885046@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Major 1 Qualifiers 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
@@ -3453,9 +3446,9 @@ SUMMARY:Grand Final: TBD vs TBD
 UID:valorant-1885088@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
+DESCRIPTION:🔴 LIVE NOW\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
 DURATION:PT2H
-DTSTART:20261231T120000Z
+DTSTART:20261231T121502Z
 SUMMARY:Zoun vs Shameless
 UID:starcraft-2-1883225@tournamentics
 END:VEVENT
@@ -6003,7 +5996,7 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
 DURATION:PT2H
-DTSTART:20261231T123000Z
+DTSTART:20261231T121000Z
 SUMMARY:Round 16 match 2: BTR vs Team Stallions
 UID:kog-1906375@tournamentics
 END:VEVENT
