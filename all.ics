@@ -345,13 +345,6 @@ SUMMARY:Z10 vs Mnsp
 UID:dota-2-1872333@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: 1win Streamers League - #4 2026\nMatch Type: Best Of\nResult: Stariy bog Team: 0 | Lizok_ssk Team: 2\nStream: https://www.twitch.tv/1win_dota_ru
-DTEND:20261221T193334Z
-DTSTART:20261221T173403Z
-SUMMARY:Lower Bracket Quarterfinal 1: SBT vs Lizok_ssk Team
-UID:dota-2-1882307@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: OSC 5000 - 2026\nMatch Type: Best Of\nResult: Unknown Team: 1 | Unknown Team: 4\nStream: https://www.twitch.tv/wardiii
 DTEND:20261224T162701Z
 DTSTART:20261224T145553Z
@@ -910,13 +903,6 @@ DTEND:20261230T090908Z
 DTSTART:20261230T062007Z
 SUMMARY:WE vs DYG
 UID:kog-1878599@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: 1win Streamers League - #4 2026\nMatch Type: Best Of\nResult: Stray Team: 1 | gpk Team: 2\nStream: https://www.twitch.tv/stray228
-DTEND:20261221T203300Z
-DTSTART:20261221T174056Z
-SUMMARY:Upper Bracket Final: Stray vs gpk Team
-UID:dota-2-1882306@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Rainbow 6 Siege\nTournament: Six Invitational - China Last Chance Qualifier 2027\nMatch Type: Best Of\nResult: Titan Esports Club: 2 | Four Angry Men: 0\nStream: https://www.twitch.tv/fojig
@@ -4097,13 +4083,6 @@ SUMMARY:KG vs MSTAR
 UID:cs-go-1865906@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | Spirit Academy: 0\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261221T190634Z
-DTSTART:20261221T170355Z
-SUMMARY:Z10 vs TS.A
-UID:dota-2-1872349@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: CBLOL - Cup 2027\nMatch Type: Best Of\nStream: https://twitch.tv/cblol
 DURATION:PT2H
 DTSTART:20270123T160000Z
@@ -4111,18 +4090,18 @@ SUMMARY:LOS vs FUR
 UID:league-of-legends-1900955@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: Bigetron by Vitality: 3 | Natus Vincere: 1\nStream: https://www.twitch.tv/hok_esports
-DTEND:20261230T140444Z
-DTSTART:20261230T121647Z
-SUMMARY:Decider Match: BTR vs NAVI
-UID:kog-1904277@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
 DURATION:PT2H
 DTSTART:20270314T090000Z
 SUMMARY:TBD vs TBD
 UID:kog-1906114@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: Bigetron by Vitality: 3 | Natus Vincere: 1\nStream: https://www.twitch.tv/hok_esports
+DTEND:20261230T140444Z
+DTSTART:20261230T121647Z
+SUMMARY:Decider Match: BTR vs NAVI
+UID:kog-1904277@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: https://kick.com/eplcs_en

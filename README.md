@@ -225,7 +225,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (42)</summary>
+<summary>Teams (41)</summary>
 
 - [4Pirates](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/4pirates.ics)
 - [Avice Team](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/avice-team-dota-2.ics)
@@ -257,7 +257,6 @@ Subscribe to every match across all games:
 - [Rostikfacekid Club](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/rostikfacekid-club.ics)
 - [Spirit Academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/spirit-academy-dota-2.ics)
 - [Stariy Bog Club](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/stariy-bog-club.ics)
-- [Stariy bog Team](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/stariy-bog-team.ics)
 - [Stray Club](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/stray-club.ics)
 - [Stray Team](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/stray-team.ics)
 - [Team Lynx](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/team-lynx.ics)
