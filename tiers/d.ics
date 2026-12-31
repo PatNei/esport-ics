@@ -730,13 +730,6 @@ SUMMARY:OverDrive vs Solo
 UID:cs-go-1882372@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Rainbow 6 Siege\nTournament: Six Invitational - Oceania Closed Qualifier 2027\nMatch Type: Best Of\nResult: Demon King Academy: 2 | Man eSports LFO: 0\nStream: https://www.twitch.tv/dieanic
-DTEND:20261221T104912Z
-DTSTART:20261221T090946Z
-SUMMARY:Grand final: Demon King Academy vs MAN
-UID:r6-siege-1887244@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nResult: Mix5: 0 | BALU TEAM: 2\nStream: No official stream linked
 DTEND:20261226T104500Z
 DTSTART:20261226T090000Z
@@ -751,6 +744,13 @@ SUMMARY:Quarterfinal 1: CW vs AVG
 UID:cs-go-1900161@tournamentics
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: Asia Pacific Predator League - 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/predatorgaming_ph_a
+DURATION:PT2H
+DTSTART:20270107T060000Z
+SUMMARY:LIT vs SRP
+UID:valorant-1906318@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: CCT Europe - Contenders #12 2026\nMatch Type: Best Of\nResult: Haze: 1 | DNK: 2\nStream: https://kick.com/cct_cs3
 DTEND:20261222T015147Z
 DTSTART:20261221T225712Z
@@ -760,9 +760,9 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: Asia Pacific Predator League - 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/predatorgaming_ph_a
 DURATION:PT2H
-DTSTART:20270107T060000Z
-SUMMARY:LIT vs SRP
-UID:valorant-1906318@tournamentics
+DTSTART:20270107T090000Z
+SUMMARY:OAS vs Team MIO
+UID:valorant-1906315@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nResult: Morningstar: 0 | Wept Xyloid Melancholy: 2\nStream: https://www.twitch.tv/lamm1k
@@ -786,11 +786,11 @@ SUMMARY:TSBE vs Team MIO
 UID:valorant-1906312@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: Asia Pacific Predator League - 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/predatorgaming_ph_a
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: https://kick.com/eplcs_en
 DURATION:PT2H
-DTSTART:20270107T090000Z
-SUMMARY:OAS vs Team MIO
-UID:valorant-1906315@tournamentics
+DTSTART:20270112T090000Z
+SUMMARY:Lower bracket round 1 match 1: TBD vs TBD
+UID:cs-go-1905089@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: https://kick.com/eplcs_en
@@ -802,9 +802,9 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: https://kick.com/eplcs_en
 DURATION:PT2H
-DTSTART:20270112T090000Z
-SUMMARY:Lower bracket round 1 match 1: TBD vs TBD
-UID:cs-go-1905089@tournamentics
+DTSTART:20270113T113000Z
+SUMMARY:Upper bracket semifinal 2: TBD vs TBD
+UID:cs-go-1905086@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: GPK Club: 3 | Daxak Club: 1\nStream: https://www.twitch.tv/winlinestarseries
@@ -819,13 +819,6 @@ DURATION:PT2H
 DTSTART:20270105T090000Z
 SUMMARY:Grand final: TBD vs TBD
 UID:cs-go-1903132@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: https://kick.com/eplcs_en
-DURATION:PT2H
-DTSTART:20270113T113000Z
-SUMMARY:Upper bracket semifinal 2: TBD vs TBD
-UID:cs-go-1905086@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Daxak Club: 1 | GPK Club: 2\nStream: https://www.twitch.tv/winlinestarseries
@@ -1078,13 +1071,6 @@ DTEND:20261221T195714Z
 DTSTART:20261221T162514Z
 SUMMARY:Daxak Club vs Rostik999 Club
 UID:dota-2-1885172@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Season 11 2026\nMatch Type: Best Of\nResult: Nice Try: 1 | Fire Flux Esports: 2\nStream: https://kick.com/eplcs_en
-DTEND:20261221T111310Z
-DTSTART:20261221T091252Z
-SUMMARY:Semifinal 1: Nice Try vs FF
-UID:cs-go-1856467@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team chopper: 2 | Team OverDrive: 1\nStream: https://www.twitch.tv/betboom_sb_cs

@@ -411,16 +411,14 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (13)</summary>
+<summary>Teams (11)</summary>
 
-- [Demon King Academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/r6-siege/teams/demon-king-academy.ics)
 - [Elevate](https://raw.githubusercontent.com/PatNei/esport-ics/main/r6-siege/teams/elevate.ics)
 - [FearX](https://raw.githubusercontent.com/PatNei/esport-ics/main/r6-siege/teams/sandbox-gaming-r6-siege.ics)
 - [Four Angry Men](https://raw.githubusercontent.com/PatNei/esport-ics/main/r6-siege/teams/four-angry-men-r6-siege.ics)
 - [KINGZERO eSports](https://raw.githubusercontent.com/PatNei/esport-ics/main/r6-siege/teams/kingzone.ics)
 - [Leviatán Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/r6-siege/teams/leviatan-esports-r6-siege.ics)
 - [LGD Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/r6-siege/teams/lgd-gaming-r6-siege.ics)
-- [Man eSports LFO](https://raw.githubusercontent.com/PatNei/esport-ics/main/r6-siege/teams/man-esports-lfo.ics)
 - [One Coin](https://raw.githubusercontent.com/PatNei/esport-ics/main/r6-siege/teams/one-coin.ics)
 - [SCARZ](https://raw.githubusercontent.com/PatNei/esport-ics/main/r6-siege/teams/scarz-r6-siege.ics)
 - [The 5 ](https://raw.githubusercontent.com/PatNei/esport-ics/main/r6-siege/teams/the-5.ics)
