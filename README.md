@@ -59,7 +59,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (86)</summary>
+<summary>Teams (85)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [1113](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/1113.ics)
@@ -123,7 +123,6 @@ Subscribe to every match across all games:
 - [STRASHLIKI](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/strashliki.ics)
 - [tao toma](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/tao-toma.ics)
 - [Team Aunkere](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/team-aunkere.ics)
-- [Team buster](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/team-buster.ics)
 - [Team chopper](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/team-chopper.ics)
 - [Team Nemesis](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/team-nemesis-cs-go.ics)
 - [Team OverDrive](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/team-overdrive.ics)
