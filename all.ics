@@ -2067,9 +2067,9 @@ SUMMARY:EVIL vs TS
 UID:mlbb-1892193@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
+DESCRIPTION:🔴 LIVE NOW\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
 DURATION:PT2H
-DTSTART:20261231T121500Z
+DTSTART:20261231T122631Z
 SUMMARY:JDG vs ESP
 UID:kog-1878551@tournamentics
 END:VEVENT
@@ -3446,8 +3446,8 @@ SUMMARY:Grand Final: TBD vs TBD
 UID:valorant-1885088@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nResult: Unknown Team: 0 | Unknown Team: 2\nStream: https://www.twitch.tv/wardiii
+DTEND:20261231T122735Z
 DTSTART:20261231T121502Z
 SUMMARY:Zoun vs Shameless
 UID:starcraft-2-1883225@tournamentics
@@ -3642,13 +3642,6 @@ SUMMARY:Winners match: LVG vs MSTAR
 UID:cs-go-1865907@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team OverDrive: 1 | Team Solo: 2\nStream: https://www.twitch.tv/betboom_sb_cs
-DTEND:20261221T142149Z
-DTSTART:20261221T122010Z
-SUMMARY:OverDrive vs Solo
-UID:cs-go-1882372@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: Asian Champions League - Challenger season 1 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/acl
 DURATION:PT2H
 DTSTART:20270102T050000Z
@@ -3656,18 +3649,18 @@ SUMMARY:Quarterfinal 1: CW vs AVG
 UID:cs-go-1900161@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: Kagendra: 3 | TNT Tropang Alab: 1\nStream: https://www.twitch.tv/hok_esports
-DTEND:20261230T093542Z
-DTSTART:20261230T074956Z
-SUMMARY:Decider Match: KAG vs TNT Tropang Alab
-UID:kog-1904278@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: CBLOL - Cup 2027\nMatch Type: Best Of\nStream: https://twitch.tv/cblol
 DURATION:PT2H
 DTSTART:20270123T170000Z
 SUMMARY:KBM vs PNG
 UID:league-of-legends-1900956@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: Kagendra: 3 | TNT Tropang Alab: 1\nStream: https://www.twitch.tv/hok_esports
+DTEND:20261230T093542Z
+DTSTART:20261230T074956Z
+SUMMARY:Decider Match: KAG vs TNT Tropang Alab
+UID:kog-1904278@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
@@ -5994,9 +5987,9 @@ SUMMARY:Z10 vs Troll Division
 UID:dota-2-1885050@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
+DESCRIPTION:🔴 LIVE NOW\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
 DURATION:PT2H
-DTSTART:20261231T121000Z
+DTSTART:20261231T122259Z
 SUMMARY:Round 16 match 2: BTR vs Team Stallions
 UID:kog-1906375@tournamentics
 END:VEVENT

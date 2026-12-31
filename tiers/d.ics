@@ -709,13 +709,6 @@ SUMMARY:Winners match: LVG vs MSTAR
 UID:cs-go-1865907@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team OverDrive: 1 | Team Solo: 2\nStream: https://www.twitch.tv/betboom_sb_cs
-DTEND:20261221T142149Z
-DTSTART:20261221T122010Z
-SUMMARY:OverDrive vs Solo
-UID:cs-go-1882372@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nResult: Mix5: 0 | BALU TEAM: 2\nStream: No official stream linked
 DTEND:20261226T104500Z
 DTSTART:20261226T090000Z
@@ -735,6 +728,13 @@ DURATION:PT2H
 DTSTART:20270107T060000Z
 SUMMARY:LIT vs SRP
 UID:valorant-1906318@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: https://kick.com/eplcs_en
+DURATION:PT2H
+DTSTART:20270108T090000Z
+SUMMARY:Decider match: TBD vs TBD
+UID:cs-go-1903155@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: CCT Europe - Contenders #12 2026\nMatch Type: Best Of\nResult: Haze: 1 | DNK: 2\nStream: https://kick.com/cct_cs3
@@ -1337,13 +1337,6 @@ DTEND:20261227T202532Z
 DTSTART:20261227T180444Z
 SUMMARY:Legends Gaming vs V
 UID:dota-2-1896214@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: https://kick.com/eplcs_en
-DURATION:PT2H
-DTSTART:20270108T090000Z
-SUMMARY:Decider match: TBD vs TBD
-UID:cs-go-1903155@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 0 | Team Synapse: 2\nStream: https://kick.com/epc_en
