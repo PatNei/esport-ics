@@ -223,7 +223,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (41)</summary>
+<summary>Teams (40)</summary>
 
 - [4Pirates](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/4pirates.ics)
 - [Avice Team](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/avice-team-dota-2.ics)
@@ -242,7 +242,6 @@ Subscribe to every match across all games:
 - [Legends Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/legends-gaming.ics)
 - [LEGION](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/legion-dota-2.ics)
 - [Level UP](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/level-up.ics)
-- [Lizok_ssk Team](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/lizok-ssk-team.ics)
 - [MODUS](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/modus.ics)
 - [Monaspa](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/monaspa.ics)
 - [Natus Vincere](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/natus-vincere.ics)
