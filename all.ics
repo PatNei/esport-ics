@@ -2182,7 +2182,7 @@ BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
 DURATION:PT2H
 DTSTART:20270107T090000Z
-SUMMARY:Quarterfinal 1: RORA vs TBD
+SUMMARY:Quarterfinal 1: RORA vs BTR
 UID:kog-1906382@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -2655,8 +2655,8 @@ SUMMARY:Upper Bracket Quarterfinal 2: TBD vs TBD
 UID:mlbb-1875427@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nResult: Unknown Team: 2 | Unknown Team: 1\nStream: https://www.twitch.tv/wardiii
+DTEND:20261231T141606Z
 DTSTART:20261231T133403Z
 SUMMARY:ByuN vs Zoun
 UID:starcraft-2-1883238@tournamentics
@@ -4174,9 +4174,9 @@ SUMMARY:OAS vs Original Gaming
 UID:valorant-1906311@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
+DESCRIPTION:🔴 LIVE NOW\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
 DURATION:PT2H
-DTSTART:20261231T144000Z
+DTSTART:20261231T142123Z
 SUMMARY:ByuN vs Percival
 UID:starcraft-2-1883235@tournamentics
 END:VEVENT
@@ -5952,8 +5952,8 @@ SUMMARY:Z10 vs Troll Division
 UID:dota-2-1885050@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: Bigetron by Vitality: 4 | Team Stallions: 0\nStream: https://www.twitch.tv/hok_esports
+DTEND:20261231T142145Z
 DTSTART:20261231T122259Z
 SUMMARY:Round 16 match 2: BTR vs Team Stallions
 UID:kog-1906375@tournamentics

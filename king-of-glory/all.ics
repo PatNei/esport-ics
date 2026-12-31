@@ -544,7 +544,7 @@ BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
 DURATION:PT2H
 DTSTART:20270107T090000Z
-SUMMARY:Quarterfinal 1: RORA vs TBD
+SUMMARY:Quarterfinal 1: RORA vs BTR
 UID:kog-1906382@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -1220,8 +1220,8 @@ SUMMARY:LTG vs DMG
 UID:kog-1898915@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: Bigetron by Vitality: 4 | Team Stallions: 0\nStream: https://www.twitch.tv/hok_esports
+DTEND:20261231T142145Z
 DTSTART:20261231T122259Z
 SUMMARY:Round 16 match 2: BTR vs Team Stallions
 UID:kog-1906375@tournamentics
