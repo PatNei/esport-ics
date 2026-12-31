@@ -597,7 +597,7 @@ SUMMARY:P- vs V
 UID:dota-2-1885049@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: No official stream linked
+DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
 DURATION:PT2H
 DTSTART:20261231T132000Z
 SUMMARY:Nicoract vs Shameless
@@ -1724,8 +1724,8 @@ SUMMARY:BYG vs JA
 UID:kog-1898903@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nResult: Qing Jiu Club: 3 | DRG TCG: 2\nStream: https://www.twitch.tv/hok_esports_kpl
+DTEND:20261231T115614Z
 DTSTART:20261231T093617Z
 SUMMARY:Q9 vs DRG
 UID:kog-1878586@tournamentics
@@ -2196,7 +2196,7 @@ BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
 DURATION:PT2H
 DTSTART:20270107T090000Z
-SUMMARY:Quarterfinal 1: TBD vs TBD
+SUMMARY:Quarterfinal 1: RORA vs TBD
 UID:kog-1906382@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -2466,8 +2466,8 @@ SUMMARY:Decider Match:  SickNess vs Replicant
 UID:starcraft-2-1897438@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: Aurora Gaming: 4 | Influence Rage: 1\nStream: https://www.twitch.tv/hok_esports
+DTEND:20261231T113934Z
 DTSTART:20261231T092044Z
 SUMMARY:Round 16 match 1: RORA vs INF
 UID:kog-1906370@tournamentics
@@ -3453,7 +3453,7 @@ SUMMARY:Grand Final: TBD vs TBD
 UID:valorant-1885088@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: No official stream linked
+DESCRIPTION:⏳ UPCOMING\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/wardiii
 DURATION:PT2H
 DTSTART:20261231T120000Z
 SUMMARY:Zoun vs Shameless
@@ -4942,13 +4942,6 @@ DURATION:PT2H
 DTSTART:20270121T130000Z
 SUMMARY:Mid Bracket Quarterfinal 2: TBD vs TBD
 UID:valorant-1885017@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Season 11 2026\nMatch Type: Best Of\nResult: Glitch Agency: 1 | NAVI Junior: 2\nStream: https://kick.com/eplcs_en
-DTEND:20261221T152141Z
-DTSTART:20261221T114936Z
-SUMMARY:Semifinal 2: GLT vs NAVI.J
-UID:cs-go-1856468@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: CBLOL - Cup 2027\nMatch Type: Best Of\nStream: https://twitch.tv/cblol
