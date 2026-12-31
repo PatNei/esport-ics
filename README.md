@@ -59,7 +59,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (85)</summary>
+<summary>Teams (84)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [1113](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/1113.ics)
@@ -78,7 +78,6 @@ Subscribe to every match across all games:
 - [DNK](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/dnk.ics)
 - [DQZS](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/dqzs.ics)
 - [Elimai Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/elimai-esports.ics)
-- [ENCELADE](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/encelade.ics)
 - [Esport Academy Copenhagen](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/esport-academy-copenhagen.ics)
 - [FAKEDOI](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fakedoi.ics)
 - [Fire Flux Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fire-flux-esports-cs-go.ics)

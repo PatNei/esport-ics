@@ -807,11 +807,11 @@ SUMMARY:Lower Bracket Final: PRO vs TS
 UID:mlbb-1892214@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: CCT Europe - Contenders #12 2026\nMatch Type: Best Of\nResult: DNK: 2 | ENCELADE: 1\nStream: https://kick.com/cct_cs3
-DTEND:20261221T221428Z
-DTSTART:20261221T190836Z
-SUMMARY:Lower Bracket Final: DNK vs ENCELADE
-UID:cs-go-1873599@tournamentics
+DESCRIPTION:⏳ UPCOMING\nGame: Rainbow 6 Siege\nTournament: Six Invitational - China Last Chance Qualifier 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/rainbow6
+DURATION:PT2H
+DTSTART:20270110T120000Z
+SUMMARY:Grand Final: TBD vs TBD
+UID:r6-siege-1887930@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: 3D!+Pomi Series - Winter 2026\nMatch Type: Best Of\nResult: Unknown Team: 3 | Unknown Team: 0\nStream: https://www.twitch.tv/pomikpomik2000
@@ -840,13 +840,6 @@ DTEND:20261225T132139Z
 DTSTART:20261225T121332Z
 SUMMARY:Upper Bracket Quarterfinal 1: LEV vs OC
 UID:r6-siege-1887919@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Rainbow 6 Siege\nTournament: Six Invitational - China Last Chance Qualifier 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/rainbow6
-DURATION:PT2H
-DTSTART:20270110T120000Z
-SUMMARY:Grand Final: TBD vs TBD
-UID:r6-siege-1887930@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: CyberClash - Season 3 2026\nMatch Type: Best Of\nResult: Young27: 1 | LUNTIKI: 2\nStream: https://www.twitch.tv/epl_pro
