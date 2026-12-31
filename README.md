@@ -59,7 +59,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (88)</summary>
+<summary>Teams (86)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [1113](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/1113.ics)
@@ -81,7 +81,6 @@ Subscribe to every match across all games:
 - [ENCELADE](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/encelade.ics)
 - [Esport Academy Copenhagen](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/esport-academy-copenhagen.ics)
 - [FAKEDOI](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fakedoi.ics)
-- [FarmVille](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/farmville.ics)
 - [Fire Flux Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fire-flux-esports-cs-go.ics)
 - [fnatic](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fnatic-cs-go.ics)
 - [Fortress](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fortress.ics)
@@ -99,7 +98,6 @@ Subscribe to every match across all games:
 - [LUNTIKI](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/luntiki.ics)
 - [Lynn Vision](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/lynn-vision.ics)
 - [madlikewizards](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/madlikewizards.ics)
-- [Marsborne](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/marsborne.ics)
 - [Mix5](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/mix5.ics)
 - [Morningstar](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/morningstar.ics)
 - [Movistar KOI](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/movistar-riders-cs-go.ics)
