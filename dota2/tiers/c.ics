@@ -156,18 +156,18 @@ SUMMARY:LYNX vs HULIGANI
 UID:dota-2-1876584@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: MODUS: 2 | Legends Gaming: 1\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261221T142603Z
-DTSTART:20261221T110048Z
-SUMMARY:MODUS vs Legends Gaming
-UID:dota-2-1872347@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: V: 0 | Yellow Submarine: 2\nStream: https://kick.com/epldota_en2
 DTEND:20261225T145403Z
 DTSTART:20261225T130312Z
 SUMMARY:Lower Bracket Round 1 Match 1: V vs YeS
 UID:dota-2-1876609@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Yellow Submarine: 2 | RISE: 0\nStream: https://kick.com/epldota_en2
+DTEND:20261227T152304Z
+DTSTART:20261227T130537Z
+SUMMARY:Lower Bracket Semifinal : YeS vs RISE
+UID:dota-2-1876613@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Froglings: 2 | CyberHero: 1\nStream: https://kick.com/epldota_en2
@@ -182,13 +182,6 @@ DTEND:20261224T205557Z
 DTSTART:20261224T190348Z
 SUMMARY:Upper Bracket Quarterfinals 4: Na`Vi vs CH
 UID:dota-2-1876606@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Yellow Submarine: 2 | RISE: 0\nStream: https://kick.com/epldota_en2
-DTEND:20261227T152304Z
-DTSTART:20261227T130537Z
-SUMMARY:Lower Bracket Semifinal : YeS vs RISE
-UID:dota-2-1876613@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: RISE: 2 | V: 0\nStream: https://kick.com/epldota_en2
