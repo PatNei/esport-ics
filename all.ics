@@ -807,13 +807,6 @@ SUMMARY:Mid Bracket Round 1 match 4: TBD vs TBD
 UID:valorant-1885013@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: Punto Gamers Cup - Season 2 2026\nMatch Type: Best Of\nResult: ShindeN: 2 | 9z: 1\nStream: https://www.twitch.tv/puntogamers_
-DTEND:20261221T014555Z
-DTSTART:20261220T230802Z
-SUMMARY:Grand Final: SHIN vs 9z
-UID:cs-go-1871774@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: CBLOL - Cup 2027\nMatch Type: Best Of\nStream: https://twitch.tv/cblol
 DURATION:PT2H
 DTSTART:20270124T170000Z
@@ -821,18 +814,18 @@ SUMMARY:PNG vs FXW7
 UID:league-of-legends-1900961@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Level UP: 1 | ggsel: 2\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261223T144135Z
-DTSTART:20261223T115549Z
-SUMMARY:LVLUP vs GGS
-UID:dota-2-1872355@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
 DURATION:PT2H
 DTSTART:20270125T120000Z
 SUMMARY:XLT vs SYG
 UID:kog-1898939@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Level UP: 1 | ggsel: 2\nStream: https://www.twitch.tv/cisdota2
+DTEND:20261223T144135Z
+DTSTART:20261223T115549Z
+SUMMARY:LVLUP vs GGS
+UID:dota-2-1872355@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
@@ -5945,18 +5938,18 @@ SUMMARY:TOR vs FAZE.V
 UID:cod-mw-1845258@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Bad Beavers: 2 | The Chosen Few: 1\nStream: https://kick.com/united21_en
-DTEND:20261221T121930Z
-DTSTART:20261221T091516Z
-SUMMARY:Upper Bracket Round 1 match 1: BBV vs TCF
-UID:cs-go-1885227@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: LG UltraGear Cup - 2026\nMatch Type: Best Of\nResult: DEPO: 0 | Young27: 2\nStream: https://kick.com/analyticvictor
 DTEND:20261223T110103Z
 DTSTART:20261223T084903Z
 SUMMARY:Winners' Match: DEPO vs Y27
 UID:cs-go-1885400@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Bad Beavers: 2 | The Chosen Few: 1\nStream: https://kick.com/united21_en
+DTEND:20261221T121930Z
+DTSTART:20261221T091516Z
+SUMMARY:Upper Bracket Round 1 match 1: BBV vs TCF
+UID:cs-go-1885227@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: LEC - Winter 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/lec
