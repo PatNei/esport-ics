@@ -23,13 +23,6 @@ SUMMARY:YeS vs 7Hope eSports
 UID:dota-2-1872348@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 2 | ggsel: 0\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261225T095440Z
-DTSTART:20261225T082146Z
-SUMMARY:TS.A vs GGS
-UID:dota-2-1872362@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Yellow Submarine: 3 | Zero Tenacity: 2\nStream: https://www.twitch.tv/cisdota2
 DTEND:20261229T220450Z
 DTSTART:20261229T160200Z
@@ -170,18 +163,18 @@ SUMMARY:Mnsp vs 4P
 UID:dota-2-1872350@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Monaspa: 2 | Level UP: 0\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261221T095015Z
-DTSTART:20261221T081058Z
-SUMMARY:Mnsp vs LVLUP
-UID:dota-2-1872346@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | Monaspa: 0\nStream: https://www.twitch.tv/cisdota2
 DTEND:20261225T210713Z
 DTSTART:20261225T194834Z
 SUMMARY:Z10 vs Mnsp
 UID:dota-2-1872333@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 1 | 4Pirates: 2\nStream: https://www.twitch.tv/cisdota2
+DTEND:20261224T115234Z
+DTSTART:20261224T080354Z
+SUMMARY:TS.A vs 4P
+UID:dota-2-1872358@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Legends Gaming: 2 | ggsel: 0\nStream: https://www.twitch.tv/cisdota2
@@ -212,10 +205,10 @@ SUMMARY:Upper bracket quarterfinal 2: YeS vs 4P
 UID:dota-2-1872368@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 1 | 4Pirates: 2\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261224T115234Z
-DTSTART:20261224T080354Z
-SUMMARY:TS.A vs 4P
-UID:dota-2-1872358@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 2 | ggsel: 0\nStream: https://www.twitch.tv/cisdota2
+DTEND:20261225T095440Z
+DTSTART:20261225T082146Z
+SUMMARY:TS.A vs GGS
+UID:dota-2-1872362@tournamentics
 END:VEVENT
 END:VCALENDAR
