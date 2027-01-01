@@ -1241,13 +1241,6 @@ SUMMARY:Semifinal 2: TBD vs TBD
 UID:cs-go-1900166@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team OverDrive: 0 | Team Shadowkek: 2\nStream: https://www.twitch.tv/betboom_sb_cs
-DTEND:20261222T183759Z
-DTSTART:20261222T161740Z
-SUMMARY:Upper Bracket Quarterfinal 2: OverDrive vs Shadowkek
-UID:cs-go-1882377@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Stariy Bog Club: 2 | Stray Club: 0\nStream: https://www.twitch.tv/winlinestarseries
 DTEND:20261222T222038Z
 DTSTART:20261222T201434Z
@@ -1381,13 +1374,6 @@ SUMMARY:TS.A vs ECP
 UID:dota-2-1903546@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: 1win Streamers League - #4 2026\nMatch Type: Best Of\nResult: gpk Team: 0 | Stray Team: 3\nStream: https://www.twitch.tv/1win_dota_ru
-DTEND:20261222T191931Z
-DTSTART:20261222T162902Z
-SUMMARY:Grand Final: gpk Team vs Stray
-UID:dota-2-1882311@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: 3D!+Pomi Series - Winter 2026\nMatch Type: Best Of\nResult: Unknown Team: 1 | Unknown Team: 3\nStream: https://www.twitch.tv/3dclanru
 DTEND:20261230T183311Z
 DTSTART:20261230T180151Z
@@ -1507,18 +1493,18 @@ SUMMARY:ZZ vs KRY
 UID:valorant-1906333@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: LG UltraGear Cup - 2026\nMatch Type: Best Of\nResult: LUNTIKI: 1 | Elimai Esports: 0\nStream: https://www.twitch.tv/flubytv
-DTEND:20261223T071016Z
-DTSTART:20261223T063002Z
-SUMMARY:LUN vs ELI
-UID:cs-go-1885393@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Mobile Legends: Bang Bang\nTournament: EPL World Series - Southeast Asia season 1 2026\nMatch Type: Best Of\nResult: Mythic SEAL: 2 | Valee Thai Esports: 0\nStream: https://www.youtube.com/@euproleague/live
 DTEND:20261223T103000Z
 DTSTART:20261223T091500Z
 SUMMARY:Mythic SEAL vs VTE
 UID:mlbb-1892186@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: LG UltraGear Cup - 2026\nMatch Type: Best Of\nResult: LUNTIKI: 1 | Elimai Esports: 0\nStream: https://www.twitch.tv/flubytv
+DTEND:20261223T071016Z
+DTSTART:20261223T063002Z
+SUMMARY:LUN vs ELI
+UID:cs-go-1885393@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: GLuck Community RAVE - 2026\nMatch Type: Best Of\nResult: VP.Prodigy: 1 | APG: 2\nStream: https://www.twitch.tv/gluck_esports

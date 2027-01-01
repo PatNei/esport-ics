@@ -218,7 +218,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (39)</summary>
+<summary>Teams (37)</summary>
 
 - [4Pirates](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/4pirates.ics)
 - [Cloud Rising](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/cloud-rising.ics)
@@ -229,7 +229,6 @@ Subscribe to every match across all games:
 - [Froglings](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/froglings.ics)
 - [ggsel](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/ggsel.ics)
 - [GPK Club](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/gpk-club.ics)
-- [gpk Team](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/gpk-team-dota-2.ics)
 - [Inner Circle x Insanity](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/inner-circle.ics)
 - [Kalmychata](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/kalmychata.ics)
 - [Koma Club](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/koma-club.ics)
@@ -249,7 +248,6 @@ Subscribe to every match across all games:
 - [Spirit Academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/spirit-academy-dota-2.ics)
 - [Stariy Bog Club](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/stariy-bog-club.ics)
 - [Stray Club](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/stray-club.ics)
-- [Stray Team](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/stray-team.ics)
 - [Team Lynx](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/team-lynx.ics)
 - [Team Resilience](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/team-resilience.ics)
 - [Team Synapse](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/team-synapse.ics)
