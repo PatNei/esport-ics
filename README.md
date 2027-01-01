@@ -218,10 +218,9 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (40)</summary>
+<summary>Teams (39)</summary>
 
 - [4Pirates](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/4pirates.ics)
-- [Avice Team](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/avice-team-dota-2.ics)
 - [Cloud Rising](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/cloud-rising.ics)
 - [Cooman Club](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/cooman-club.ics)
 - [CyberHero](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/cyberhero.ics)
