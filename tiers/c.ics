@@ -254,13 +254,6 @@ SUMMARY:WLT vs BYG
 UID:kog-1898937@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | Level UP: 0\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261222T172932Z
-DTSTART:20261222T160523Z
-SUMMARY:Z10 vs LVLUP
-UID:dota-2-1872353@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270104T180000Z
@@ -270,16 +263,16 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
 DURATION:PT2H
-DTSTART:20270124T060000Z
-SUMMARY:JA vs Invictus Gaming
-UID:kog-1898934@tournamentics
+DTSTART:20270322T120000Z
+SUMMARY:TBD vs TBD
+UID:kog-1906133@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
 DURATION:PT2H
-DTSTART:20270322T120000Z
-SUMMARY:TBD vs TBD
-UID:kog-1906133@tournamentics
+DTSTART:20270124T060000Z
+SUMMARY:JA vs Invictus Gaming
+UID:kog-1898934@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:❌ CANCELED\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs

@@ -576,13 +576,6 @@ SUMMARY:Grand Final: GPK Club vs Daxak Club
 UID:dota-2-1894335@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: potn9ki: 2 | V: 1\nStream: https://kick.com/epc_en
-DTEND:20261222T184929Z
-DTSTART:20261222T160249Z
-SUMMARY:P- vs V
-UID:dota-2-1885049@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nResult: Unknown Team: 1 | Unknown Team: 2\nStream: https://www.twitch.tv/wardiii
 DTEND:20261231T132958Z
 DTSTART:20261231T125429Z
@@ -742,13 +735,6 @@ DTEND:20261226T141814Z
 DTSTART:20261226T112315Z
 SUMMARY:Lower bracket semifinal: TEN vs BRU
 UID:kog-1872468@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: NS Club: 2 | Rostik999 Club: 1\nStream: https://www.twitch.tv/winlinestarseries
-DTEND:20261222T193313Z
-DTSTART:20261222T160639Z
-SUMMARY:NS Club vs Rostik999 Club
-UID:dota-2-1885175@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: Asia Pacific Predator League - 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/predatorgaming_ph_a
@@ -1822,13 +1808,6 @@ SUMMARY:WLT vs BYG
 UID:kog-1898937@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | Level UP: 0\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261222T172932Z
-DTSTART:20261222T160523Z
-SUMMARY:Z10 vs LVLUP
-UID:dota-2-1872353@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Stage 2 Minor 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
 DURATION:PT2H
 DTSTART:20270109T220000Z
@@ -2646,13 +2625,6 @@ DTEND:20261226T180220Z
 DTSTART:20261226T172112Z
 SUMMARY:vaxxxooro vs themoOsician
 UID:starcraft-2-1897426@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Valorant\nTournament: TESFED Turkish Cup - 2026\nMatch Type: Best Of\nResult: BBL Esports: 2 | Eternal Fire: 3\nStream: https://www.twitch.tv/tesfed
-DTEND:20261222T200421Z
-DTSTART:20261222T151128Z
-SUMMARY:Lower Bracket Final: BBL vs EF
-UID:valorant-1874463@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Major 1 Qualifiers 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
@@ -5154,18 +5126,18 @@ SUMMARY:FXW7 vs KBM
 UID:league-of-legends-1900964@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team Aunkere: 2 | Team Shadowkek: 1\nStream: https://www.twitch.tv/betboom_sb_cs
-DTEND:20261224T174205Z
-DTSTART:20261224T151744Z
-SUMMARY:Upper Bracket Final: AUNK vs Shadowkek
-UID:cs-go-1882380@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 1 | 4Pirates: 2\nStream: https://www.twitch.tv/cisdota2
 DTEND:20261224T115234Z
 DTSTART:20261224T080354Z
 SUMMARY:TS.A vs 4P
 UID:dota-2-1872358@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team Aunkere: 2 | Team Shadowkek: 1\nStream: https://www.twitch.tv/betboom_sb_cs
+DTEND:20261224T174205Z
+DTSTART:20261224T151744Z
+SUMMARY:Upper Bracket Final: AUNK vs Shadowkek
+UID:cs-go-1882380@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nResult: 5star: 2 | Wept Xyloid Melancholy: 0\nStream: https://www.twitch.tv/vanfantv
