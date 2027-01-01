@@ -1612,13 +1612,6 @@ SUMMARY:NS Club vs Daxak Club
 UID:dota-2-1885177@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Mobile Legends: Bang Bang\nTournament: EPL World Series - Southeast Asia season 1 2026\nMatch Type: Best Of\nResult: Martial Mayhem TM: 0 | PRO Esports: 2\nStream: https://www.youtube.com/@euproleague/live
-DTEND:20261222T074500Z
-DTSTART:20261222T063000Z
-SUMMARY:MMTM vs PRO
-UID:mlbb-1892180@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: GLuck Community RAVE - 2026\nMatch Type: Best Of\nResult: RCSF x crazytime: 0 | APG: 2\nStream: No official stream linked
 DTEND:20261226T142437Z
 DTSTART:20261226T112442Z
@@ -1626,18 +1619,18 @@ SUMMARY:Quarterfinal 4: RCSF x crazytime vs APG
 UID:cs-go-1896951@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: NS Club: 2 | Koma Club: 0\nStream: https://www.twitch.tv/winlinestarseries
-DTEND:20261222T150732Z
-DTSTART:20261222T130503Z
-SUMMARY:NS Club vs KC
-UID:dota-2-1885174@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: potn9ki: 0 | Spirit Academy: 2\nStream: https://kick.com/epc_en
 DTEND:20261227T105559Z
 DTSTART:20261227T090625Z
 SUMMARY:P- vs TS.A
 UID:dota-2-1896205@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: NS Club: 2 | Koma Club: 0\nStream: https://www.twitch.tv/winlinestarseries
+DTEND:20261222T150732Z
+DTSTART:20261222T130503Z
+SUMMARY:NS Club vs KC
+UID:dota-2-1885174@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team Aunkere: 2 | Team Shadowkek: 3\nStream: https://www.twitch.tv/betboom_sb_cs
