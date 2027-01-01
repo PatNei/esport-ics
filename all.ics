@@ -3075,11 +3075,11 @@ SUMMARY:TBD vs TBD
 UID:mlbb-1875403@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nResult: Unknown Team: 2 | Unknown Team: 0\nStream: https://www.twitch.tv/wardiii
-DTEND:20261222T140620Z
-DTSTART:20261222T135315Z
-SUMMARY:SKillous vs MilkiCow
-UID:starcraft-2-1883214@tournamentics
+DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
+DURATION:PT2H
+DTSTART:20270108T090000Z
+SUMMARY:WZ vs SYG
+UID:kog-1898900@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: Nongshim RedForce: 1 | Bigetron by Vitality: 3\nStream: https://www.youtube.com/watch?v=kxERKnxflWs
@@ -3103,11 +3103,11 @@ SUMMARY:P- vs Troll Division
 UID:dota-2-1903525@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
+DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - China Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorantesports_cn
 DURATION:PT2H
-DTSTART:20270108T090000Z
-SUMMARY:WZ vs SYG
-UID:kog-1898900@tournamentics
+DTSTART:20270114T120000Z
+SUMMARY:Upper Bracket Round 1 match 2: DRG vs AT
+UID:valorant-1903028@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: 3D!+Pomi Series - Winter 2026\nMatch Type: Best Of\nResult: Unknown Team: 2 | Unknown Team: 0\nStream: https://www.twitch.tv/3dclanru
@@ -3115,13 +3115,6 @@ DTEND:20261226T172141Z
 DTSTART:20261226T170201Z
 SUMMARY:Shameless vs iosup
 UID:starcraft-2-1897425@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - China Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorantesports_cn
-DURATION:PT2H
-DTSTART:20270114T120000Z
-SUMMARY:Upper Bracket Round 1 match 2: DRG vs AT
-UID:valorant-1903028@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
