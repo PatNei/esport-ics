@@ -289,18 +289,18 @@ SUMMARY:TBD vs TBD
 UID:kog-1906133@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Monaspa: 2 | 4Pirates: 0\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261222T100614Z
-DTSTART:20261222T081415Z
-SUMMARY:Mnsp vs 4P
-UID:dota-2-1872350@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:❌ CANCELED\nGame: Counter-Strike\nTournament: RES Showdown - South America season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270103T000000Z
 SUMMARY:paiN vs tt
 UID:cs-go-1900153@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
+DURATION:PT2H
+DTSTART:20270309T120000Z
+SUMMARY:TBD vs TBD
+UID:kog-1906107@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
@@ -315,13 +315,6 @@ DURATION:PT2H
 DTSTART:20270102T150000Z
 SUMMARY:Quarterfinal 1: DEN vs FAKEDOI
 UID:cs-go-1900150@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
-DURATION:PT2H
-DTSTART:20270309T120000Z
-SUMMARY:TBD vs TBD
-UID:kog-1906107@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187

@@ -2,6 +2,13 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | Monaspa: 0\nStream: https://www.twitch.tv/cisdota2
+DTEND:20261225T210713Z
+DTSTART:20261225T194834Z
+SUMMARY:Z10 vs Mnsp
+UID:dota-2-1872333@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Monaspa: 2 | 4Pirates: 0\nStream: https://www.twitch.tv/cisdota2
 DTEND:20261227T170335Z
 DTSTART:20261227T143558Z
@@ -21,19 +28,5 @@ DTEND:20261228T134231Z
 DTSTART:20261228T120235Z
 SUMMARY:Lower bracket quarterfinal 1: MODUS vs Mnsp
 UID:dota-2-1872376@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | Monaspa: 0\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261225T210713Z
-DTSTART:20261225T194834Z
-SUMMARY:Z10 vs Mnsp
-UID:dota-2-1872333@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Monaspa: 2 | 4Pirates: 0\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261222T100614Z
-DTSTART:20261222T081415Z
-SUMMARY:Mnsp vs 4P
-UID:dota-2-1872350@tournamentics
 END:VEVENT
 END:VCALENDAR
