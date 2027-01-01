@@ -590,11 +590,11 @@ SUMMARY:Grand Final: TBD vs TBD
 UID:cs-go-1900167@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team Solo: 1 | Team Aunkere: 2\nStream: https://www.twitch.tv/betboom_sb_cs
-DTEND:20261222T203135Z
-DTSTART:20261222T182108Z
-SUMMARY:Upper Bracket Semifinal 1: Solo vs AUNK
-UID:cs-go-1882378@tournamentics
+DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: Asia Pacific Predator League - 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/predatorgaming_ph_a
+DURATION:PT2H
+DTSTART:20270107T050000Z
+SUMMARY:BON vs IGNITE
+UID:valorant-1906332@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: GPK Club: 2 | Recrent Club: 0\nStream: https://www.twitch.tv/winlinestarseries
@@ -611,11 +611,11 @@ SUMMARY:Quarterfinal 3: TYLOO vs madlikewizards
 UID:cs-go-1900164@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: Asia Pacific Predator League - 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/predatorgaming_ph_a
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
 DURATION:PT2H
-DTSTART:20270107T050000Z
-SUMMARY:BON vs IGNITE
-UID:valorant-1906332@tournamentics
+DTSTART:20270107T113000Z
+SUMMARY:Winners match: South Park vs EAC
+UID:cs-go-1903158@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nResult: Mix5: 0 | BALU TEAM: 2\nStream: No official stream linked
@@ -1332,13 +1332,6 @@ SUMMARY:Upper bracket semifinal 1: TBD vs TBD
 UID:cs-go-1905085@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: No official stream linked
-DURATION:PT2H
-DTSTART:20270107T113000Z
-SUMMARY:Winners match: South Park vs EAC
-UID:cs-go-1903158@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: https://kick.com/eplcs_en
 DURATION:PT2H
 DTSTART:20270110T113000Z
@@ -1703,11 +1696,11 @@ SUMMARY:Upper Bracket Quarterfinal 2: 4AM vs LGD
 UID:r6-siege-1887920@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 2 | Pandilo Brothers: 0\nStream: https://kick.com/epc_en
-DTEND:20261222T205122Z
-DTSTART:20261222T184905Z
-SUMMARY:TS.A vs Pandilo Brothers
-UID:dota-2-1885033@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: CyberClash - Season 3 2026\nMatch Type: Best Of\nResult: LUNTIKI: 2 | Team Nemesis: 0\nStream: https://www.twitch.tv/epl_pro
+DTEND:20261227T153216Z
+DTSTART:20261227T130918Z
+SUMMARY:Lower bracket final: LUN vs NEM
+UID:cs-go-1884279@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: CyberClash - Season 3 2026\nMatch Type: Best Of\nResult: Team Nemesis: 0 | Young27: 2\nStream: https://www.twitch.tv/epl_pro
@@ -1724,13 +1717,6 @@ SUMMARY:Mythic SEAL vs MMTM
 UID:mlbb-1892201@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: CyberClash - Season 3 2026\nMatch Type: Best Of\nResult: LUNTIKI: 2 | Team Nemesis: 0\nStream: https://www.twitch.tv/epl_pro
-DTEND:20261227T153216Z
-DTSTART:20261227T130918Z
-SUMMARY:Lower bracket final: LUN vs NEM
-UID:cs-go-1884279@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: 3D!+Pomi Series - Winter 2026\nMatch Type: Best Of\nResult: Unknown Team: 2 | Unknown Team: 0\nStream: https://www.twitch.tv/3dclanru
 DTEND:20261227T143311Z
 DTSTART:20261227T140309Z
@@ -1738,18 +1724,18 @@ SUMMARY:Winners match: DefMars vs youngYakov
 UID:starcraft-2-1897431@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Passion Academy: 0 | Esport Academy Copenhagen: 2\nStream: https://kick.com/united21_en
-DTEND:20261223T163927Z
-DTSTART:20261223T151305Z
-SUMMARY:Upper Bracket Semifinal 2: PSN.A vs EAC
-UID:cs-go-1885232@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: 3D!+Pomi Series - Winter 2026\nMatch Type: Best Of\nResult: Unknown Team: 2 | Unknown Team: 0\nStream: https://www.twitch.tv/3dclanru
 DTEND:20261227T160957Z
 DTSTART:20261227T154627Z
 SUMMARY:GgMaChine vs Replicant
 UID:starcraft-2-1897434@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Passion Academy: 0 | Esport Academy Copenhagen: 2\nStream: https://kick.com/united21_en
+DTEND:20261223T163927Z
+DTSTART:20261223T151305Z
+SUMMARY:Upper Bracket Semifinal 2: PSN.A vs EAC
+UID:cs-go-1885232@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: KOMANDA: 2 | Esport Academy Copenhagen: 1\nStream: https://kick.com/united21_en
