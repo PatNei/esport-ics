@@ -2,13 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Yellow Submarine: 2 | Zero Tenacity: 0\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261228T195337Z
-DTSTART:20261228T180403Z
-SUMMARY:Upper bracket final: YeS vs Z10
-UID:dota-2-1872381@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Yellow Submarine: 2 | Spirit Academy: 0\nStream: https://www.twitch.tv/cisdota2
 DTEND:20261222T151958Z
 DTSTART:20261222T130543Z
@@ -86,10 +79,10 @@ SUMMARY:Lower Bracket Final : LEGION vs YeS
 UID:dota-2-1876615@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Yellow Submarine: 2 | Spirit Academy: 0\nStream: https://kick.com/epldota_en2
-DTEND:20261222T121530Z
-DTSTART:20261222T101605Z
-SUMMARY:YeS vs TS.A
-UID:dota-2-1876598@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Yellow Submarine: 2 | Zero Tenacity: 0\nStream: https://www.twitch.tv/cisdota2
+DTEND:20261228T195337Z
+DTSTART:20261228T180403Z
+SUMMARY:Upper bracket final: YeS vs Z10
+UID:dota-2-1872381@tournamentics
 END:VEVENT
 END:VCALENDAR
