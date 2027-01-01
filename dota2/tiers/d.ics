@@ -268,13 +268,6 @@ SUMMARY:Lower Bracket Final : Daxak Club vs NS Club
 UID:dota-2-1894334@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: Eclipse: 1 | V: 2\nStream: https://kick.com/epc_en
-DTEND:20261222T154551Z
-DTSTART:20261222T121258Z
-SUMMARY:ECP vs V
-UID:dota-2-1885048@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | potn9ki: 1\nStream: https://www.twitch.tv/epc_ru
 DTEND:20261224T120319Z
 DTSTART:20261224T093235Z
@@ -296,18 +289,18 @@ SUMMARY:Lower Bracket Quarterfinals 2: Rostik999 Club vs NS Club
 UID:dota-2-1894331@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: 1win Streamers League - #4 2026\nMatch Type: Best Of\nResult: gpk Team: 0 | Stray Team: 3\nStream: https://www.twitch.tv/1win_dota_ru
-DTEND:20261222T191931Z
-DTSTART:20261222T162902Z
-SUMMARY:Grand Final: gpk Team vs Stray
-UID:dota-2-1882311@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
 DURATION:PT2H
 DTSTART:20270106T150000Z
 SUMMARY:TS.A vs ECP
 UID:dota-2-1903546@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: 1win Streamers League - #4 2026\nMatch Type: Best Of\nResult: gpk Team: 0 | Stray Team: 3\nStream: https://www.twitch.tv/1win_dota_ru
+DTEND:20261222T191931Z
+DTSTART:20261222T162902Z
+SUMMARY:Grand Final: gpk Team vs Stray
+UID:dota-2-1882311@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: Pandilo Brothers: 0 | Troll Division: 2\nStream: https://kick.com/epc_en

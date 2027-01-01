@@ -1136,13 +1136,6 @@ SUMMARY:Lower Bracket Final : Daxak Club vs NS Club
 UID:dota-2-1894334@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: Eclipse: 1 | V: 2\nStream: https://kick.com/epc_en
-DTEND:20261222T154551Z
-DTSTART:20261222T121258Z
-SUMMARY:ECP vs V
-UID:dota-2-1885048@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Major 1 Qualifiers 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
 DURATION:PT2H
 DTSTART:20270207T203000Z
@@ -1514,9 +1507,9 @@ SUMMARY:VTE vs PRO
 UID:mlbb-1892194@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
+DESCRIPTION:🔴 LIVE NOW\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
 DURATION:PT2H
-DTSTART:20270101T120000Z
+DTSTART:20270101T120827Z
 SUMMARY:TTG vs RNG.M
 UID:kog-1878552@tournamentics
 END:VEVENT
@@ -5126,18 +5119,18 @@ SUMMARY:TOR vs CRR
 UID:cod-mw-1845270@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nResult: Unknown Team: 2 | Unknown Team: 0\nStream: https://www.twitch.tv/wardiii
-DTEND:20261222T122456Z
-DTSTART:20261222T120601Z
-SUMMARY:youngYakov vs MilkiCow
-UID:starcraft-2-1883210@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - EMEA Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_emea
 DURATION:PT2H
 DTSTART:20270124T160000Z
 SUMMARY:Mid Bracket Round 2 match 1: TBD vs TBD
 UID:valorant-1885073@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Major 1 Qualifiers 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
+DURATION:PT2H
+DTSTART:20270129T190000Z
+SUMMARY:PAR vs TEX
+UID:cod-mw-1845259@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: LG UltraGear Cup - 2026\nMatch Type: Best Of\nResult: Chaos Enforcers: 1 | WW Team: 2\nStream: https://kick.com/shadowgrind
@@ -5152,13 +5145,6 @@ DTEND:20261227T143558Z
 DTSTART:20261227T132024Z
 SUMMARY:S8UL vs DMT
 UID:kog-1864195@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Call of Duty\nTournament: Call of Duty League - Major 1 Qualifiers 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/callofduty_esports
-DURATION:PT2H
-DTSTART:20270129T190000Z
-SUMMARY:PAR vs TEX
-UID:cod-mw-1845259@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: LEC - Winter 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/lec
