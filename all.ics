@@ -1629,7 +1629,7 @@ BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
 DURATION:PT2H
 DTSTART:20270107T123000Z
-SUMMARY:Quarterfinal 2: TBD vs TBD
+SUMMARY:Quarterfinal 2: NAVI vs TBD
 UID:kog-1906383@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -2613,13 +2613,6 @@ SUMMARY:TBD vs TBD
 UID:mlbb-1875404@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: WardiTV - 2026\nMatch Type: Best Of\nResult: Unknown Team: 1 | Unknown Team: 2\nStream: https://www.twitch.tv/wardiii
-DTEND:20261222T145111Z
-DTSTART:20261222T141217Z
-SUMMARY:SKillous vs youngYakov
-UID:starcraft-2-1883215@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
 DURATION:PT2H
 DTSTART:20270108T120000Z
@@ -2627,18 +2620,18 @@ SUMMARY:WLT vs XLT
 UID:kog-1898901@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: LG UltraGear Cup - 2026\nMatch Type: Best Of\nResult: Elimai Esports: 0 | WW Team: 2\nStream: https://www.twitch.tv/myskill_top
-DTEND:20261224T120918Z
-DTSTART:20261224T103157Z
-SUMMARY:3rd Place Decider: ELI vs WW
-UID:cs-go-1885406@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - EMEA Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorant_emea
 DURATION:PT2H
 DTSTART:20270205T160000Z
 SUMMARY:Mid Bracket Semifinal: TBD vs TBD
 UID:valorant-1885078@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: LG UltraGear Cup - 2026\nMatch Type: Best Of\nResult: Elimai Esports: 0 | WW Team: 2\nStream: https://www.twitch.tv/myskill_top
+DTEND:20261224T120918Z
+DTSTART:20261224T103157Z
+SUMMARY:3rd Place Decider: ELI vs WW
+UID:cs-go-1885406@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Valorant\nTournament: VCT - China Kickoff 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/valorantesports_cn
@@ -4776,8 +4769,8 @@ SUMMARY:Upper Bracket Semifinals 2: NS Club vs GPK Club
 UID:dota-2-1894327@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: DOMINATOR by NEMESIS: 1 | Natus Vincere: 4\nStream: https://www.twitch.tv/hok_esports
+DTEND:20270101T144540Z
 DTSTART:20270101T115558Z
 SUMMARY:Round 16 match 4: DMT vs NAVI
 UID:kog-1906377@tournamentics

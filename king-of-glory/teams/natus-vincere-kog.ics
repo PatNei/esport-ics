@@ -2,6 +2,20 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: Nongshim RedForce: 0 | Natus Vincere: 3\nStream: https://www.twitch.tv/hok_esports
+DTEND:20261229T130637Z
+DTSTART:20261229T114214Z
+SUMMARY:Elimination match: NS vs NAVI
+UID:kog-1901164@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: DOMINATOR by NEMESIS: 1 | Natus Vincere: 4\nStream: https://www.twitch.tv/hok_esports
+DTEND:20270101T144540Z
+DTSTART:20270101T115558Z
+SUMMARY:Round 16 match 4: DMT vs NAVI
+UID:kog-1906377@tournamentics
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: Natus Vincere: 0 | Geekay Esports: 3\nStream: https://www.youtube.com/watch?v=i1n_cgcevWE
 DTEND:20261226T070304Z
 DTSTART:20261226T054134Z
@@ -9,18 +23,11 @@ SUMMARY:NAVI vs GE
 UID:kog-1864200@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
+DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
 DURATION:PT2H
-DTSTART:20270101T115558Z
-SUMMARY:Round 16 match 4: DMT vs NAVI
-UID:kog-1906377@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: Nongshim RedForce: 0 | Natus Vincere: 3\nStream: https://www.twitch.tv/hok_esports
-DTEND:20261229T130637Z
-DTSTART:20261229T114214Z
-SUMMARY:Elimination match: NS vs NAVI
-UID:kog-1901164@tournamentics
+DTSTART:20270107T123000Z
+SUMMARY:Quarterfinal 2: NAVI vs TBD
+UID:kog-1906383@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: Bigetron by Vitality: 3 | Natus Vincere: 1\nStream: https://www.twitch.tv/hok_esports

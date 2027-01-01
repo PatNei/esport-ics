@@ -75,7 +75,7 @@ BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
 DURATION:PT2H
 DTSTART:20270107T123000Z
-SUMMARY:Quarterfinal 2: TBD vs TBD
+SUMMARY:Quarterfinal 2: NAVI vs TBD
 UID:kog-1906383@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -324,8 +324,8 @@ SUMMARY:BYG vs GDG
 UID:kog-1898917@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: DOMINATOR by NEMESIS: 1 | Natus Vincere: 4\nStream: https://www.twitch.tv/hok_esports
+DTEND:20270101T144540Z
 DTSTART:20270101T115558Z
 SUMMARY:Round 16 match 4: DMT vs NAVI
 UID:kog-1906377@tournamentics
