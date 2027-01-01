@@ -2,11 +2,18 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: BOOM Esports: 4 | LOS: 0\nStream: https://www.twitch.tv/hok_esports
+DTEND:20270101T111806Z
 DTSTART:20270101T092523Z
 SUMMARY:Round 16 match 7: BOOM vs LOS
 UID:kog-1906373@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
+DURATION:PT2H
+DTSTART:20270108T123000Z
+SUMMARY:Quarterfinal 4: BOOM vs TBD
+UID:kog-1906385@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: Kagendra: 0 | BOOM Esports: 3\nStream: https://www.youtube.com/watch?v=KMb6Cqkf1K4
