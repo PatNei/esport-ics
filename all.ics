@@ -3201,11 +3201,11 @@ SUMMARY:Upper bracket semifinal 1: Legends Gaming vs YeS
 UID:dota-2-1872373@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: MODUS: 1 | Kalmychata: 2\nStream: https://kick.com/epldota_en2
-DTEND:20261222T154501Z
-DTSTART:20261222T131131Z
-SUMMARY:MODUS vs KALMY
-UID:dota-2-1876599@tournamentics
+DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: CBLOL - Cup 2027\nMatch Type: Best Of\nStream: https://twitch.tv/cblol
+DURATION:PT2H
+DTSTART:20270130T190000Z
+SUMMARY:LOS vs RED
+UID:league-of-legends-1900968@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team Shadowkek: 2 | Team chopper: 1\nStream: https://www.twitch.tv/betboom_sb_cs
@@ -3213,13 +3213,6 @@ DTEND:20261227T124555Z
 DTSTART:20261227T092639Z
 SUMMARY:Lower Bracket Final: Shadowkek vs CHO
 UID:cs-go-1882384@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: CBLOL - Cup 2027\nMatch Type: Best Of\nStream: https://twitch.tv/cblol
-DURATION:PT2H
-DTSTART:20270130T190000Z
-SUMMARY:LOS vs RED
-UID:league-of-legends-1900968@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
@@ -5182,18 +5175,18 @@ SUMMARY:FXW7 vs KBM
 UID:league-of-legends-1900964@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 1 | 4Pirates: 2\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261224T115234Z
-DTSTART:20261224T080354Z
-SUMMARY:TS.A vs 4P
-UID:dota-2-1872358@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team Aunkere: 2 | Team Shadowkek: 1\nStream: https://www.twitch.tv/betboom_sb_cs
 DTEND:20261224T174205Z
 DTSTART:20261224T151744Z
 SUMMARY:Upper Bracket Final: AUNK vs Shadowkek
 UID:cs-go-1882380@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 1 | 4Pirates: 2\nStream: https://www.twitch.tv/cisdota2
+DTEND:20261224T115234Z
+DTSTART:20261224T080354Z
+SUMMARY:TS.A vs 4P
+UID:dota-2-1872358@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nResult: 5star: 2 | Wept Xyloid Melancholy: 0\nStream: https://www.twitch.tv/vanfantv
