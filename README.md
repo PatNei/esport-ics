@@ -57,7 +57,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (83)</summary>
+<summary>Teams (81)</summary>
 
 - [ alienn academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/alienn-academy.ics)
 - [1113](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/1113.ics)
@@ -82,7 +82,6 @@ Subscribe to every match across all games:
 - [fnatic](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fnatic-cs-go.ics)
 - [Fortress](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fortress.ics)
 - [G300](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/g300.ics)
-- [Glitch Agency](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/glitch-cs-go.ics)
 - [Imperial](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/imperial-cs-go.ics)
 - [Inner Circle Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/inner-circle-esports.ics)
 - [Invicta](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/invicta.ics)
@@ -103,7 +102,6 @@ Subscribe to every match across all games:
 - [ne priehali](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/ne-priehali.ics)
 - [NEXT](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/next-cs-go.ics)
 - [NEXVOID](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/nexvoid.ics)
-- [Nice Try](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/nice-try-cs-go.ics)
 - [Nightmare Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/nightmare-esports.ics)
 - [NoTime](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/notime.ics)
 - [OldMix](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/oldmix.ics)

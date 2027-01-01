@@ -632,9 +632,9 @@ SUMMARY:Winners Match: RORA vs ROC
 UID:kog-1900012@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
+DESCRIPTION:🔴 LIVE NOW\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
 DURATION:PT2H
-DTSTART:20270101T090000Z
+DTSTART:20270101T091037Z
 SUMMARY:KSG vs DYG
 UID:kog-1878588@tournamentics
 END:VEVENT
@@ -4251,13 +4251,6 @@ SUMMARY:Mid Bracket Semifinals: TBD vs TBD
 UID:valorant-1885018@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Season 11 2026\nMatch Type: Best Of\nResult: Nice Try: 0 | Glitch Agency: 2\nStream: https://kick.com/eplcs_en
-DTEND:20261222T112449Z
-DTSTART:20261222T090536Z
-SUMMARY:3rd Place Match: Nice Try vs GLT
-UID:cs-go-1856469@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: CBLOL - Cup 2027\nMatch Type: Best Of\nStream: https://twitch.tv/cblol
 DURATION:PT2H
 DTSTART:20270130T170000Z
@@ -4671,11 +4664,11 @@ SUMMARY:ShoWTimE vs MilkiCow
 UID:starcraft-2-1883211@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: VOIT: 0 | Passion Academy: 2\nStream: https://kick.com/united21_en
-DTEND:20261222T105221Z
-DTSTART:20261222T090744Z
-SUMMARY:Upper Bracket Round 1 match 3: VOIT vs PSN.A
-UID:cs-go-1885229@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: Team Stallions: 2 | Rex Regum Qeon: 3\nStream: https://www.youtube.com/watch?v=i1n_cgcevWE
+DTEND:20261226T152340Z
+DTSTART:20261226T125352Z
+SUMMARY:Team Stallions vs RRQ
+UID:kog-1864196@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: LG UltraGear Cup - 2026\nMatch Type: Best Of\nResult: DEPO: 0 | WW Team: 2\nStream: https://kick.com/shadowgrind
@@ -4685,11 +4678,11 @@ SUMMARY:Decider Match: DEPO vs WW
 UID:cs-go-1885402@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: Team Stallions: 2 | Rex Regum Qeon: 3\nStream: https://www.youtube.com/watch?v=i1n_cgcevWE
-DTEND:20261226T152340Z
-DTSTART:20261226T125352Z
-SUMMARY:Team Stallions vs RRQ
-UID:kog-1864196@tournamentics
+DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
+DURATION:PT2H
+DTSTART:20270103T090000Z
+SUMMARY:TS.A vs Troll Division
+UID:dota-2-1903522@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: 3D!+Pomi Series - Winter 2026\nMatch Type: Best Of\nResult: Unknown Team: 2 | Unknown Team: 0\nStream: https://www.twitch.tv/3dclanru
@@ -4699,11 +4692,11 @@ SUMMARY:Shameless vs vaxxxooro
 UID:starcraft-2-1897422@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
+DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: LEC - Winter 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/lec
 DURATION:PT2H
-DTSTART:20270103T090000Z
-SUMMARY:TS.A vs Troll Division
-UID:dota-2-1903522@tournamentics
+DTSTART:20270201T160000Z
+SUMMARY:TH vs SK
+UID:league-of-legends-1853506@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
@@ -4711,13 +4704,6 @@ DURATION:PT2H
 DTSTART:20270113T090000Z
 SUMMARY:RW vs UUG
 UID:kog-1878580@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: LEC - Winter 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/lec
-DURATION:PT2H
-DTSTART:20270201T160000Z
-SUMMARY:TH vs SK
-UID:league-of-legends-1853506@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
