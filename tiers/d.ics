@@ -562,13 +562,6 @@ SUMMARY:BON vs IGNITE
 UID:valorant-1906332@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: GPK Club: 2 | Recrent Club: 0\nStream: https://www.twitch.tv/winlinestarseries
-DTEND:20261223T145323Z
-DTSTART:20261223T130901Z
-SUMMARY:GPK Club vs Recrent Club
-UID:dota-2-1885164@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: Asian Champions League - Challenger season 1 2027\nMatch Type: Best Of\nResult: TYLOO: 2 | madlikewizards: 0\nStream: https://www.twitch.tv/acl
 DTEND:20270102T113137Z
 DTSTART:20270102T101326Z
@@ -581,6 +574,13 @@ DURATION:PT2H
 DTSTART:20270107T113000Z
 SUMMARY:Winners match: South Park vs EAC
 UID:cs-go-1903158@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: https://kick.com/eplcs_en
+DURATION:PT2H
+DTSTART:20270108T090000Z
+SUMMARY:Decider match: TBD vs TBD
+UID:cs-go-1903155@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nResult: Mix5: 0 | BALU TEAM: 2\nStream: No official stream linked
@@ -609,13 +609,6 @@ DURATION:PT2H
 DTSTART:20270107T060000Z
 SUMMARY:LIT vs SRP
 UID:valorant-1906318@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: https://kick.com/eplcs_en
-DURATION:PT2H
-DTSTART:20270108T090000Z
-SUMMARY:Decider match: TBD vs TBD
-UID:cs-go-1903155@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: https://kick.com/eplcs_en
