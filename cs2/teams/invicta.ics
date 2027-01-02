@@ -2,13 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: https://kick.com/eplcs_en
-DURATION:PT2H
-DTSTART:20270104T140000Z
-SUMMARY:Invicta vs NAVI.J
-UID:cs-go-1903146@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Fortress: 1 | Invicta: 2\nStream: https://kick.com/united21_en
 DTEND:20261226T134752Z
 DTSTART:20261226T113816Z
@@ -16,11 +9,11 @@ SUMMARY:Lower Bracket Semifinal: FOR vs Invicta
 UID:cs-go-1885237@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: VOIT: 1 | Invicta: 2\nStream: https://kick.com/united21_en
-DTEND:20261223T150315Z
-DTSTART:20261223T122757Z
-SUMMARY:Lower Bracket Round 1 Match 2: VOIT vs Invicta
-UID:cs-go-1885241@tournamentics
+DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: https://kick.com/eplcs_en
+DURATION:PT2H
+DTSTART:20270104T140000Z
+SUMMARY:Invicta vs NAVI.J
+UID:cs-go-1903146@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Bad Beavers: 0 | Invicta: 2\nStream: https://kick.com/united21_en

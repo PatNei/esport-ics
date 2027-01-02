@@ -57,7 +57,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (75)</summary>
+<summary>Teams (74)</summary>
 
 - [1113](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/1113.ics)
 - [5star](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/5star.ics)
@@ -125,7 +125,6 @@ Subscribe to every match across all games:
 - [Turma do Pagode](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/turma-do-pagode.ics)
 - [TYLOO](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/tyloo-cs-go.ics)
 - [Virtus.pro](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/virtus-pro-75b4744b-43d9-4ebd-a8dc-f1e0f9be69b3.ics)
-- [VOIT](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/voit.ics)
 - [VP.Prodigy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/vp-prodigy-cs-go.ics)
 - [WeClear](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/weclear.ics)
 - [Wept Xyloid Melancholy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/wept-xyloid-melancholy.ics)
