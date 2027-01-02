@@ -213,7 +213,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (37)</summary>
+<summary>Teams (36)</summary>
 
 - [4Pirates](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/4pirates.ics)
 - [Cloud Rising](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/cloud-rising.ics)
@@ -229,7 +229,6 @@ Subscribe to every match across all games:
 - [Koma Club](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/koma-club.ics)
 - [Legends Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/legends-gaming.ics)
 - [LEGION](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/legion-dota-2.ics)
-- [Level UP](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/level-up.ics)
 - [MODUS](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/modus.ics)
 - [Monaspa](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/monaspa.ics)
 - [Natus Vincere](https://raw.githubusercontent.com/PatNei/esport-ics/main/dota2/teams/natus-vincere.ics)
