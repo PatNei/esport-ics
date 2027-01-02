@@ -634,7 +634,7 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: Asian Champions League - Challenger season 1 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/acl
 DURATION:PT2H
-DTSTART:20270102T050000Z
+DTSTART:20270102T051500Z
 SUMMARY:Quarterfinal 1: CW vs AVG
 UID:cs-go-1900161@tournamentics
 END:VEVENT
@@ -1498,13 +1498,6 @@ DTEND:20261226T205404Z
 DTSTART:20261226T181320Z
 SUMMARY:Grand Final: VP.P vs APG
 UID:cs-go-1896957@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Mobile Legends: Bang Bang\nTournament: EPL World Series - Southeast Asia season 1 2026\nMatch Type: Best Of\nResult: Team Secret: 2 | Martial Mayhem TM: 0\nStream: https://www.youtube.com/@euproleague/live
-DTEND:20261223T061500Z
-DTSTART:20261223T050000Z
-SUMMARY:TS vs MMTM
-UID:mlbb-1892183@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: GLuck Community RAVE - 2026\nMatch Type: Best Of\nResult: YATOROGOD: 0 | VP.Prodigy: 2\nStream: https://www.twitch.tv/virtuspro
