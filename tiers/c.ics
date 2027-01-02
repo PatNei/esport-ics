@@ -306,7 +306,7 @@ BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - Europe season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270103T140000Z
-SUMMARY:Semifinal 1: BIG vs TBD
+SUMMARY:Semifinal 1: BIG vs KOI
 UID:cs-go-1900139@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -331,8 +331,8 @@ SUMMARY:Z10 vs Mnsp
 UID:dota-2-1872333@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: Counter-Strike\nTournament: RES Showdown - Europe season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: RES Showdown - Europe season 5 2027\nMatch Type: Best Of\nResult: Inner Circle Esports: 0 | Movistar KOI: 2\nStream: https://kick.com/rlgcs
+DTEND:20270102T135752Z
 DTSTART:20270102T121546Z
 SUMMARY:Quarterfinal 2: ICE vs KOI
 UID:cs-go-1900136@tournamentics
@@ -784,13 +784,6 @@ DTEND:20261224T123842Z
 DTSTART:20261224T120612Z
 SUMMARY:Lower Bracket Quarterfinal 1: Lambo vs Percival
 UID:starcraft-2-1892155@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: OSC 5000 - 2026\nMatch Type: Best Of\nResult: Unknown Team: 0 | Unknown Team: 3\nStream: https://www.twitch.tv/wardiii
-DTEND:20261223T143700Z
-DTSTART:20261223T135000Z
-SUMMARY:Upper Bracket Quarterfinal 2: SKillous vs GgMaChine
-UID:starcraft-2-1892152@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187

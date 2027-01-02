@@ -194,12 +194,12 @@ BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - Europe season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270103T140000Z
-SUMMARY:Semifinal 1: BIG vs TBD
+SUMMARY:Semifinal 1: BIG vs KOI
 UID:cs-go-1900139@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: Counter-Strike\nTournament: RES Showdown - Europe season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: RES Showdown - Europe season 5 2027\nMatch Type: Best Of\nResult: Inner Circle Esports: 0 | Movistar KOI: 2\nStream: https://kick.com/rlgcs
+DTEND:20270102T135752Z
 DTSTART:20270102T121546Z
 SUMMARY:Quarterfinal 2: ICE vs KOI
 UID:cs-go-1900136@tournamentics
@@ -600,12 +600,12 @@ BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: Asian Champions League - Challenger season 1 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/acl
 DURATION:PT2H
 DTSTART:20270103T090000Z
-SUMMARY:Semifinal 2: TYLOO vs TBD
+SUMMARY:Semifinal 2: TYLOO vs MSTAR
 UID:cs-go-1900166@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: Counter-Strike\nTournament: Asian Champions League - Challenger season 1 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/acl
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: Asian Champions League - Challenger season 1 2027\nMatch Type: Best Of\nResult: NEXVOID: 0 | Morningstar: 2\nStream: https://www.twitch.tv/acl
+DTEND:20270102T134950Z
 DTSTART:20270102T120441Z
 SUMMARY:Quarterfinal 4: NEXVOID vs MSTAR
 UID:cs-go-1900163@tournamentics

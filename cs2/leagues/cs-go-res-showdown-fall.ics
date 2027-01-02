@@ -26,7 +26,7 @@ BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - Europe season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270103T140000Z
-SUMMARY:Semifinal 1: BIG vs TBD
+SUMMARY:Semifinal 1: BIG vs KOI
 UID:cs-go-1900139@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -44,8 +44,8 @@ SUMMARY:Semifinal 2: TBD vs TBD
 UID:cs-go-1900140@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: Counter-Strike\nTournament: RES Showdown - Europe season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: RES Showdown - Europe season 5 2027\nMatch Type: Best Of\nResult: Inner Circle Esports: 0 | Movistar KOI: 2\nStream: https://kick.com/rlgcs
+DTEND:20270102T135752Z
 DTSTART:20270102T121546Z
 SUMMARY:Quarterfinal 2: ICE vs KOI
 UID:cs-go-1900136@tournamentics

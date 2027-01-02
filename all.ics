@@ -985,7 +985,7 @@ BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: Asian Champions League - Challenger season 1 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/acl
 DURATION:PT2H
 DTSTART:20270103T090000Z
-SUMMARY:Semifinal 2: TYLOO vs TBD
+SUMMARY:Semifinal 2: TYLOO vs MSTAR
 UID:cs-go-1900166@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -2389,8 +2389,8 @@ SUMMARY:Upper Bracket Semifinal 2: TBD vs TBD
 UID:valorant-1885102@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: Counter-Strike\nTournament: Asian Champions League - Challenger season 1 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/acl
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: Asian Champions League - Challenger season 1 2027\nMatch Type: Best Of\nResult: NEXVOID: 0 | Morningstar: 2\nStream: https://www.twitch.tv/acl
+DTEND:20270102T134950Z
 DTSTART:20270102T120441Z
 SUMMARY:Quarterfinal 4: NEXVOID vs MSTAR
 UID:cs-go-1900163@tournamentics
@@ -3113,7 +3113,7 @@ BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - Europe season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270103T140000Z
-SUMMARY:Semifinal 1: BIG vs TBD
+SUMMARY:Semifinal 1: BIG vs KOI
 UID:cs-go-1900139@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -3668,13 +3668,6 @@ DTEND:20261226T140454Z
 DTSTART:20261226T120733Z
 SUMMARY:Upper bracket final: LUN vs Y27
 UID:cs-go-1884277@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: OSC 5000 - 2026\nMatch Type: Best Of\nResult: Unknown Team: 0 | Unknown Team: 3\nStream: https://www.twitch.tv/wardiii
-DTEND:20261223T143700Z
-DTSTART:20261223T135000Z
-SUMMARY:Upper Bracket Quarterfinal 2: SKillous vs GgMaChine
-UID:starcraft-2-1892152@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Mobile Legends: Bang Bang\nTournament: EPL World Series - Southeast Asia season 1 2026\nMatch Type: Best Of\nResult: NAVI Junior: 2 | PRO Esports: 0\nStream: https://www.youtube.com/watch?v=Bc0Vx34ZmSc
@@ -4552,8 +4545,8 @@ SUMMARY:TBD vs TBD
 UID:kog-1906101@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: Counter-Strike\nTournament: RES Showdown - Europe season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: RES Showdown - Europe season 5 2027\nMatch Type: Best Of\nResult: Inner Circle Esports: 0 | Movistar KOI: 2\nStream: https://kick.com/rlgcs
+DTEND:20270102T135752Z
 DTSTART:20270102T121546Z
 SUMMARY:Quarterfinal 2: ICE vs KOI
 UID:cs-go-1900136@tournamentics
