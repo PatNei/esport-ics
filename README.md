@@ -57,7 +57,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (80)</summary>
+<summary>Teams (79)</summary>
 
 - [1113](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/1113.ics)
 - [5star](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/5star.ics)
@@ -67,7 +67,6 @@ Subscribe to every match across all games:
 - [BALU TEAM](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/balu-team.ics)
 - [Beast Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/beast-gaming.ics)
 - [BIG](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/big.ics)
-- [Chaos Enforcers](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/chaos-enforcers.ics)
 - [Chinggis Warriors](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/chinggis-warriors.ics)
 - [DENDELE CS](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/dendele-cs.ics)
 - [DEPO](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/depo.ics)

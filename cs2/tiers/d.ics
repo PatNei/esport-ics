@@ -256,7 +256,7 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: Asian Champions League - Challenger season 1 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/acl
 DURATION:PT2H
-DTSTART:20270102T090000Z
+DTSTART:20270102T100000Z
 SUMMARY:Quarterfinal 3: TYLOO vs madlikewizards
 UID:cs-go-1900164@tournamentics
 END:VEVENT
@@ -343,13 +343,6 @@ DTEND:20261223T170615Z
 DTSTART:20261223T145649Z
 SUMMARY:Semifinal 1: LUN vs WW
 UID:cs-go-1885404@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: LG UltraGear Cup - 2026\nMatch Type: Best Of\nResult: Chaos Enforcers: 1 | WW Team: 2\nStream: https://kick.com/shadowgrind
-DTEND:20261223T115029Z
-DTSTART:20261223T085217Z
-SUMMARY:Elimination Match: CE vs WW
-UID:cs-go-1885401@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: LG UltraGear Cup - 2026\nMatch Type: Best Of\nResult: DNK: 1 | Elimai Esports: 2\nStream: https://kick.com/flubytv
@@ -515,7 +508,7 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: Asian Champions League - Challenger season 1 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/acl
 DURATION:PT2H
-DTSTART:20270102T110000Z
+DTSTART:20270102T120000Z
 SUMMARY:Quarterfinal 4: NEXVOID vs MSTAR
 UID:cs-go-1900163@tournamentics
 END:VEVENT
