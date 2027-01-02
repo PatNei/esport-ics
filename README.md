@@ -57,7 +57,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (74)</summary>
+<summary>Teams (82)</summary>
 
 - [1113](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/1113.ics)
 - [5star](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/5star.ics)
@@ -67,11 +67,13 @@ Subscribe to every match across all games:
 - [BALU TEAM](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/balu-team.ics)
 - [Beast Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/beast-gaming.ics)
 - [BIG](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/big.ics)
+- [Chicken Coop Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/chicken-coop-esports.ics)
 - [Chinggis Warriors](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/chinggis-warriors.ics)
 - [DENDELE CS](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/dendele-cs.ics)
 - [DKR](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/dkr.ics)
 - [DQZS](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/dqzs.ics)
 - [Elimai Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/elimai-esports.ics)
+- [Elusive](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/elusive.ics)
 - [Esport Academy Copenhagen](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/esport-academy-copenhagen.ics)
 - [FAKEDOI](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fakedoi.ics)
 - [fnatic](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fnatic-cs-go.ics)
@@ -84,6 +86,7 @@ Subscribe to every match across all games:
 - [JUMBO TEAM](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/jumbo-team.ics)
 - [Kaleido Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/kaleido.ics)
 - [KOMANDA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/komanda-cs-go.ics)
+- [LAG Gaming](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/lag-gaming.ics)
 - [Lunacy Team](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/lunacy-team.ics)
 - [LUNTIKI](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/luntiki.ics)
 - [Lynn Vision](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/lynn-vision.ics)
@@ -92,6 +95,7 @@ Subscribe to every match across all games:
 - [Morningstar](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/morningstar.ics)
 - [Movistar KOI](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/movistar-riders-cs-go.ics)
 - [mskLANERS](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/msklaners.ics)
+- [N6 Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/n6-esports.ics)
 - [n9mo4ka](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/n9mo4ka.ics)
 - [NAVI Junior](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/natus-vincere-junior.ics)
 - [ne priehali](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/ne-priehali.ics)
@@ -107,6 +111,7 @@ Subscribe to every match across all games:
 - [Prestige Academy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/prestige-academy.ics)
 - [RBA](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/rba.ics)
 - [RCSF x crazytime](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/rcsf-x-crazytime.ics)
+- [regain](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/regain.ics)
 - [ShindeN](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/shinden.ics)
 - [South Park](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/south-park.ics)
 - [STRASHLIKI](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/strashliki.ics)
@@ -125,10 +130,13 @@ Subscribe to every match across all games:
 - [Turma do Pagode](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/turma-do-pagode.ics)
 - [TYLOO](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/tyloo-cs-go.ics)
 - [Virtus.pro](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/virtus-pro-75b4744b-43d9-4ebd-a8dc-f1e0f9be69b3.ics)
+- [Voca](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/voca.ics)
 - [VP.Prodigy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/vp-prodigy-cs-go.ics)
 - [WeClear](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/weclear.ics)
 - [Wept Xyloid Melancholy](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/wept-xyloid-melancholy.ics)
+- [Wildcard](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/wildcard.ics)
 - [WIMOK](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/wimok.ics)
+- [Without a Roof](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/without-a-roof.ics)
 - [WRAITH PCIFIC](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/wraith-pcific.ics)
 - [WW Team](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/ww.ics)
 - [YATOROGOD](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/yatorogod.ics)
