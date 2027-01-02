@@ -2354,9 +2354,9 @@ SUMMARY:Elimination match: S8UL vs Team Stallions
 UID:kog-1901134@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://live.bilibili.com/21654762
+DESCRIPTION:🔴 LIVE NOW\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://live.bilibili.com/21654762
 DURATION:PT2H
-DTSTART:20270102T090000Z
+DTSTART:20270102T091531Z
 SUMMARY:LTG vs BYG
 UID:kog-1898889@tournamentics
 END:VEVENT
@@ -3635,9 +3635,9 @@ SUMMARY:TBD vs TBD
 UID:kog-1906103@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
+DESCRIPTION:🔴 LIVE NOW\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
 DURATION:PT2H
-DTSTART:20270102T090000Z
+DTSTART:20270102T091540Z
 SUMMARY:Round 16 match 6: ROC vs TNT Tropang Alab
 UID:kog-1906379@tournamentics
 END:VEVENT
@@ -5441,13 +5441,6 @@ SUMMARY:Lower Bracket Round 3 Match 2: TBD vs TBD
 UID:valorant-1885119@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Mobile Legends: Bang Bang\nTournament: EPL World Series - Southeast Asia season 1 2026\nMatch Type: Best Of\nResult: Mythic SEAL: 2 | Valee Thai Esports: 0\nStream: https://www.youtube.com/@euproleague/live
-DTEND:20261223T103000Z
-DTSTART:20261223T091500Z
-SUMMARY:Mythic SEAL vs VTE
-UID:mlbb-1892186@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: NS Club: 2 | Daxak Club: 0\nStream: https://www.twitch.tv/winlinestarseries
 DTEND:20261223T122905Z
 DTSTART:20261223T101853Z
@@ -5523,13 +5516,6 @@ DURATION:PT2H
 DTSTART:20270116T120000Z
 SUMMARY:SYG vs Invictus Gaming
 UID:kog-1898918@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nResult: Zero Tenacity: 2 | Troll Division: 0\nStream: https://www.twitch.tv/epc_en
-DTEND:20261223T104324Z
-DTSTART:20261223T091223Z
-SUMMARY:Z10 vs Troll Division
-UID:dota-2-1885050@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: Bigetron by Vitality: 4 | Team Stallions: 0\nStream: https://www.twitch.tv/hok_esports

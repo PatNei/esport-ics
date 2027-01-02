@@ -121,13 +121,6 @@ SUMMARY:VTE vs AH
 UID:mlbb-1892190@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Mobile Legends: Bang Bang\nTournament: EPL World Series - Southeast Asia season 1 2026\nMatch Type: Best Of\nResult: Mythic SEAL: 2 | Valee Thai Esports: 0\nStream: https://www.youtube.com/@euproleague/live
-DTEND:20261223T103000Z
-DTSTART:20261223T091500Z
-SUMMARY:Mythic SEAL vs VTE
-UID:mlbb-1892186@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Mobile Legends: Bang Bang\nTournament: EPL World Series - Southeast Asia season 1 2026\nMatch Type: Best Of\nResult: Evil: 3 | PRO Esports: 4\nStream: https://www.youtube.com/watch?v=eCmQJpkVmD4
 DTEND:20261230T121517Z
 DTSTART:20261230T074725Z
@@ -142,18 +135,18 @@ SUMMARY:Round 3: TBD vs TBD
 UID:mlbb-1875409@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Mobile Legends: Bang Bang\nTournament: EPL World Series - Southeast Asia season 1 2026\nMatch Type: Best Of\nResult: Martial Mayhem TM: 0 | NAVI Junior: 3\nStream: https://www.youtube.com/watch?v=T-HDvrEWQQM
-DTEND:20261229T085149Z
-DTSTART:20261229T072657Z
-SUMMARY:Lower Bracket Quarterfinal 2: MMTM vs NAVI.J
-UID:mlbb-1892212@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
 DURATION:PT2H
 DTSTART:20270107T143000Z
 SUMMARY:Round 3: TBD vs TBD
 UID:mlbb-1875410@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Mobile Legends: Bang Bang\nTournament: EPL World Series - Southeast Asia season 1 2026\nMatch Type: Best Of\nResult: Martial Mayhem TM: 0 | NAVI Junior: 3\nStream: https://www.youtube.com/watch?v=T-HDvrEWQQM
+DTEND:20261229T085149Z
+DTSTART:20261229T072657Z
+SUMMARY:Lower Bracket Quarterfinal 2: MMTM vs NAVI.J
+UID:mlbb-1892212@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
@@ -165,16 +158,16 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
 DURATION:PT2H
-DTSTART:20270104T160000Z
-SUMMARY:TBD vs TBD
-UID:mlbb-1875403@tournamentics
+DTSTART:20270109T113000Z
+SUMMARY:Round 4: TBD vs TBD
+UID:mlbb-1875413@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
 DURATION:PT2H
-DTSTART:20270109T113000Z
-SUMMARY:Round 4: TBD vs TBD
-UID:mlbb-1875413@tournamentics
+DTSTART:20270104T160000Z
+SUMMARY:TBD vs TBD
+UID:mlbb-1875403@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
