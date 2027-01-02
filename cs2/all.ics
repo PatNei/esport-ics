@@ -436,18 +436,18 @@ SUMMARY:Decider match: TBD vs TBD
 UID:cs-go-1903160@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nResult: 5star: 2 | Wept Xyloid Melancholy: 0\nStream: https://www.twitch.tv/vanfantv
-DTEND:20261226T072104Z
-DTSTART:20261226T053354Z
-SUMMARY:Winners match: 5S vs WXM
-UID:cs-go-1865915@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team Aunkere: 2 | Team Shadowkek: 1\nStream: https://www.twitch.tv/betboom_sb_cs
 DTEND:20261224T174205Z
 DTSTART:20261224T151744Z
 SUMMARY:Upper Bracket Final: AUNK vs Shadowkek
 UID:cs-go-1882380@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nResult: 5star: 2 | Wept Xyloid Melancholy: 0\nStream: https://www.twitch.tv/vanfantv
+DTEND:20261226T072104Z
+DTSTART:20261226T053354Z
+SUMMARY:Winners match: 5S vs WXM
+UID:cs-go-1865915@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: Asian Champions League - Challenger season 1 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/acl
@@ -700,13 +700,6 @@ DTEND:20261224T120918Z
 DTSTART:20261224T103157Z
 SUMMARY:3rd Place Decider: ELI vs WW
 UID:cs-go-1885406@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: LG UltraGear Cup - 2026\nMatch Type: Best Of\nResult: Young27: 2 | Elimai Esports: 1\nStream: https://www.twitch.tv/myskill_top
-DTEND:20261223T162910Z
-DTSTART:20261223T141818Z
-SUMMARY:Semifinal 2: Y27 vs ELI
-UID:cs-go-1885403@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: GLuck Community RAVE - 2026\nMatch Type: Best Of\nResult: VP.Prodigy: 1 | APG: 2\nStream: https://www.twitch.tv/gluck_esports

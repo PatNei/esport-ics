@@ -3901,13 +3901,6 @@ SUMMARY:JGE vs RORA
 UID:kog-1864197@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: LG UltraGear Cup - 2026\nMatch Type: Best Of\nResult: Young27: 2 | Elimai Esports: 1\nStream: https://www.twitch.tv/myskill_top
-DTEND:20261223T162910Z
-DTSTART:20261223T141818Z
-SUMMARY:Semifinal 2: Y27 vs ELI
-UID:cs-go-1885403@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Dota 2\nTournament: Esports Pro Circuit  - Season 5 2026\nMatch Type: Best Of\nStream: https://kick.com/epc_en
 DURATION:PT2H
 DTSTART:20270103T120000Z
@@ -3915,18 +3908,18 @@ SUMMARY:V vs ECP
 UID:dota-2-1903523@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: 3D!+Pomi Series - Winter 2026\nMatch Type: Best Of\nResult: Unknown Team: 2 | Unknown Team: 0\nStream: https://www.twitch.tv/3dclanru
-DTEND:20261226T165805Z
-DTSTART:20261226T162900Z
-SUMMARY:iosup vs themoOsician
-UID:starcraft-2-1897423@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: LEC - Winter 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/lec
 DURATION:PT2H
 DTSTART:20270201T181500Z
 SUMMARY:KC vs GX
 UID:league-of-legends-1853507@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: StarCraft 2\nTournament: 3D!+Pomi Series - Winter 2026\nMatch Type: Best Of\nResult: Unknown Team: 2 | Unknown Team: 0\nStream: https://www.twitch.tv/3dclanru
+DTEND:20261226T165805Z
+DTSTART:20261226T162900Z
+SUMMARY:iosup vs themoOsician
+UID:starcraft-2-1897423@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: King Pro League - Spring 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports_kpl
