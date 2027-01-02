@@ -2,11 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: The Chosen Few: 1 | Fortress: 2\nStream: https://kick.com/united21_en
-DTEND:20261223T115732Z
-DTSTART:20261223T090934Z
-SUMMARY:Lower Bracket Round 1 Match 1: TCF vs FOR
-UID:cs-go-1885240@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Passion Academy: 0 | Fortress: 2\nStream: https://kick.com/united21_en
+DTEND:20261225T102856Z
+DTSTART:20261225T091256Z
+SUMMARY:Lower Bracket Quarterfinal 1: PSN.A vs FOR
+UID:cs-go-1885238@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Christmas Cup season 2 2026\nMatch Type: Best Of\nResult: KOMANDA: 2 | Fortress: 0\nStream: https://kick.com/united21_en
@@ -14,13 +14,6 @@ DTEND:20261229T174957Z
 DTSTART:20261229T163317Z
 SUMMARY:Round 1 match 4: KOMANDA vs FOR
 UID:cs-go-1903122@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: United21 - Season 60 2026\nMatch Type: Best Of\nResult: Passion Academy: 0 | Fortress: 2\nStream: https://kick.com/united21_en
-DTEND:20261225T102856Z
-DTSTART:20261225T091256Z
-SUMMARY:Lower Bracket Quarterfinal 1: PSN.A vs FOR
-UID:cs-go-1885238@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: European Pro League - Regular season 8 2026\nMatch Type: Best Of\nStream: https://kick.com/eplcs_en

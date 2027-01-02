@@ -57,7 +57,7 @@ Subscribe to every match across all games:
 </details>
 
 <details>
-<summary>Teams (79)</summary>
+<summary>Teams (77)</summary>
 
 - [1113](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/1113.ics)
 - [5star](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/5star.ics)
@@ -76,7 +76,6 @@ Subscribe to every match across all games:
 - [Elimai Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/elimai-esports.ics)
 - [Esport Academy Copenhagen](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/esport-academy-copenhagen.ics)
 - [FAKEDOI](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fakedoi.ics)
-- [Fire Flux Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fire-flux-esports-cs-go.ics)
 - [fnatic](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fnatic-cs-go.ics)
 - [Fortress](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/fortress.ics)
 - [G300](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/g300.ics)
@@ -122,7 +121,6 @@ Subscribe to every match across all games:
 - [Team Solo](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/team-solo.ics)
 - [Team VladRagovsky](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/vladr.ics)
 - [Telas](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/telas.ics)
-- [The Chosen Few](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/the-chosen-few.ics)
 - [The Huns Esports](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/the-huns-esports.ics)
 - [TheChampionGG](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/thechampiongg.ics)
 - [TOOBISIE](https://raw.githubusercontent.com/PatNei/esport-ics/main/cs2/teams/toobisie.ics)
