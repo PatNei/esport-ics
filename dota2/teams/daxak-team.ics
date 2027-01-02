@@ -2,25 +2,18 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:TournamentICS
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Daxak Club: 2 | NS Club: 0\nStream: https://www.twitch.tv/winlinestarseries
-DTEND:20261227T150015Z
-DTSTART:20261227T130212Z
-SUMMARY:Lower Bracket Final : Daxak Club vs NS Club
-UID:dota-2-1894334@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Stariy Bog Club: 0 | Daxak Club: 2\nStream: https://www.twitch.tv/winlinestarseries
-DTEND:20261225T150922Z
-DTSTART:20261225T130429Z
-SUMMARY:Upper Bracket Semifinals 1: Stariy Bog Club vs Daxak Club
-UID:dota-2-1894326@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: GPK Club: 3 | Daxak Club: 1\nStream: https://www.twitch.tv/winlinestarseries
 DTEND:20261227T203825Z
 DTSTART:20261227T160210Z
 SUMMARY:Grand Final: GPK Club vs Daxak Club
 UID:dota-2-1894335@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Daxak Club: 2 | NS Club: 0\nStream: https://www.twitch.tv/winlinestarseries
+DTEND:20261227T150015Z
+DTSTART:20261227T130212Z
+SUMMARY:Lower Bracket Final : Daxak Club vs NS Club
+UID:dota-2-1894334@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Daxak Club: 1 | GPK Club: 2\nStream: https://www.twitch.tv/winlinestarseries
@@ -30,10 +23,10 @@ SUMMARY:Upper Bracket Final: Daxak Club vs GPK Club
 UID:dota-2-1894332@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: NS Club: 2 | Daxak Club: 0\nStream: https://www.twitch.tv/winlinestarseries
-DTEND:20261223T122905Z
-DTSTART:20261223T101853Z
-SUMMARY:NS Club vs Daxak Club
-UID:dota-2-1885177@tournamentics
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: Winline Star Series - Season 5 2026\nMatch Type: Best Of\nResult: Stariy Bog Club: 0 | Daxak Club: 2\nStream: https://www.twitch.tv/winlinestarseries
+DTEND:20261225T150922Z
+DTSTART:20261225T130429Z
+SUMMARY:Upper Bracket Semifinals 1: Stariy Bog Club vs Daxak Club
+UID:dota-2-1894326@tournamentics
 END:VEVENT
 END:VCALENDAR
