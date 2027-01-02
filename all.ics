@@ -2081,13 +2081,6 @@ SUMMARY:AG.SP vs ESP
 UID:kog-1878562@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: EPL Masters - Season 4 2026\nMatch Type: Best Of\nResult: Inner Circle x Insanity: 2 | MODUS: 1\nStream: https://kick.com/epldota_en2
-DTEND:20261223T161248Z
-DTSTART:20261223T130524Z
-SUMMARY:ICxI vs MODUS
-UID:dota-2-1876602@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Mobile Legends: Bang Bang\nTournament: World Championship - M8 2026\nMatch Type: Best Of\nStream: No official stream linked
 DURATION:PT2H
 DTSTART:20270103T130000Z
@@ -4965,18 +4958,18 @@ SUMMARY:Upper Bracket Final: AUNK vs Shadowkek
 UID:cs-go-1882380@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 1 | 4Pirates: 2\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261224T115234Z
-DTSTART:20261224T080354Z
-SUMMARY:TS.A vs 4P
-UID:dota-2-1872358@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nResult: 5star: 2 | Wept Xyloid Melancholy: 0\nStream: https://www.twitch.tv/vanfantv
 DTEND:20261226T072104Z
 DTSTART:20261226T053354Z
 SUMMARY:Winners match: 5S vs WXM
 UID:cs-go-1865915@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 1 | 4Pirates: 2\nStream: https://www.twitch.tv/cisdota2
+DTEND:20261224T115234Z
+DTSTART:20261224T080354Z
+SUMMARY:TS.A vs 4P
+UID:dota-2-1872358@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: KPL Growth League - Spring 2027\nMatch Type: Best Of\nStream: https://weibo.com/6723122187
