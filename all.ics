@@ -1062,7 +1062,7 @@ BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
 DURATION:PT2H
 DTSTART:20270108T090000Z
-SUMMARY:Quarterfinal 3: TBD vs TBD
+SUMMARY:Quarterfinal 3: ROC vs TBD
 UID:kog-1906384@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -3134,7 +3134,7 @@ BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - Europe season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
 DTSTART:20270103T140000Z
-SUMMARY:Semifinal 1: TBD vs TBD
+SUMMARY:Semifinal 1: BIG vs TBD
 UID:cs-go-1900139@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -3628,8 +3628,8 @@ SUMMARY:TBD vs TBD
 UID:kog-1906103@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nStream: https://www.twitch.tv/hok_esports
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: King of Glory\nTournament: Honor of Kings - International Championship 2026\nMatch Type: Best Of\nResult: ROC Esports: 4 | TNT Tropang Alab: 1\nStream: https://www.twitch.tv/hok_esports
+DTEND:20270102T114526Z
 DTSTART:20270102T091540Z
 SUMMARY:Round 16 match 6: ROC vs TNT Tropang Alab
 UID:kog-1906379@tournamentics
@@ -5077,8 +5077,8 @@ SUMMARY:ECP vs P-
 UID:dota-2-1885051@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: Counter-Strike\nTournament: RES Showdown - Europe season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: RES Showdown - Europe season 5 2027\nMatch Type: Best Of\nResult: BIG: 2 | 1113: 0\nStream: https://kick.com/rlgcs
+DTEND:20270102T115257Z
 DTSTART:20270102T100941Z
 SUMMARY:Quarterfinal 1: BIG vs 1113
 UID:cs-go-1900135@tournamentics
