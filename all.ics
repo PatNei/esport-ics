@@ -5021,18 +5021,18 @@ SUMMARY:FXW7 vs KBM
 UID:league-of-legends-1900964@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 1 | 4Pirates: 2\nStream: https://www.twitch.tv/cisdota2
-DTEND:20261224T115234Z
-DTSTART:20261224T080354Z
-SUMMARY:TS.A vs 4P
-UID:dota-2-1872358@tournamentics
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: BetBoom Streamers Battle - Season 7 2026\nMatch Type: Best Of\nResult: Team Aunkere: 2 | Team Shadowkek: 1\nStream: https://www.twitch.tv/betboom_sb_cs
 DTEND:20261224T174205Z
 DTSTART:20261224T151744Z
 SUMMARY:Upper Bracket Final: AUNK vs Shadowkek
 UID:cs-go-1882380@tournamentics
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:✅ FINISHED\nGame: Dota 2\nTournament: CIS Battle - Season 5 2026\nMatch Type: Best Of\nResult: Spirit Academy: 1 | 4Pirates: 2\nStream: https://www.twitch.tv/cisdota2
+DTEND:20261224T115234Z
+DTSTART:20261224T080354Z
+SUMMARY:TS.A vs 4P
+UID:dota-2-1872358@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: VOID Masters - 2026\nMatch Type: Best Of\nResult: 5star: 2 | Wept Xyloid Melancholy: 0\nStream: https://www.twitch.tv/vanfantv
@@ -5418,13 +5418,6 @@ DURATION:PT2H
 DTSTART:20270124T220000Z
 SUMMARY:TOR vs FAZE.V
 UID:cod-mw-1845258@tournamentics
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: LG UltraGear Cup - 2026\nMatch Type: Best Of\nResult: DEPO: 0 | Young27: 2\nStream: https://kick.com/analyticvictor
-DTEND:20261223T110103Z
-DTSTART:20261223T084903Z
-SUMMARY:Winners' Match: DEPO vs Y27
-UID:cs-go-1885400@tournamentics
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: LoL\nTournament: LEC - Winter 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/lec
