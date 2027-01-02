@@ -1482,7 +1482,7 @@ BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: Asian Champions League - Challenger season 1 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/acl
 DURATION:PT2H
 DTSTART:20270103T070000Z
-SUMMARY:Semifinal 1: AVG vs TBD
+SUMMARY:Semifinal 1: AVG vs 5S
 UID:cs-go-1900165@tournamentics
 END:VEVENT
 BEGIN:VEVENT
@@ -1950,7 +1950,7 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: Asian Champions League - Challenger season 1 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/acl
 DURATION:PT2H
-DTSTART:20270102T100000Z
+DTSTART:20270102T102000Z
 SUMMARY:Quarterfinal 3: TYLOO vs madlikewizards
 UID:cs-go-1900164@tournamentics
 END:VEVENT
@@ -2858,8 +2858,8 @@ SUMMARY:Upper Bracket Final: TBD vs TBD
 UID:valorant-1885009@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:🔴 LIVE NOW\nGame: Counter-Strike\nTournament: Asian Champions League - Challenger season 1 2027\nMatch Type: Best Of\nStream: https://www.twitch.tv/acl
-DURATION:PT2H
+DESCRIPTION:✅ FINISHED\nGame: Counter-Strike\nTournament: Asian Champions League - Challenger season 1 2027\nMatch Type: Best Of\nResult: 5star: 2 | The Huns Esports: 1\nStream: https://www.twitch.tv/acl
+DTEND:20270102T100452Z
 DTSTART:20270102T074140Z
 SUMMARY:Quarterfinal 2: 5S vs THE
 UID:cs-go-1900162@tournamentics
@@ -5091,9 +5091,9 @@ SUMMARY:ECP vs P-
 UID:dota-2-1885051@tournamentics
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏳ UPCOMING\nGame: Counter-Strike\nTournament: RES Showdown - Europe season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
+DESCRIPTION:🔴 LIVE NOW\nGame: Counter-Strike\nTournament: RES Showdown - Europe season 5 2027\nMatch Type: Best Of\nStream: https://kick.com/rlgcs
 DURATION:PT2H
-DTSTART:20270102T100000Z
+DTSTART:20270102T100941Z
 SUMMARY:Quarterfinal 1: BIG vs 1113
 UID:cs-go-1900135@tournamentics
 END:VEVENT
